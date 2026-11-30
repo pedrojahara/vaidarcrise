@@ -103,7 +103,7 @@ def parecer(problemas=(), resolvidas=()):
 
 class Ciclo(unittest.TestCase):
     def rodar(self, pareceres, impedimentos=None, prazo=3600, redator_falha_em=None, alerta=None, avisos=None,
-              teto=None, palavras=()):
+              teto=None, palavras=(), repete_desde=None):
         """Cada parecer é a resposta do aprovador a uma versão; o redator e o leitor sempre respondem. `palavras` dá o
         tamanho de cada versão do redator, na ordem."""
         pareceres, imp, palavras = list(pareceres), list(impedimentos or []), list(palavras)
@@ -114,6 +114,8 @@ class Ciclo(unittest.TestCase):
                 n["v"] += 1
                 if redator_falha_em and n["v"] >= redator_falha_em:
                     return _erro("saída do codex fora do esquema")
+                if repete_desde and n["v"] >= repete_desde:
+                    return _ok(artigo(repete_desde))
                 return _ok(artigo(n["v"], " ".join(["palavra"] * palavras.pop(0)) if palavras else None))
             if etapa == "leitor":
                 return _ok({"entendi": {}, "dificuldades": [], "perguntas_que_ficaram": [], "titulos_ambiguos": []})
@@ -198,9 +200,60 @@ class Ciclo(unittest.TestCase):
         reg = self.rodar([parecer()], teto=300, palavras=[320])
         self.assertEqual((reg["artigo"]["titulo"], reg["correcoes"]), ("T1", 0))
 
+    def test_versao_que_volta_igual_tres_vezes_para_a_escrita(self):
+        # 25/11/2026: o redator contestou o impedimento e devolveu o mesmo texto até as 10h.
+        avisos = []
+        reg = self.rodar([parecer()] * 10, impedimentos=[["número fora"]] * 10, repete_desde=2, avisos=avisos)
+        self.assertEqual((reg["estado"], reg["parada"], len(reg["versoes"])), ("sem_aprovacao", "versao_repetida", 4))
+        self.assertEqual(len(avisos), 1)
+
+    def test_versao_repetida_com_aprovada_antes_sai_a_aprovada_sem_aviso(self):
+        avisos = []
+        reg = self.rodar([parecer([problema("", "medio")])] + [parecer()] * 10, impedimentos=[[]] + [["x"]] * 10,
+                         repete_desde=2, avisos=avisos)
+        self.assertEqual((reg["estado"], reg["artigo"]["titulo"], avisos), ("versao_anterior", "T1", []))
+
     def test_depois_das_8h05_nao_ha_corte(self):
         reg = self.rodar([parecer()], teto=300, palavras=[400], alerta=time.time() - 1)
         self.assertEqual((reg["artigo"]["titulo"], reg["correcoes"]), ("T1", 0))
+
+
+class Voz(unittest.TestCase):
+    """Os sinais de voz que o código mede e leva ao aprovador (revisa_texto.sinais_de_voz; PERSONA.md, "A voz")."""
+
+    def sinais(self, pars, titulo=""):
+        import revisa_texto
+        return " || ".join(revisa_texto.sinais_de_voz(pars, titulo))
+
+    def test_texto_de_30_11_acende_os_sinais(self):
+        s = self.sinais([
+            "O BB passou a exigir mais garantias no crédito rural, enquanto o governo ampliou o apoio a financiamentos; "
+            "isso não comprova alívio nas dívidas das famílias. Ontem, a Folha publicou cálculo de Marcos Mendes, do "
+            "Insper: cerca de R$ 240 bilhões em financiamentos e garantias federais neste ano, não despesas desse valor.",
+            "Na atividade, reportagem de sábado mostrou que 13 de 24 grandes empresas reduziram investimentos. É um "
+            "recorte de empresas, não uma medida de todo o investimento brasileiro.",
+            "Nas contas públicas, o STF votará de 11 a 18 de dezembro a exigência de estimativa de impacto. É uma "
+            "possível restrição a gastos futuros, não redução da dívida existente; o volume sozinho não demonstra isso."],
+            "BB exige mais garantias enquanto governo amplia apoio ao crédito")
+        for sinal in ("dizem o que o fato não é", "não comprova", "abrem pelo assunto", "o título traz ressalva",
+                      "o jornal dentro da frase"):
+            self.assertIn(sinal, s)
+
+    def test_texto_na_voz_nao_acende(self):
+        s = self.sinais([
+            "O diretor Alberto Martinhago diz que o Banco do Brasil ficou mais criterioso porque o mercado mudou. O "
+            "atraso de mais de 90 dias no crédito rural chegou a 6,92% em setembro, contra 4,84% um ano antes.",
+            "No sábado, a reportagem mostrou que 13 das 24 grandes empresas de consumo cortaram investimento. Empresa "
+            "que investe menos agora tem menos para vender depois."],
+            "Com mais atraso no campo, Banco do Brasil pede mais garantias")
+        self.assertEqual(s, "")
+
+    def test_numero_na_unidade_de_cima_confere(self):
+        import revisa_texto
+        dados = "Tabela em R$ milhões: -8.369,7 e 9.693,3"
+        self.assertEqual(revisa_texto.numeros_fora(["piorou R$ 8,4 bilhões e subiu R$ 9,7 bi"], dados), [])
+        self.assertEqual(revisa_texto.numeros_fora(["piorou R$ 8,9 bilhões"], dados), ["8,9"])
+        self.assertEqual(revisa_texto.numeros_fora(["subiu 8,4%"], dados), ["8,4"])
 
 
 if __name__ == "__main__":

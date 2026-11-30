@@ -4,7 +4,8 @@ Três papéis, cada um numa chamada nova, sem conversa compartilhada:
   - o redator escreve um plano breve (a pergunta, a resposta, as perguntas seguintes que o texto responde e as que deixa
     de fora) e o artigo inteiro, na mesma chamada;
   - o leitor frio recebe só o que a leitora vê e conta o que entendeu e que dúvidas ficaram;
-  - o aprovador lê o artigo inteiro contra o material e aponta só problemas que mudam o que a leitora entende.
+  - o aprovador lê o artigo inteiro contra o material e aponta só problemas que mudam o que a leitora entende, e os de
+    voz (a seção "A voz" do contrato), com os sinais que o código mede (revisa_texto.sinais_de_voz).
 A correção se repete até haver versão pronta (Pedro, 15/11/2026). A primeira revisão barra problema de impacto médio
 ou alto, com confiança média ou alta; da segunda correção em diante, só alto impacto e alta confiança. Cada objeção
 tem um id que não muda e só o aprovador a encerra. Duas correções sem progresso, ou uma versão repetida, levam o
@@ -37,6 +38,9 @@ PAPEIS = {
 }
 TIMEOUT = {"redator": 600, "leitor": 240, "aprovador": 480}
 SEM_PROGRESSO = 2  # correções seguidas sem resolver um bloqueio antes de concentrar o artigo
+# A mesma versão que volta igual três vezes seguidas: o redator não tem mais o que mudar, e a escrita para (em 25/11/2026,
+# a conferência barrou um número certo, o redator contestou com a conta e devolveu o mesmo texto 176 vezes, até as 10h).
+IGUAIS = 3
 FALHA = [("cota", re.compile(r"usage limit|rate.?limit|quota|429|too many requests|limite de uso", re.I)),
          ("login", re.compile(r"401|unauthori[sz]ed|not logged|log ?in|auth|credencia", re.I)),
          ("esquema", re.compile(r"fora do esquema|não é JSON|JSONDecode", re.I))]
@@ -104,7 +108,7 @@ SCHEMA_APROVADOR = _obj(
     pode_publicar={"type": "boolean"},
     problemas={"type": "array", "items": _obj(
         id=S, impacto={"type": "string", "enum": ["alto", "medio"]}, confianca={"type": "string", "enum": ["alta", "media"]},
-        tipo={"type": "string", "enum": ["fidelidade", "compreensao", "profundidade", "titulo", "citacao"]},
+        tipo={"type": "string", "enum": ["fidelidade", "compreensao", "profundidade", "titulo", "citacao", "voz"]},
         local=S, trecho=S, problema=S, efeito_para_a_leitora=S, evidencias=SS, correcao_necessaria=S)},
     resolvidas={"type": "array", "items": _obj(id=S, prova=S)},
     pendencia_da_analise=S)
@@ -140,7 +144,9 @@ Classifique cada problema:
 - impacto "medio": a correção facilita ou enriquece uma compreensão que já está essencialmente certa;
 - confiança "alta": demonstrável pelo texto e pelo material (contradição explícita, escopo ou período incompatível, citação atribuída errado, condição decisiva omitida, elo necessário cuja falta dá para apontar);
 - confiança "media": plausível, mas depende de interpretação discutível.
-Preferência de palavra, de ritmo ou de ordem, um terceiro "porque", quantidade de números ou vontade de acrescentar um fato dispensável não são problema.
+Fora do que a seção "A voz" do contrato pede, preferência de palavra, de ritmo ou de ordem e vontade de acrescentar um fato dispensável não são problema.
+
+A voz também é régua. As conferências do código trazem os sinais de voz, nos diagnósticos que começam com "voz:". Aponte cada sinal que a voz não justifica, e o que mais a seção "A voz" pede e o artigo não faz, como problema de tipo "voz", impacto "medio" e confiança "alta", com os trechos e a correção: como dizer o alcance afirmando, que ressalva sai, que número vai por comparação, como abrir o parágrafo pelo fato. Um jornal na frase quando a apuração é dele não é problema.
 
 {fase}
 
@@ -302,6 +308,7 @@ def produzir(material: str, conferir, sem_marcas, prazo: float, reg: dict | None
     vistas: set[str] = set()
     aprovada = None
     sem_progresso, concentrar = 0, False
+    iguais, ultima = 0, None
 
     def resta() -> float:
         return prazo - time.time()
@@ -318,6 +325,7 @@ def produzir(material: str, conferir, sem_marcas, prazo: float, reg: dict | None
     while True:
         artigo, sha = saida["artigo"], _sha(saida["artigo"])
         repetida = sha in vistas
+        iguais, ultima = (iguais + 1 if sha == ultima else 1), sha
         vistas.add(sha)
         chk = conferir(artigo)
         lt = ler(artigo, reg, sem_marcas, log) if resta() > TIMEOUT["leitor"] else {"ok": False}
@@ -362,6 +370,14 @@ def produzir(material: str, conferir, sem_marcas, prazo: float, reg: dict | None
         log(f"escrita: versão {len(reg['versoes'])}: {len(bloqueios)} problemas barram, {len(impedimentos)} da "
             f"conferência{'; pronta para sair' if pronta else ''}")
         if not bloqueios and not impedimentos:
+            break
+        if iguais >= IGUAIS:
+            log(f"escrita: a mesma versão voltou {iguais} vezes seguidas; a escrita para")
+            reg["parada"] = "versao_repetida"
+            if not aprovada and avisar:
+                avisar("O texto de hoje parou na revisão: o redator devolveu a mesma versão três vezes, com "
+                       + "; ".join(str(x.get("problema"))[:160] for x in impedimentos + bloqueios)[:500]
+                       + ". Sai a última versão, sem aprovação.")
             break
         if alerta and time.time() >= alerta and not reg.get("alertado"):
             if aprovada:
