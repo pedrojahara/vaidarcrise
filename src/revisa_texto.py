@@ -345,6 +345,7 @@ _TEMPO = (r"(?:sábado|domingo|segunda|terça|quarta|quinta|sexta|dia|mês|ano|s
 RUBRICA = re.compile(r"^(?:(?:Na|No|Nos|Nas) (?!" + _TEMPO + r")[^,.;:]{2,40}|Lá fora|Já (?:a|o|as|os) [^,.;:]{2,25}),",
                      re.I)
 TITULO_COM_RESSALVA = re.compile(r"\b(mas|enquanto|embora|sem garantir|ainda não|não garante|não basta)\b", re.I)
+INTERTITULO_COM_CONTRASTE = re.compile(r",\s*(?:e\s+)?não\b|\b(?:mas|enquanto|embora)\b", re.I)
 SITE_NO_TEXTO = re.compile(r"\b(pelo|no|do|o) site\b", re.I)
 
 
@@ -352,7 +353,7 @@ def _trechos(rx: re.Pattern, frases: list[str], n: int = 2) -> str:
     return " | ".join(f[:110] for f in frases if rx.search(f))[: 120 * n]
 
 
-def sinais_de_voz(paragrafos: list[str], titulo: str = "") -> list[str]:
+def sinais_de_voz(paragrafos: list[str], titulo: str = "", intertitulos: list[str] | None = None) -> list[str]:
     """Os sinais de que o texto saiu da voz do site (PERSONA.md, "A voz"), num texto já sem marcas e sem intertítulos:
     cada um vira um aviso ao aprovador, com os trechos."""
     import statistics
@@ -378,6 +379,9 @@ def sinais_de_voz(paragrafos: list[str], titulo: str = "") -> list[str]:
                    f"diferente: {' | '.join(rub[:3])}")
     if titulo and TITULO_COM_RESSALVA.search(titulo):
         out.append(f"voz: o título traz ressalva (\"{titulo}\"); ele conta o fato principal, e a ressalva fica no texto")
+    contraste = [h for h in intertitulos or [] if INTERTITULO_COM_CONTRASTE.search(h)]
+    if contraste:
+        out.append(f"voz: intertítulo em contraste (\"{contraste[0]}\"); ele diz a ideia da parte, sem o \"não\" ao lado")
     if SITE_NO_TEXTO.search(texto):
         out.append(f"voz: o texto fala do site; fale do fato: {_trechos(SITE_NO_TEXTO, frases, 1)}")
     veic = sorted({m.group(0) for m in VEICULO_NA_FRASE.finditer(texto)})

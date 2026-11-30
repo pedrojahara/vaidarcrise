@@ -1550,7 +1550,8 @@ def conferir_objetivo(t: dict, cad: list[dict], e: dict) -> dict:
              if c["id"] in usadas and (c.get("conferencia") or {}).get("status") in RUINS]
     corpo = sem_marcas(" ".join(b.get("p", "") for b in bl))
     # A voz (PERSONA.md, "A voz"): os sinais vão ao aprovador, que os aponta como problema de voz, de impacto médio.
-    diag += revisa_texto.sinais_de_voz([sem_marcas(b["p"]) for b in bl if "p" in b], sem_marcas(t.get("titulo") or ""))
+    diag += revisa_texto.sinais_de_voz([sem_marcas(b["p"]) for b in bl if "p" in b], sem_marcas(t.get("titulo") or ""),
+                                       [b["h"] for b in bl if "h" in b])
     alvo = EXTENSAO.get(e.get("modo") or "")
     diag.append(f"o texto tem {len(corpo.split())} palavras e {sum(1 for b in bl if 'h' in b)} intertítulos"
                 + (f" (o tipo do dia pede {alvo})" if alvo else ""))

@@ -248,6 +248,12 @@ class Voz(unittest.TestCase):
             "Com mais atraso no campo, Banco do Brasil pede mais garantias")
         self.assertEqual(s, "")
 
+    def test_intertitulo_em_contraste_acende(self):
+        import revisa_texto
+        s = " ".join(revisa_texto.sinais_de_voz(["Uma frase qualquer com o fato do dia."], "",
+                                                ["O teste está nos resultados, não apenas no nome"]))
+        self.assertIn("intertítulo em contraste", s)
+
     def test_numero_na_unidade_de_cima_confere(self):
         import revisa_texto
         dados = "Tabela em R$ milhões: -8.369,7 e 9.693,3"
