@@ -1472,7 +1472,8 @@ def fazer(rodada: dict, cx: dict | None = None, limite_min: float = 65, offline:
     # Todo dia sai um texto (Pedro, 15/11/2026): sem versão aprovada no prazo, sai a última, concentrada, com aviso.
     reg["ok"] = bool(texto)
     if esc["estado"] == "sem_aprovacao":
-        abertos = [o["problema"] for o in esc["objecoes"] if o["estado"] == "aberta"][:3]
+        abertos = ([o["problema"] for o in esc["objecoes"] if o["estado"] == "aberta"][:3]
+                   or ((esc["versoes"][-1] if esc["versoes"] else {}).get("checagens") or {}).get("impedimentos", [])[:3])
         reg["aviso"] = "o texto saiu sem aprovação: " + "; ".join(abertos)
         log(f"texto do dia: {reg['aviso']}")
     return reg
@@ -1526,7 +1527,8 @@ NUMERO_DE_LEI = re.compile(r"\b(?:MPs?|PLP?|PEC|PDL|Leis?|Decretos?|Portarias?|R
 
 def conferir_objetivo(t: dict, cad: list[dict], e: dict) -> dict:
     """O que o código determina sozinho (src/escrita.py): os impedimentos barram a versão (a marca sem linha, o número
-    que nenhuma linha que confere sustenta, a citação que não está no trecho), e os diagnósticos vão ao aprovador."""
+    que nenhuma linha que confere sustenta, a citação que não está no trecho), e os diagnósticos vão ao aprovador,
+    entre eles os sinais de voz (revisa_texto.sinais_de_voz)."""
     imp, diag = [], []
     texto = t["texto"]
     bl = blocos(texto)
@@ -1547,6 +1549,9 @@ def conferir_objetivo(t: dict, cad: list[dict], e: dict) -> dict:
     diag += [f"{c['id']} está marcada no texto e não confere ({c['conferencia']['status']})" for c in cad
              if c["id"] in usadas and (c.get("conferencia") or {}).get("status") in RUINS]
     corpo = sem_marcas(" ".join(b.get("p", "") for b in bl))
+    # A voz (PERSONA.md, "A voz"): os sinais vão ao aprovador, que os aponta como problema de voz, de impacto médio.
+    diag += revisa_texto.sinais_de_voz([sem_marcas(b["p"]) for b in bl if "p" in b], sem_marcas(t.get("titulo") or ""),
+                                       [b["h"] for b in bl if "h" in b])
     alvo = EXTENSAO.get(e.get("modo") or "")
     diag.append(f"o texto tem {len(corpo.split())} palavras e {sum(1 for b in bl if 'h' in b)} intertítulos"
                 + (f" (o tipo do dia pede {alvo})" if alvo else ""))

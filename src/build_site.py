@@ -484,8 +484,20 @@ def svg_direcao(linha: list[dict], recessoes: list[dict]) -> str:
 
 
 # --------------------------------------------------------------------- posts
-# A assinatura de todo post escrito pelo modelo (Pedro, 1/11): sem horário, sem contagem de notícias.
+# A assinatura de todo post escrito pelo modelo (Pedro, 1/11): sem horário, sem contagem de notícias. Desde 15/11/2026
+# o texto do dia é escrito pelo ChatGPT sobre a análise do Claude (src/escrita.py), e a assinatura diz isso (Pedro,
+# 30/11/2026); o texto que o Claude escreveu, antes ou num dia em que a OpenAI caiu, segue com a assinatura do Claude.
 ASSINATURA = "Escrito pelo Claude, com a ajuda do Pedro."
+ASSINATURA_CHATGPT = "Análise do Claude e texto do ChatGPT, com a ajuda do Pedro."
+
+
+def assinatura(p: dict) -> str:
+    """A assinatura do post pelo fornecedor de quem escreveu a última versão do texto: o redator da escrita
+    (post.pesquisa.escrita) ou, em 15 e 16/11/2026, a redação da escrita anterior (post.pesquisa.meta)."""
+    pq = p.get("pesquisa") or {}
+    redator = [c for c in ((pq.get("escrita") or {}).get("chamadas") or []) if c.get("etapa") == "redator"]
+    redator = redator or [m for m in pq.get("meta") or [] if isinstance(m, dict) and m.get("etapa") == "redacao"]
+    return ASSINATURA_CHATGPT if redator and redator[-1].get("motor") == "codex" else ASSINATURA
 
 
 def primeira_frase(texto: str) -> str:
@@ -551,7 +563,7 @@ def post_de(rodada: dict, cfg: dict) -> dict:
     if p.get("ok"):
         titulo, paragrafos = p["titulo"], p["paragrafos"]
         secoes = _secoes_com_links(p.get("secoes") or [{"paragrafos": paragrafos}], cfg)
-        autoria = ASSINATURA
+        autoria = assinatura(p)
     else:
         tipo = "dia"
         titulo = ("A economia está encolhendo" if d["estado"] == "encolhendo"

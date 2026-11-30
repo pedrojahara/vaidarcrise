@@ -315,10 +315,12 @@ def perguntas_no_ar(texto: str, depois: str = "") -> list[str]:
     return out
 
 
-# O que faz o texto soar como máquina (PERSONA.md, regra 23). Na medição de 11/11/2026, contra cinco notas de economia
-# do Meio (73 frases), o texto do dia tinha 1,9 número por frase e as notas, 0,6; as notas não usaram "porque" nem "pesa"
-# e puseram o jornal entre parênteses no fim do parágrafo, com quem disse na frase; e as frases do texto do dia tinham
-# quase o mesmo tamanho (variação de 0,24 a 0,38 do tamanho médio, e de 0,43 a 0,56 nas notas). São avisos.
+# A voz do texto (PERSONA.md, "A voz"). Na medição de 30/11/2026, nos 14 textos de 17 a 30/11 (o redator da OpenAI,
+# com o contrato que tinha perdido a voz), o "não" foi de 0,14 para 0,49 por frase, o espelho ", não ..." de 0,2 para
+# 2,8 por texto, o travessão de 0 para 16 e o parágrafo aberto por rubrica ("Na atividade,") de 0 para 15. Nas notas
+# de economia do Meio (11/11/2026, 73 frases), 0,6 número por frase, nenhum "porque", uma citação a cada sete frases e
+# frases de tamanhos bem diferentes (variação de 0,43 a 0,56 do tamanho médio). Os sinais vão ao aprovador, que os
+# aponta como problema de voz quando a voz não os justifica; nenhum barra sozinho.
 PALAVRAS_DO_GUIA = re.compile(r"\b(a melhor objeção|o melhor argumento de quem discorda|casos parecidos|dá (certo|errado) "
                               r"se|a régua|pela régua|em que pé|o e daí|vai na direção d[ao] (meta|objetivo)|pergunta no "
                               r"ar|a leitora|o leitor)\b", re.I)
@@ -329,38 +331,79 @@ VEICULO_NA_FRASE = re.compile(r"\b(Valor Econômico|(o|do|ao|pelo|no) Valor|(a|d
                               r"Money Times|Seu Dinheiro)\b")
 # "os jornais relataram" fica: diz o estágio do fato (relato, ainda sem texto), e não o nome do jornal.
 _PORQUE = re.compile(r"\b(porque|por isso)\b", re.I)
-_PESA = re.compile(r"\bpes(a|am|ou|aram|ar|ará|aria|ando)\b", re.I)
 _NUMERO_SOLTO = re.compile(r"\d+(?:[.,]\d+)?")
+# O espelho: a frase afirma e logo diz o que o fato não é ("É um recorte de empresas, não uma medida de todo o
+# investimento"). "não só" e "não apenas" somam, e não negam.
+ESPELHO = re.compile(r"(?:[,;:]|—)\s+(?:e\s+)?não\s+(?!só\b|apenas\b|somente\b)", re.I)
+# A ressalva reflexa: a frase que diz o que a notícia não prova, como se a leitora fosse concluir isso.
+RESSALVA = re.compile(r"\bnão (?:comprova|prova|demonstra|garante|basta|significa|elimina|equivale|mede|substitui|"
+                      r"dispensa|permite concluir|isola|separa)\b", re.I)
+# A rubrica: o parágrafo que abre pelo assunto ("Na atividade,", "Nos juros,", "Lá fora,"), como num formulário. O dia
+# ou o mês que abre o parágrafo ("No sábado,") é fato, e não rubrica.
+_TEMPO = (r"(?:sábado|domingo|segunda|terça|quarta|quinta|sexta|dia|mês|ano|semana|trimestre|fim de semana|"
+          r"janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|\d)")
+RUBRICA = re.compile(r"^(?:(?:Na|No|Nos|Nas) (?!" + _TEMPO + r")[^,.;:]{2,40}|Lá fora|Já (?:a|o|as|os) [^,.;:]{2,25}),",
+                     re.I)
+TITULO_COM_RESSALVA = re.compile(r"\b(mas|enquanto|embora|sem garantir|ainda não|não garante|não basta)\b", re.I)
+INTERTITULO_COM_CONTRASTE = re.compile(r",\s*(?:e\s+)?não\b|\b(?:mas|enquanto|embora)\b", re.I)
+SITE_NO_TEXTO = re.compile(r"\b(pelo|no|do|o) site\b", re.I)
 
 
-def soa_como_maquina(texto: str) -> list[str]:
-    """Os sinais de texto escrito por máquina num texto inteiro (sem marcas e sem intertítulos): cada um vira aviso."""
+def _trechos(rx: re.Pattern, frases: list[str], n: int = 2) -> str:
+    return " | ".join(f[:110] for f in frases if rx.search(f))[: 120 * n]
+
+
+def sinais_de_voz(paragrafos: list[str], titulo: str = "", intertitulos: list[str] | None = None) -> list[str]:
+    """Os sinais de que o texto saiu da voz do site (PERSONA.md, "A voz"), num texto já sem marcas e sem intertítulos:
+    cada um vira um aviso ao aprovador, com os trechos."""
     import statistics
+    texto = "\n\n".join(p.strip() for p in paragrafos if p.strip())
+    frases = [f.strip() for p in paragrafos for f in FRASE.split(p.strip()) if len(f.split()) > 3]
     out = []
-    frases = [f.strip() for f in FRASE.split(texto) if f.strip()]
-    guia = sorted({m.group(0).lower() for m in PALAVRAS_DO_GUIA.finditer(texto)})
-    if guia:
-        out.append(f"palavra do guia na página ({', '.join(guia)}): diga o que ela quer dizer com as palavras do fato")
+    if not frases:
+        return out
+    n = len(ESPELHO.findall(texto))
+    if n >= 2:
+        out.append(f"voz: {n} frases dizem o que o fato não é (\", não ...\"); diga o alcance afirmando, na própria frase, "
+                   f"e corte a negação que a leitora não precisaria: {_trechos(ESPELHO, frases)}")
+    n = len(RESSALVA.findall(texto))
+    if n >= 2:
+        out.append(f"voz: {n} ressalvas do tipo \"não comprova\"; a dúvida que muda a conclusão aparece uma vez, com o que "
+                   f"a mudaria, e o que a notícia não causa fica de fora: {_trechos(RESSALVA, frases)}")
+    n = texto.count("—")
+    if n:
+        out.append(f"voz: {n} travessão; vírgula e ponto bastam")
+    rub = [p.strip()[:60] for p in paragrafos if RUBRICA.match(p.strip())]
+    if len(rub) >= 2:
+        out.append(f"voz: {len(rub)} parágrafos abrem pelo assunto, como formulário; cada um abre pelo fato, de um jeito "
+                   f"diferente: {' | '.join(rub[:3])}")
+    if titulo and TITULO_COM_RESSALVA.search(titulo):
+        out.append(f"voz: o título traz ressalva (\"{titulo}\"); ele conta o fato principal, e a ressalva fica no texto")
+    contraste = [h for h in intertitulos or [] if INTERTITULO_COM_CONTRASTE.search(h)]
+    if contraste:
+        out.append(f"voz: intertítulo em contraste (\"{contraste[0]}\"); ele diz a ideia da parte, sem o \"não\" ao lado")
+    if SITE_NO_TEXTO.search(texto):
+        out.append(f"voz: o texto fala do site; fale do fato: {_trechos(SITE_NO_TEXTO, frases, 1)}")
     veic = sorted({m.group(0) for m in VEICULO_NA_FRASE.finditer(texto)})
     if veic:
-        out.append(f"o jornal dentro da frase ({', '.join(veic)}): na frase vai só quem disse, decidiu ou estimou, e o "
-                   "jornal fica em De onde vêm os números")
+        out.append(f"voz: o jornal dentro da frase ({', '.join(veic)}); na frase vai quem disse, decidiu ou mediu, e o "
+                   "jornal só quando a apuração é dele")
+    guia = sorted({m.group(0).lower() for m in PALAVRAS_DO_GUIA.finditer(texto)})
+    if guia:
+        out.append(f"voz: palavra de trabalho na página ({', '.join(guia)}); diga o que ela quer dizer")
     n = len(_PORQUE.findall(texto))
     if n > 2:
-        out.append(f"\"porque\" ou \"por isso\" {n} vezes: ligue a causa por um verbo que já a diz (encarece, segura), "
-                   "pela ordem dos fatos ou por uma comparação, e deixe o conectivo para uma ou duas vezes")
-    n = len(_PESA.findall(texto))
-    if n > 1:
-        out.append(f"\"pesa\" {n} vezes: diga o que acontece (encarece, sobe, adia), com quem sente")
-    if len(frases) >= 8:
-        nums = len(_NUMERO_SOLTO.findall(_sem_datas(texto)))
-        if nums / len(frases) > 1.6:
-            out.append(f"{nums / len(frases):.1f} número por frase: deixe só o número que carrega o argumento, e diga o "
-                       "resto por comparação ('acima do teto', 'o maior desde 2005')")
-        ls = [len(f.split()) for f in frases]
-        cv = statistics.pstdev(ls) / statistics.mean(ls)
-        if cv < 0.3:
-            out.append("frases quase todas do mesmo tamanho: depois de uma frase longa, feche a ideia com uma curta")
+        out.append(f"voz: \"porque\" ou \"por isso\" {n} vezes; a causa vem num verbo que a diz ou na ordem dos fatos")
+    nums = len(_NUMERO_SOLTO.findall(_sem_datas(texto)))
+    if len(frases) >= 6 and nums / len(frases) > 1.0:
+        out.append(f"voz: {nums / len(frases):.1f} número por frase, e a voz pede perto de um a cada duas; fica o número "
+                   "que carrega o argumento, e o resto vai por comparação (\"o maior desde 2005\")")
+    ls = [len(f.split()) for f in frases]
+    longas = sum(1 for x in ls if x > 25)
+    if len(ls) >= 6 and longas * 2 > len(ls):
+        out.append(f"voz: {longas} de {len(ls)} frases passam de 25 palavras; a maioria fica abaixo")
+    if len(ls) >= 8 and statistics.pstdev(ls) / statistics.mean(ls) < 0.3:
+        out.append("voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia")
     return out
 
 
@@ -413,6 +456,9 @@ def _em_por_cento(valores: list[tuple[float, int]]) -> set[float]:
     return out
 
 
+UNIDADE_DE_CIMA = re.compile(r"\s*(?:bilh(?:ão|ões)|bi\b|milh(?:ão|ões)|mi\b|trilh(?:ão|ões)|tri\b)", re.I)
+
+
 def numeros_fora(textos: list[str], dados: str) -> list[str]:
     """Números e datas do texto que não estão nos dados, com a folga de arredondamento da casa decimal usada."""
     ponto = [(float(f"{a}.{b}"), len(b)) for a, b in PONTO_DECIMAL.findall(_sem_datas(dados))]
@@ -423,11 +469,17 @@ def numeros_fora(textos: list[str], dados: str) -> list[str]:
     for t in textos:
         for d, m in sorted(_datas(t) - datas):
             out.append(f"{d}/{m}")
-        for bruto, v, casas in _numeros(t):
+        st = _sem_datas(t)
+        for m in NUM.finditer(st):
+            inteiro, dec = m.group(1), m.group(2) or ""
+            bruto, v, casas = m.group(0), float(inteiro.replace(".", "") + ("." + dec if dec else "")), len(dec)
             if casas == 0 and v <= 12:
                 continue
             folga = 0.5 * 10 ** -casas + 1e-9
-            if not any(abs(v - b) <= folga for b in base):
+            # "R$ 8,4 bilhões" no texto vem de "R$ 8.369,7 milhões" na tabela: o número dito na unidade de cima
+            # confere com o da unidade de baixo, arredondado (no texto de 25/11/2026, a falta disso travou 176 correções).
+            mil = 1000 if UNIDADE_DE_CIMA.match(st, m.end()) else 0
+            if not any(abs(v - b) <= folga or (mil and abs(v * mil - b) <= folga * mil) for b in base):
                 out.append(bruto)
     return list(dict.fromkeys(out))
 
