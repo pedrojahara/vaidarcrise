@@ -12,6 +12,22 @@ export PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 export LANG=pt_BR.UTF-8
 mkdir -p logs
 
+# Passos que falharam sem derrubar a rodada. A rodada SEGUE (o post do dia vale
+# mais que a completude), mas o exit code deixa de fingir sucesso: com exit 0 o
+# unico canal que sobrava era a notificacao do macOS, efemera, e em 30/11/2026 a
+# limpeza da lista do Resend estourou ConnectionError e ninguem soube — os
+# "unsubscribed" nao foram removidos, e o proprio script diz que a LGPD exige.
+# Com exit!=0 o scan de launchctl do health_check ve, e tres dias seguidos viram
+# pedido ao Pedro (regra de 23/11).
+#
+# O `git pull` NAO entra aqui de proposito: "seguindo com a copia local" e um
+# fallback desenhado, e marca-lo faria a rodada sair !=0 em toda manha sem rede.
+falhas=()
+aviso() {
+  echo "aviso: $1"
+  falhas+=("$1")
+}
+
 # O dia terminou quando o registro tem a linha "fim" de hoje e, com o e-mail diário ligado, o e-mail de hoje saiu.
 dia_completo() {
   local hoje=$(date +%Y-%m-%d)
@@ -96,14 +112,14 @@ fi
 # reconfere as fontes dos textos feitos na nuvem e, se o texto de hoje faltar, tenta de novo (o guarda de --hoje).
 # Antes, a memória do momento junta os fatos do dia; no domingo, revê as histórias.
 if [[ "${1:-}" != "--sem-llm" ]]; then
-  .venv/bin/python src/memoria.py dia || echo "aviso: a memória do dia falhou"
+  .venv/bin/python src/memoria.py dia || aviso "a memória do dia falhou"
   if [[ "$(date +%u)" == "7" ]]; then
-    .venv/bin/python src/memoria.py historias --semana || echo "aviso: a revisão das histórias falhou"
+    .venv/bin/python src/memoria.py historias --semana || aviso "a revisão das histórias falhou"
   fi
   # Texto feito na nuvem (que não abre as fontes): o Mac abre as fontes e tira a frase que não confere.
-  .venv/bin/python src/fundo.py --reconfere --grava || echo "aviso: a reconferência das fontes falhou"
-  /usr/bin/caffeinate -i .venv/bin/python src/fundo.py --hoje --grava --limite-min 65 || echo "aviso: o texto do dia falhou"
-  .venv/bin/python src/build_site.py > /dev/null || echo "aviso: o site não foi gerado de novo"
+  .venv/bin/python src/fundo.py --reconfere --grava || aviso "a reconferência das fontes falhou"
+  /usr/bin/caffeinate -i .venv/bin/python src/fundo.py --hoje --grava --limite-min 65 || aviso "o texto do dia falhou"
+  .venv/bin/python src/build_site.py > /dev/null || aviso "o site não foi gerado de novo"
   git add -A runs base/memoria docs
   if ! git diff --cached --quiet; then
     git commit -q -m "Texto do dia conferido de $(date '+%d/%m/%Y')"
@@ -118,13 +134,14 @@ fi
 # no Chaves do Mac (serviço vaidarcrise-resend) e só vive no ambiente destes comandos. Quem saiu da lista é apagado
 # (a LGPD pede), e o --saude confere o domínio, a lista e o serviço de inscrição para o e-mail de amanhã.
 avisa_email() {
+  falhas+=("$1")
   echo "aviso ao Pedro: $1"
   /usr/bin/osascript -e "display notification \"${1//\"/}\" with title \"Vai dar crise?\" subtitle \"E-mail do fato do dia\"" || true
 }
 if [[ "$(jq -r '.envio_diario' config/newsletter.json)" == "true" ]]; then
   if chave_resend=$(security find-generic-password -a vaidarcrise -s vaidarcrise-resend -w 2>/dev/null); then
     RESEND_API_KEY="$chave_resend" .venv/bin/python src/newsletter.py --hoje || avisa_email "o e-mail de hoje não saiu (veja logs/run)"
-    RESEND_API_KEY="$chave_resend" .venv/bin/python src/newsletter.py --limpa || echo "aviso: a limpeza da lista falhou"
+    RESEND_API_KEY="$chave_resend" .venv/bin/python src/newsletter.py --limpa || aviso "a limpeza da lista falhou"
     saude=$(RESEND_API_KEY="$chave_resend" .venv/bin/python src/newsletter.py --saude 2>&1) || avisa_email "${saude//$'\n'/; }"
     unset chave_resend
   else
@@ -132,3 +149,9 @@ if [[ "$(jq -r '.envio_diario' config/newsletter.json)" == "true" ]]; then
   fi
 fi
 echo "=== $(date '+%Y-%m-%dT%H:%M:%S%z') fim (direção ${direcao})"
+# A linha "fim" sai ANTES do exit: e ela que dia_completo() grepa, e a rodada de
+# fato terminou. Suprimi-la faria o --coletar rodar tudo de novo, ate 2x no dia.
+if (( ${#falhas[@]} )); then
+  echo "=== $(date '+%Y-%m-%dT%H:%M:%S%z') ${#falhas[@]} passo(s) falharam: ${falhas[*]}"
+  exit 1
+fi
