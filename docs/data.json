@@ -2,7 +2,7 @@
  "direcao": "subindo",
  "desde": "2026-06",
  "pergunta": "Para que lado anda o risco de recessão no Brasil: as pressões que costumam vir antes de uma recessão estão piorando ou melhorando?",
- "atualizado_em": "2026-11-30T04:00:04-03:00",
+ "atualizado_em": "2026-12-01T04:00:05-03:00",
  "soma": 3,
  "pioraram": 3,
  "melhoraram": 0,
@@ -14,36 +14,36 @@
    "lado": "piorou",
    "medidas": {
     "divida": {
-     "agora": 82.95,
-     "dia": "2026-09-01",
-     "ref": "2026-09",
-     "antes": 81.95,
-     "dia_antes": "2026-06-01",
-     "ref_antes": "2026-06",
-     "mudanca": 1.0,
+     "agora": 83.7,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 82.55,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": 1.15,
      "corte": 0.9451,
      "lado": 1,
      "como": "pontos"
     },
     "primario": {
-     "agora": 0.52,
-     "dia": "2026-09-01",
-     "ref": "2026-09",
-     "antes": 1.19,
-     "dia_antes": "2026-06-01",
-     "ref_antes": "2026-06",
-     "mudanca": -0.67,
+     "agora": 0.4,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 0.67,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": -0.27,
      "corte": 0.3113,
-     "lado": -1,
+     "lado": 0,
      "como": "pontos"
     }
    },
    "folga": {
     "serie": "divida_bruta",
-    "valor": 82.95,
-    "ref": "2026-09",
+    "valor": 83.7,
+    "ref": "2026-10",
     "desde": "2006",
-    "meses": 238,
+    "meses": 239,
     "pior_que_pct": 96,
     "recorde_ruim": false,
     "recorde_bom": false
@@ -86,13 +86,13 @@
    "lado": "piorou",
    "medidas": {
     "dolar": {
-     "agora": 5.543,
-     "dia": "2026-11-27",
+     "agora": 5.5501,
+     "dia": "2026-11-30",
      "ref": "2026-11",
      "antes": 5.1816,
      "dia_antes": "2026-08-31",
      "ref_antes": "2026-08",
-     "mudanca": 6.9747,
+     "mudanca": 7.1117,
      "corte": 4.7657,
      "lado": 1,
      "como": "pct",
@@ -134,13 +134,13 @@
    "lado": "piorou",
    "medidas": {
     "inflacao": {
-     "agora": 5.4092,
-     "dia": "2026-11-19",
+     "agora": 5.4183,
+     "dia": "2026-11-27",
      "ref": "2026-11",
      "antes": 4.553,
      "dia_antes": "2026-08-31",
      "ref_antes": "2026-08",
-     "mudanca": 0.8562,
+     "mudanca": 0.8653,
      "corte": 0.3169,
      "lado": 1,
      "como": "pontos"
@@ -148,7 +148,7 @@
    },
    "folga": {
     "serie": "focus_ipca_12m",
-    "valor": 5.4092,
+    "valor": 5.4183,
     "ref": "2026-11",
     "desde": "2001",
     "meses": 300,
@@ -165,12 +165,12 @@
    "medidas": {
     "juro": {
      "agora": 13.75,
-     "dia": "2026-11-30",
-     "ref": "2026-11",
-     "antes": 14.0,
-     "dia_antes": "2026-08-31",
-     "ref_antes": "2026-08",
-     "mudanca": -0.25,
+     "dia": "2026-12-01",
+     "ref": "2026-12",
+     "antes": 13.75,
+     "dia_antes": "2026-09-30",
+     "ref_antes": "2026-09",
+     "mudanca": 0.0,
      "corte": 0.8339,
      "lado": 0,
      "como": "pontos"
@@ -178,7 +178,7 @@
    },
    "folga": {
     "serie": "juro_real",
-    "valor": 7.912781806521618,
+    "valor": 7.903466475934429,
     "ref": "2026-11",
     "desde": "2002",
     "meses": 299,
@@ -297,17 +297,12 @@
  },
  "pressao_noticias": {
   "sentido": "igual",
-  "fatores": {
-   "juro": "igual",
-   "contas": "igual",
-   "credito": "igual",
-   "atividade": "igual"
-  }
+  "fatores": {}
  },
  "post_do_dia": {
   "tipo": "Fato do dia",
-  "titulo": "BB exige mais garantias enquanto governo amplia apoio ao crédito",
-  "url": "https://vaidarcrise.com.br/2026-11-30/",
-  "escrito_por_llm": true
+  "titulo": "O risco de recessão está subindo",
+  "url": "https://vaidarcrise.com.br/2026-12-01/",
+  "escrito_por_llm": false
  }
 }
