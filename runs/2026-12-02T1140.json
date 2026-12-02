@@ -1,0 +1,4908 @@
+{
+ "id": "2026-12-02T1140",
+ "gerado_em": "2026-12-02T11:40:53-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-02T11:41:12-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 1.6952,
+     "numeroRespondentes": 116
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 0.8988,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 1.7,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 2.0,
+     "numeroRespondentes": 79
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 77
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 5.1715,
+     "numeroRespondentes": 147
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 5.1885,
+     "numeroRespondentes": 146
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 4.0,
+     "numeroRespondentes": 135
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 3.925,
+     "numeroRespondentes": 118
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 13.75,
+     "numeroRespondentes": 144
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 13.0,
+     "numeroRespondentes": 143
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 11.25,
+     "numeroRespondentes": 127
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 10.75,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 10.25,
+     "numeroRespondentes": 113
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 5.6,
+     "numeroRespondentes": 120
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 5.5,
+     "numeroRespondentes": 119
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 5.512,
+     "numeroRespondentes": 97
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 5.55,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 5.6,
+     "numeroRespondentes": 92
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-11-27",
+    "Mediana": 5.4183,
+    "numeroRespondentes": 136
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-02T14:40:53+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Valor": 32,
+    "InfoMoney": 39,
+    "Poder360": 36,
+    "Gazeta do Povo": 24,
+    "Estadão": 33,
+    "g1": 29,
+    "Folha": 36,
+    "Agência Brasil": 11
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 100
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 20
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 100
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 33,
+     "na_janela": 16
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 35
+    },
+    "GDELT": {
+     "http": 429,
+     "erro": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+    }
+   },
+   "n_itens": 240
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-11-30",
+   "2026-12-01"
+  ],
+  "no_acervo": 785,
+  "na_cesta": 240,
+  "coletas_24h": 28
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "24ebff3e8c61925bfe43c54804b7bd8b184c15ec8caa864ae7f06be79d0cdfae",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.25528349999999994,
+   "turnos": 2,
+   "duracao_s": 45,
+   "modelos": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "6ca1dbb5-ba9d-49cd-b018-ae7883c0c0d7"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n004",
+      "n016",
+      "n029"
+     ],
+     "outras_ids": [
+      "n080",
+      "n037"
+     ],
+     "titulo_evento": "Ibovespa cai 2,08% e dólar sobe a R$ 5,587 após discurso de Trabuco",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O futuro ministro da Fazenda não apresentou medidas concretas para as contas, e quem investe vendeu ações e comprou dólar. O recuo do dólar da semana passada perdeu força, e o crédito pode seguir caro."
+    },
+    {
+     "noticia_ids": [
+      "n042",
+      "n062",
+      "n081",
+      "n046"
+     ],
+     "outras_ids": [
+      "n028",
+      "n033",
+      "n052",
+      "n056",
+      "n059",
+      "n073",
+      "n057"
+     ],
+     "titulo_evento": "Trabuco promete cumprir metas fiscais e estabilizar a dívida, sem detalhar medidas",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": true,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O futuro ministro da Fazenda falou em conter o crescimento dos gastos e estabilizar a dívida, mas sem valor, prazo ou ato. Sem medida, o efeito sobre a atividade fica pequeno por enquanto."
+    },
+    {
+     "noticia_ids": [
+      "n181",
+      "n198",
+      "n205",
+      "n185"
+     ],
+     "outras_ids": [
+      "n137",
+      "n170"
+     ],
+     "titulo_evento": "Brasil cria só 3.271 empregos formais em outubro, o pior resultado desde 2020",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "emprego",
+     "direcao": 1,
+     "magnitude": 2,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "As vagas com carteira assinada caíram 96% contra outubro do ano passado, e o ministro do Trabalho culpou a desaceleração e o juro alto. Menos contratação enfraquece a renda e o consumo."
+    },
+    {
+     "noticia_ids": [
+      "n197",
+      "n215",
+      "n221",
+      "n214"
+     ],
+     "outras_ids": [
+      "n173",
+      "n194",
+      "n147"
+     ],
+     "titulo_evento": "Dívida bruta do governo vai a 83,7% do PIB em outubro, maior nível em cinco anos",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": true,
+     "duplicata_de": null,
+     "porque": "A dívida cresce com os juros altos que o governo paga, e isso limita o espaço para gastar e investir."
+    },
+    {
+     "noticia_ids": [
+      "n223",
+      "n211",
+      "n224"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Focus: inflação de 2026 vai a 5,17% e a de 2027 sobe pela sétima semana",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "juro_inflacao",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os bancos esperam preços subindo mais, e o Banco Central tende a manter o juro alto por mais tempo. A estimativa de crescimento do PIB também recuou em 2027."
+    },
+    {
+     "noticia_ids": [
+      "n034",
+      "n061",
+      "n098"
+     ],
+     "outras_ids": [
+      "n174",
+      "n176"
+     ],
+     "titulo_evento": "Líder do PT na Câmara levará a Moretti proposta de ajuste fiscal de R$ 1 tri",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "congresso",
+     "instrumento": "regra_fiscal",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O líder do PT na Câmara disse que levará uma proposta de R$ 1 trilhão ao ministro do Orçamento, sem detalhar as medidas. Se houver ajuste novo, as contas melhoram, mas o texto ainda não existe."
+    },
+    {
+     "noticia_ids": [
+      "n156",
+      "n153"
+     ],
+     "outras_ids": [
+      "n163"
+     ],
+     "titulo_evento": "Relator sugere PEC para controlar despesas administrativas, emendas e precatórios",
+     "estagio": "rumor",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "congresso",
+     "instrumento": "regra_fiscal",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A ideia de uma PEC de contenção de gastos entrou na pauta de Trabuco e Durigan, mas ainda é conversa. Se passar, as contas do governo ficam mais firmes."
+    },
+    {
+     "noticia_ids": [
+      "n087",
+      "n146",
+      "n071",
+      "n186"
+     ],
+     "outras_ids": [
+      "n158",
+      "n040",
+      "n187"
+     ],
+     "titulo_evento": "Caixa avalia comprar o BRB, e captação de R$ 30 bi custaria R$ 4,1 bi por ano",
+     "estagio": "rumor",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "credito_publico",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "crise_do_brb",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O BRB e a Caixa assinaram acordo de confidencialidade para avaliar a compra. Se a Caixa captar R$ 30 bi, a conta de R$ 4,1 bi por ano cai sobre um banco público."
+    },
+    {
+     "noticia_ids": [
+      "n082"
+     ],
+     "outras_ids": [
+      "n005"
+     ],
+     "titulo_evento": "Empresas com dívida em atraso chegam a 9,5 milhões em outubro, recorde da Serasa",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O atraso nas dívidas das empresas bateu a maior marca da série, com alta de 12%. Com mais empresas devendo, o crédito fica mais restrito e o investimento perde fôlego."
+    },
+    {
+     "noticia_ids": [
+      "n032"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Confiança do comércio cai em novembro pela quinta vez seguida",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os comerciantes citam o aumento de custos com a escala 5x2 e a insegurança sobre a reforma tributária. Com menos confiança, as lojas tendem a investir e contratar menos."
+    },
+    {
+     "noticia_ids": [
+      "n027",
+      "n035"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Firjan estima que El Niño pode cortar até 1,1% do PIB, ou R$ 143 bi",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "natureza",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "safra-2026-27",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Federação das Indústrias do Estado do Rio de Janeiro calcula que o clima pode reduzir investimentos e produção, com o Centro-Oeste mais exposto."
+    },
+    {
+     "noticia_ids": [
+      "n166"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "StoneX vê safra recorde de soja de 186 milhões de toneladas em 2026/27",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "natureza",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "safra-2026-27",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A consultoria StoneX diz que o clima seguiu favorável em novembro, apesar do El Niño. Uma safra grande sustenta a renda do campo e as exportações."
+    },
+    {
+     "noticia_ids": [
+      "n135",
+      "n128",
+      "n100"
+     ],
+     "outras_ids": [
+      "n104"
+     ],
+     "titulo_evento": "Governo detalha contenção de R$ 12,6 bi no Orçamento e libera R$ 3,43 bi",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "gasto",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261125-02",
+     "porque": "O governo federal publicou decreto que reduz a contenção de despesas em R$ 3,43 bi e encerra o faseamento. Os ministérios têm mais dinheiro para gastar até o fim do ano."
+    },
+    {
+     "noticia_ids": [
+      "n066",
+      "n067"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Vagas abertas nos EUA chegam ao maior nível em quase dois anos e meio",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O mercado de trabalho americano segue forte, o que reforça as apostas de alta de juros pelo banco central dos EUA em dezembro. Juro maior lá fora pressiona o dólar e o juro aqui."
+    },
+    {
+     "noticia_ids": [
+      "n209",
+      "n217"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Banco Central vende US$ 1,5 bi em dois leilões de linha",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "banco_central",
+     "decisor": "banco_central",
+     "instrumento": "juros_cambio",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Banco Central vendeu dólares com compromisso de recompra, o que ajuda a segurar o câmbio e a conter a pressão sobre os preços."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261202-01",
+  "ev-20261202-02",
+  "ev-20261202-03",
+  "ev-20261202-04",
+  "ev-20261202-05",
+  "ev-20261202-06",
+  "ev-20261202-07",
+  "ev-20261202-08",
+  "ev-20261202-09",
+  "ev-20261202-10",
+  "ev-20261202-11",
+  "ev-20261202-12",
+  "ev-20261202-13"
+ ],
+ "eventos_descartados": [
+  {
+   "noticia_ids": [
+    "n197",
+    "n215",
+    "n221",
+    "n214"
+   ],
+   "outras_ids": [
+    "n173",
+    "n194",
+    "n147"
+   ],
+   "titulo_evento": "Dívida bruta do governo vai a 83,7% do PIB em outubro, maior nível em cinco anos",
+   "estagio": "dado",
+   "chance_aprovacao": null,
+   "origem": "dados",
+   "decisor": "nenhum",
+   "instrumento": "nenhum",
+   "objetivo": "",
+   "fator": "contas",
+   "direcao": 1,
+   "magnitude": 1,
+   "historia": "contas_governo",
+   "tema_novo": "",
+   "marco": false,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": true,
+   "duplicata_de": null,
+   "porque": "A dívida cresce com os juros altos que o governo paga, e isso limita o espaço para gastar e investir.",
+   "motivo": "já medido pelos indicadores",
+   "fontes": [
+    {
+     "veiculo": "g1",
+     "titulo": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
+     "publicado_em": "2026-11-30T15:47+00:00"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Dívida bruta do governo sobe a 83,7% do PIB em outubro",
+     "url": "https://www.estadao.com.br/economia/bc-divida-bruta-governo-sobe-pib-outubro-2026/",
+     "publicado_em": "2026-11-30T13:16+00:00"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Dívida bruta brasileira atinge 83,7% do PIB em outubro",
+     "url": "https://www.infomoney.com.br/economia/divida-bruta-brasileira-atinge-837-do-pib-em-outubro/",
+     "publicado_em": "2026-11-30T12:28+00:00"
+    },
+    {
+     "veiculo": "Gazeta do Povo",
+     "titulo": "Dívida pública chega a 83,7% do PIB, maior patamar desde a pandemia",
+     "url": "https://www.gazetadopovo.com.br/economia/divida-publica-chega-a-83-7-do-pib-maior-patamar-desde-a-pandemia/",
+     "publicado_em": "2026-11-30T13:19+00:00"
+    }
+   ]
+  },
+  {
+   "noticia_ids": [
+    "n135",
+    "n128",
+    "n100"
+   ],
+   "outras_ids": [
+    "n104"
+   ],
+   "titulo_evento": "Governo detalha contenção de R$ 12,6 bi no Orçamento e libera R$ 3,43 bi",
+   "estagio": "decidido",
+   "chance_aprovacao": null,
+   "origem": "politica",
+   "decisor": "governo_federal",
+   "instrumento": "gasto",
+   "objetivo": "",
+   "fator": "contas",
+   "direcao": 1,
+   "magnitude": 1,
+   "historia": "contas_governo",
+   "tema_novo": "",
+   "marco": false,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261125-02",
+   "porque": "O governo federal publicou decreto que reduz a contenção de despesas em R$ 3,43 bi e encerra o faseamento. Os ministérios têm mais dinheiro para gastar até o fim do ano.",
+   "motivo": "mesmo fato do evento ev-20261125-02",
+   "fontes": [
+    {
+     "veiculo": "Estadão",
+     "titulo": "Governo Lula detalhe contenção de R$ 12,6 bi no Orçamento de 2026; veja ministérios mais afetados",
+     "url": "https://www.estadao.com.br/economia/governo-lula-detalhe-contencao-de-r-126-bi-no-orcamento-de-2026-veja-ministerios-mais-afetados/",
+     "publicado_em": "2026-12-01T02:47+00:00"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra faseamento",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
+     "publicado_em": "2026-12-01T04:41+00:00"
+    },
+    {
+     "veiculo": "Agência Brasil",
+     "titulo": "Governo publica programação orçamentária, com liberação de R$ 3,43 bi",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcamentaria-com-liberacao-de-r-343-bi",
+     "publicado_em": "2026-12-01T11:23-03:00"
+    }
+   ]
+  }
+ ],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.099285274025721,
+     "ref": "2026-09",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.21222045815891427
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-02",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -0.04999999999999982,
+     "ref": "2026-10",
+     "nivel": 4.63,
+     "antes": 4.68,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.0018750354545562322
+    }
+   ],
+   "ruim": -0.646262172739573,
+   "cenario_ruim": -1.936810347154383,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.8605488709830245,
+    "ref": "2026-09"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.9651666666666667,
+    "ref": "2026-11-27",
+    "ano": 1.6952,
+    "ano_seguinte": 0.8988
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.903466475934429,
+    "ref": "2026-12-02",
+    "selic": 13.75,
+    "inflacao_esperada": 5.4183,
+    "focus_data": "2026-11-27"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.16000000000000014,
+    "ref": "2026-12-01",
+    "nivel": 7.59,
+    "mediana": 7.43,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 7.981384525887147,
+    "ref": "2026-12-01",
+    "nivel": 5.5686
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.409999999999997,
+    "ref": "2026-10",
+    "nivel": 83.7
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": 4.955150476757897,
+    "ref": "2026-10",
+    "nivel": 224.9099476289
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.7,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 82.55,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.1500000000000057,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.7,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.5686,
+       "dia": "2026-12-01",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 7.4832558049759745,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.59,
+       "dia": "2026-12-01",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.040000000000000036,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.59,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 84,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.4183,
+       "dia": "2026-11-27",
+       "ref": "2026-11",
+       "antes": 4.553,
+       "dia_antes": "2026-08-31",
+       "ref_antes": "2026-08",
+       "mudanca": 0.8653000000000004,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.4183,
+      "ref": "2026-11",
+      "desde": "2001",
+      "meses": 300,
+      "pior_que_pct": 67,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-02",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.903466475934429,
+      "ref": "2026-11",
+      "desde": "2002",
+      "meses": 299,
+      "pior_que_pct": 63,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.77734,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 110.31795,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": -0.8605488709830356,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 365019.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 369742.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -1.2773771981543836,
+       "corte": 2.97645,
+       "lado": 0,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "mercado": {
+    "saldo": 0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261202-01",
+     "ev-20261202-13"
+    ]
+   },
+   "contas": {
+    "saldo": -0.3875,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261202-05",
+     "ev-20261202-02",
+     "ev-20261202-06"
+    ]
+   },
+   "emprego": {
+    "saldo": 2.0,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20261202-03"
+    ]
+   },
+   "juro": {
+    "saldo": 1.0,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20261202-04"
+    ]
+   },
+   "credito": {
+    "saldo": 0.55,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261202-08",
+     "ev-20261202-07"
+    ]
+   },
+   "atividade": {
+    "saldo": 0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261202-10",
+     "ev-20261202-09",
+     "ev-20261202-11"
+    ]
+   },
+   "externo": {
+    "saldo": 1.0,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20261202-12"
+    ]
+   }
+  },
+  "saldo": 5.4125,
+  "sentido": "piora",
+  "n": 13
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,1% em um ano (prévia do PIB, de julho a setembro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,9% no trimestre até setembro, contra os 3 meses anteriores. É a maior queda desde maio de 2021.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,9% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,6% em um ano até outubro (IPCA). Um ano antes, a alta era de 4,7%: os preços sobem no mesmo ritmo.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,4%), a Selic de 13,75% rende 7,9% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,6% ao ano acima da inflação para pegar dinheiro até 2035 (1/12). É 0,2 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,57 em 1/12, 8,0% mais caro que no começo de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,7% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 5,0% mais caros em 6 meses até outubro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-02T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "título com 82 caracteres: Trabuco promete cumprir metas fiscais e estabilizar a dívida",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Líder do PT na Câmara levará a Moretti proposta de ajuste fi",
+   "sigla que a leitora não conhece (PT): escreva o nome por extenso, se ele explica: Líder do PT na Câmara levará a Moretti proposta de ajuste fi",
+   "título com 81 caracteres: Relator sugere PEC para controlar despesas administrativas, ",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Relator sugere PEC para controlar despesas administrativas, ",
+   "sigla que a leitora não conhece (PEC): escreva o nome por extenso, se ele explica: Relator sugere PEC para controlar despesas administrativas, ",
+   "sigla que a leitora não conhece (BRB): escreva o nome por extenso, se ele explica: Caixa avalia comprar o BRB, e captação de R$ 30 bi custaria "
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261202-01",
+    "titulo": "Ibovespa cai 2,08% e dólar sobe a R$ 5,587 após discurso de Trabuco",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O futuro ministro da Fazenda não apresentou medidas concretas para as contas, e quem investe vendeu ações e comprou dólar. O recuo do dólar da semana passada perdeu força, e o crédito pode seguir caro.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Agência Brasil",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Discurso de Trabuco frustra mercado e aumenta pressão por ajuste fiscal",
+      "url": "https://www.gazetadopovo.com.br/economia/discurso-de-trabuco-frustra-mercado-e-aumenta-pressao-por-ajuste-fiscal/",
+      "publicado_em": "2026-12-02T01:25+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Dólar sobe 0,33% e fecha a R$ 5,587; Ibovespa cai 2,08%",
+      "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/",
+      "publicado_em": "2026-12-01T21:23+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas",
+      "publicado_em": "2026-12-01T19:40-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261202-02",
+    "titulo": "Trabuco promete cumprir metas fiscais e estabilizar a dívida, sem detalhar medidas",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O futuro ministro da Fazenda falou em conter o crescimento dos gastos e estabilizar a dívida, mas sem valor, prazo ou ato. Sem medida, o efeito sobre a atividade fica pequeno por enquanto.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": true,
+    "n_manchetes": 11,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "“Tenho relação de longa data e confiança mútua com Lula”, diz Trabuco",
+      "url": "https://www.poder360.com.br/poder-governo/tenho-relacao-de-longa-data-e-confianca-mutua-com-lula-diz-trabuco/",
+      "publicado_em": "2026-12-01T18:20+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Responsabilidade fiscal não é escolha, é condição necessária para país ter crescimento sustentável, diz Trabuco",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/trabuco-evento-febraban.ghtml",
+      "publicado_em": "2026-12-01T16:19+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Temos compromisso de conter crescimento das despesas e estabilizar dívida pública, diz Trabuco",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/seremos-capazes-de-transformar-energia-produtiva-do-brasil-em-pib-e-crescimento-diz-trabuco.shtml",
+      "publicado_em": "2026-12-01T13:47-03:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Trabuco defende metas fiscais e promete conter gastos para estabilizar dívida",
+      "url": "https://www.gazetadopovo.com.br/economia/trabuco-defende-metas-fiscais-promete-conter-gastos-estabilizar-divida/",
+      "publicado_em": "2026-12-01T17:53+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261202-03",
+    "titulo": "Brasil cria só 3.271 empregos formais em outubro, o pior resultado desde 2020",
+    "estagio": "dado",
+    "tamanho": 2,
+    "fator": "emprego",
+    "origem": "dados",
+    "assunto": "Emprego",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "As vagas com carteira assinada caíram 96% contra outubro do ano passado, e o ministro do Trabalho culpou a desaceleração e o juro alto. Menos contratação enfraquece a renda e o consumo.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 6,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Fim da 6 X 1 não impactou resultado do Caged, diz ministro",
+      "url": "https://www.poder360.com.br/poder-economia/fim-da-6-x-1-nao-impactou-resultado-do-caged-diz-ministro/",
+      "publicado_em": "2026-11-30T18:17+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+      "publicado_em": "2026-11-30T15:30-03:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Brasil registra 3.271 novos empregos em outubro e tem pior mês em série iniciada em 2020",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/brasil-registra-3271-novos-empregos-em-outubro-e-tem-pior-mes-em-serie-iniciada-em-2020.shtml",
+      "publicado_em": "2026-11-30T14:44-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Brasil 3 mil empregos no mês de outubro",
+      "url": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+      "publicado_em": "2026-11-30T17:43+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": null,
+    "titulo": "Dívida bruta do governo vai a 83,7% do PIB em outubro, maior nível em cinco anos",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "dados",
+    "assunto": "Contas do governo",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "A dívida cresce com os juros altos que o governo paga, e isso limita o espaço para gastar e investir.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "g1"
+    ],
+    "descartado": "já medido pelos indicadores",
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
+      "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
+      "publicado_em": "2026-11-30T15:47+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Dívida bruta do governo sobe a 83,7% do PIB em outubro",
+      "url": "https://www.estadao.com.br/economia/bc-divida-bruta-governo-sobe-pib-outubro-2026/",
+      "publicado_em": "2026-11-30T13:16+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Dívida bruta brasileira atinge 83,7% do PIB em outubro",
+      "url": "https://www.infomoney.com.br/economia/divida-bruta-brasileira-atinge-837-do-pib-em-outubro/",
+      "publicado_em": "2026-11-30T12:28+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Dívida pública chega a 83,7% do PIB, maior patamar desde a pandemia",
+      "url": "https://www.gazetadopovo.com.br/economia/divida-publica-chega-a-83-7-do-pib-maior-patamar-desde-a-pandemia/",
+      "publicado_em": "2026-11-30T13:19+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261202-04",
+    "titulo": "Focus: inflação de 2026 vai a 5,17% e a de 2027 sobe pela sétima semana",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Os bancos esperam preços subindo mais, e o Banco Central tende a manter o juro alto por mais tempo. A estimativa de crescimento do PIB também recuou em 2027.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Estadão",
+     "Gazeta do Povo",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Mercado eleva projeção de inflação para 5,17% em 2026",
+      "url": "https://www.poder360.com.br/poder-economia/mercado-eleva-projecao-de-inflacao-para-517-em-2026/",
+      "publicado_em": "2026-11-30T12:24+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Escolha de Trabuco para a Fazenda não interrompe pessimismo do mercado, aponta Focus",
+      "url": "https://www.gazetadopovo.com.br/economia/escolha-trabuco-fazenda-nao-interrompe-pessimismo-mercado/",
+      "publicado_em": "2026-11-30T13:35+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+      "url": "https://www.estadao.com.br/economia/focus-mercado-eleva-projecao-dolar-2026-espera-inflacao-maior-2027/",
+      "publicado_em": "2026-11-30T12:24+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261202-05",
+    "titulo": "Líder do PT na Câmara levará a Moretti proposta de ajuste fiscal de R$ 1 tri",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O líder do PT na Câmara disse que levará uma proposta de R$ 1 trilhão ao ministro do Orçamento, sem detalhar as medidas. Se houver ajuste novo, as contas melhoram, mas o texto ainda não existe.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-diz-que-levara-a-moretti-proposta-de-ajuste-fiscal-de-r-1-tri-sem-detalhar-medidas.shtml",
+      "publicado_em": "2026-12-01T19:05-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "PT apresenta propostas de ajuste fiscal ao governo na 4ª feira",
+      "url": "https://www.poder360.com.br/poder-governo/pt-apresenta-propostas-de-ajuste-fiscal-ao-governo-na-4a-feira/",
+      "publicado_em": "2026-12-01T16:22+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes",
+      "url": "https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/",
+      "publicado_em": "2026-12-01T11:43+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261202-06",
+    "titulo": "Relator sugere PEC para controlar despesas administrativas, emendas e precatórios",
+    "estagio": "rumor",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A ideia de uma PEC de contenção de gastos entrou na pauta de Trabuco e Durigan, mas ainda é conversa. Se passar, as contas do governo ficam mais firmes.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Estadão",
+     "Gazeta do Povo"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Relator do projeto fiscal sugere PEC de controle de despesas administrativas, emendas e precatórios",
+      "url": "https://www.estadao.com.br/economia/relator-do-projeto-fiscal-sugere-pec-de-controle-de-despesas-administrativas-emendas-e-precatorios/",
+      "publicado_em": "2026-11-30T22:08+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Trabuco e Durigan se encontram em São Paulo nesta terça e devem discutir PEC de contenção de gastos",
+      "url": "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
+      "publicado_em": "2026-11-30T22:54+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261202-07",
+    "titulo": "Caixa avalia comprar o BRB, e captação de R$ 30 bi custaria R$ 4,1 bi por ano",
+    "estagio": "rumor",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O BRB e a Caixa assinaram acordo de confidencialidade para avaliar a compra. Se a Caixa captar R$ 30 bi, a conta de R$ 4,1 bi por ano cai sobre um banco público.",
+    "historia": "crise_do_brb",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "BRB confirma acordo de confidencialidade com a Caixa",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-confirma-acordo-de-confidencialidade-com-caixa",
+      "publicado_em": "2026-12-01T13:09-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "BRB assina acordo com Caixa para avaliar possível investimento",
+      "url": "https://www.poder360.com.br/poder-economia/brb-assina-acordo-com-caixa-para-avaliar-possivel-investimento/",
+      "publicado_em": "2026-12-01T00:30+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Captação para comprar BRB custaria R$ 4,1 bi por ano à Caixa em encargos financeiros",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/captacao-para-comprar-brb-custaria-r-41-bi-por-ano-a-caixa-em-encargos-financeiros.shtml",
+      "publicado_em": "2026-12-01T15:04-03:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Caixa discute manter BRB como subsidiária e captar recursos para cobrir eventuais prejuízos",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/caixa-discute-manter-brb-como-subsidiaria-e-captar-recursos-para-cobrir-eventuais-prejuizos.shtml",
+      "publicado_em": "2026-11-30T17:35-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20261202-08",
+    "titulo": "Empresas com dívida em atraso chegam a 9,5 milhões em outubro, recorde da Serasa",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O atraso nas dívidas das empresas bateu a maior marca da série, com alta de 12%. Com mais empresas devendo, o crédito fica mais restrito e o investimento perde fôlego.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Estadão",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Inadimplência recorde: como proteger suas vendas a prazo",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/01/inadimplencia-recorde-como-proteger-suas-vendas-a-prazo-1.ghtml",
+      "publicado_em": "2026-12-01T13:46+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20261202-09",
+    "titulo": "Confiança do comércio cai em novembro pela quinta vez seguida",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Os comerciantes citam o aumento de custos com a escala 5x2 e a insegurança sobre a reforma tributária. Com menos confiança, as lojas tendem a investir e contratar menos.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Gazeta do Povo"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Escala 5×2 e reforma tributária derrubam confiança do comércio em novembro",
+      "url": "https://www.gazetadopovo.com.br/economia/escala-5x2-reforma-tributaria-derrubam-confianca-comercio-novembro/",
+      "publicado_em": "2026-12-01T19:31+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E11",
+    "ordem": 11,
+    "evento": "ev-20261202-10",
+    "titulo": "Firjan estima que El Niño pode cortar até 1,1% do PIB, ou R$ 143 bi",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "natureza",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A Federação das Indústrias do Estado do Rio de Janeiro calcula que o clima pode reduzir investimentos e produção, com o Centro-Oeste mais exposto.",
+    "historia": "nova",
+    "tema_novo": "safra-2026-27",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Agência Brasil",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
+      "publicado_em": "2026-12-01T19:47-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "El Niño pode gerar perda de até R$ 143 bilhões, diz estudo",
+      "url": "https://www.poder360.com.br/poder-economia/el-nino-pode-gerar-perda-de-ate-r-143-bilhoes-diz-estudo/",
+      "publicado_em": "2026-12-01T18:55+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E12",
+    "ordem": 12,
+    "evento": "ev-20261202-11",
+    "titulo": "StoneX vê safra recorde de soja de 186 milhões de toneladas em 2026/27",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "natureza",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A consultoria StoneX diz que o clima seguiu favorável em novembro, apesar do El Niño. Uma safra grande sustenta a renda do campo e as exportações.",
+    "historia": "nova",
+    "tema_novo": "safra-2026-27",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Mesmo com El Niño, é esperada safra recorde de soja em 2026/27, diz StoneX",
+      "url": "https://www.infomoney.com.br/mercados/mesmo-com-el-nino-e-esperada-safra-recorde-de-soja-em-2026-27-diz-stonex/",
+      "publicado_em": "2026-11-30T20:19+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E13",
+    "ordem": 13,
+    "evento": null,
+    "titulo": "Governo detalha contenção de R$ 12,6 bi no Orçamento e libera R$ 3,43 bi",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O governo federal publicou decreto que reduz a contenção de despesas em R$ 3,43 bi e encerra o faseamento. Os ministérios têm mais dinheiro para gastar até o fim do ano.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Gazeta do Povo",
+     "g1"
+    ],
+    "descartado": "mesmo fato do evento ev-20261125-02",
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Governo Lula detalhe contenção de R$ 12,6 bi no Orçamento de 2026; veja ministérios mais afetados",
+      "url": "https://www.estadao.com.br/economia/governo-lula-detalhe-contencao-de-r-126-bi-no-orcamento-de-2026-veja-ministerios-mais-afetados/",
+      "publicado_em": "2026-12-01T02:47+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra faseamento",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
+      "publicado_em": "2026-12-01T04:41+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Governo publica programação orçamentária, com liberação de R$ 3,43 bi",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcamentaria-com-liberacao-de-r-343-bi",
+      "publicado_em": "2026-12-01T11:23-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E14",
+    "ordem": 14,
+    "evento": "ev-20261202-12",
+    "titulo": "Vagas abertas nos EUA chegam ao maior nível em quase dois anos e meio",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O mercado de trabalho americano segue forte, o que reforça as apostas de alta de juros pelo banco central dos EUA em dezembro. Juro maior lá fora pressiona o dólar e o juro aqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Vagas de emprego em aberto nos EUA atingem nível mais alto em quase dois anos e meio",
+      "url": "https://www.infomoney.com.br/economia/vagas-de-emprego-em-aberto-nos-eua-atingem-nivel-mais-alto-em-quase-dois-anos-e-meio/",
+      "publicado_em": "2026-12-01T15:53+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Vagas em aberto nos EUA atingem maior nível em quase dois anos e meio",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/vagas-em-aberto-nos-eua-atingem-maior-nivel-em-quase-dois-anos-e-meio.shtml",
+      "publicado_em": "2026-12-01T15:39-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E15",
+    "ordem": 15,
+    "evento": "ev-20261202-13",
+    "titulo": "Banco Central vende US$ 1,5 bi em dois leilões de linha",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "banco_central",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O Banco Central vendeu dólares com compromisso de recompra, o que ajuda a segurar o câmbio e a conter a pressão sobre os preços.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Banco Central vende total de US$1,5 bilhão em dois leilões de linha",
+      "url": "https://www.infomoney.com.br/mercados/banco-central-vende-total-de-us15-bilhao-em-dois-leiloes-de-linha/",
+      "publicado_em": "2026-11-30T14:14+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Banco Central vende US$ 1,5 bilhão em dois leilões de linha",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/10/25/6568-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468081",
+      "publicado_em": "2026-11-30T13:04-03:00"
+     }
+    ]
+   }
+  ],
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a desaceleração e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 3.0,
+    "candidatos": [
+     "E3",
+     "E10"
+    ],
+    "jornais": 6,
+    "fato_grande": true
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E15",
+     "E1"
+    ],
+    "jornais": 6,
+    "fato_grande": false
+   },
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, o ajuste prometido e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E2",
+     "E6",
+     "E7"
+    ],
+    "jornais": 8,
+    "fato_grande": false
+   },
+   {
+    "id": "juro_inflacao",
+    "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+    "pressao": "juro",
+    "pressoes": [
+     "juro",
+     "inflacao",
+     "parcelas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E5"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "nova:safra-2026-27",
+    "titulo": "Firjan estima que El Niño pode cortar até 1,1% do PIB, ou R$ 143 bi",
+    "pressao": null,
+    "pressoes": [],
+    "nova": true,
+    "pontos": 1.0,
+    "candidatos": [
+     "E11",
+     "E12"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E9"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E14"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "crise_do_brb",
+    "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "mercado",
+     "parcelas"
+    ],
+    "nova": false,
+    "pontos": 0.25,
+    "candidatos": [
+     "E8"
+    ],
+    "jornais": 5,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "ritmo_emprego",
+   "titulo": "Ritmo da economia e emprego: a desaceleração e a previsão de 2027",
+   "pontos": 3.0,
+   "motivo": "a história que mais andou",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": "desconfianca_eleicao",
+   "novidade": []
+  },
+  "final": "E3",
+  "mesma_historia": [
+   "E10"
+  ],
+  "segunda_historia": [
+   "E15",
+   "E1"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Saldo de empregos formais cai ao pior outubro desde 2020",
+  "paragrafos": [
+   "Na segunda-feira, o Ministério do Trabalho informou saldo de 3.271 vagas com carteira em outubro, o pior outubro desde 2020. A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo. O saldo é a diferença entre admissões e desligamentos, não o total de contratações. O ministro Luiz Marinho atribuiu a fraqueza aos juros altos. O total de vínculos ainda cresceu 0,01%, enquanto o desemprego ficou na mínima no trimestre até outubro. Ontem, a CNC registrou queda na intenção dos comerciantes de contratar.",
+   "O dólar subiu 0,33% ontem, para R$ 5,587, interrompendo o alívio no câmbio. Na segunda, o Banco Central vendeu US$ 1,5 bilhão com compromisso de recompra, uma oferta temporária de dólares. Para emprestar ao governo por dez anos, investidores cobram 7,6% ao ano acima da inflação, contra 7,5% no fim de setembro.",
+   "Trabuco prometeu ontem “estabilizar a dívida pública”, que atingiu 83,7% do PIB em outubro. A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+   "Os bancos elevaram pela sétima semana a previsão de inflação para 2027, no Focus divulgado na segunda-feira. A estimativa de 5,19%, acima do teto da meta de 4,5%, dificulta o alívio dos juros. A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "Na segunda-feira, o Ministério do Trabalho informou saldo de 3.271 vagas com carteira em outubro, o pior outubro desde 2020. A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo. O saldo é a diferença entre admissões e desligamentos, não o total de contratações. O ministro Luiz Marinho atribuiu a fraqueza aos juros altos. O total de vínculos ainda cresceu 0,01%, enquanto o desemprego ficou na mínima no trimestre até outubro. Ontem, a CNC registrou queda na intenção dos comerciantes de contratar.",
+     "O dólar subiu 0,33% ontem, para R$ 5,587, interrompendo o alívio no câmbio. Na segunda, o Banco Central vendeu US$ 1,5 bilhão com compromisso de recompra, uma oferta temporária de dólares. Para emprestar ao governo por dez anos, investidores cobram 7,6% ao ano acima da inflação, contra 7,5% no fim de setembro.",
+     "Trabuco prometeu ontem “estabilizar a dívida pública”, que atingiu 83,7% do PIB em outubro. A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+     "Os bancos elevaram pela sétima semana a previsão de inflação para 2027, no Focus divulgado na segunda-feira. A estimativa de 5,19%, acima do teto da meta de 4,5%, dificulta o alívio dos juros. A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-02T11:42:49-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "02367ab2020dcd6beb96ff0ff7b013ab8ea0d9c25857292da595530f7d80e127",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.8208664,
+     "turnos": 10,
+     "duracao_s": 48,
+     "modelos": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "46f4ac2d-33ac-46d0-ba59-2c702bc5a243"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "6d2232d975d93d51f0ba13f921475d03ac8ed35a1898249a6b0c5c59957f7de2",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.5198370999999999,
+     "turnos": 10,
+     "duracao_s": 64,
+     "modelos": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "42099376-9e21-4e02-8b23-7775cc93f6d3"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "fa8f86e0d7dd2ddfde8b512c68d83a314ff1159d27c29b25f748fd6dbc829168",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.2642925,
+     "turnos": 12,
+     "duracao_s": 50,
+     "modelos": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "011d08aa-0ddd-4708-80ca-cfa5528e9ea7"
+    }
+   ],
+   "offline": false,
+   "historia": "ritmo_emprego",
+   "segunda": "desconfianca_eleicao",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "ritmo_emprego",
+     "titulo": "Ritmo da economia e emprego: a desaceleração e a previsão de 2027",
+     "pontos": 3.0,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "desconfianca_eleicao",
+     "titulo": "Desconfiança de quem investe depois da eleição",
+     "pontos": 2.0,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "contas_governo",
+     "titulo": "Contas do governo: a meta, o ajuste prometido e a dívida",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "juro_inflacao",
+     "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Nada ainda é ato. Trabuco, futuro ministro da Fazenda, disse na Febraban (1/12) que os compromissos são cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida, sem valor nem prazo (c1). Pedro Uczai, líder do PT na Câmara, disse que levará a Moretti um pacote de R$ 1 trilhão, sem as medidas nem a economia de cada uma (c4). O relator Mauro Benevides sugeriu uma PEC de controle de despesas administrativas, emendas e precatórios, e ele mesmo diz que cabe à Fazenda e ao Planejamento decidir (c6). A Folha diz que Lula avalia uma PEC para conter gastos obrigatórios, mas o texto não está pronto (c3). Estágios: fala, anúncio e sugestão, nenhum com texto.",
+      "pressao": "Contas do governo (dívida em % do PIB); de raspão, a desconfiança de quem investe",
+      "efeito": "Não mexe na medida hoje. A dívida está em 83,7% do PIB e subiu de 82,5% em três meses, e a promessa não tem número que a mude (c2, c11). O R$ 1 tri do PT, contra a dívida de R$ 11,3 trilhões, é 8,8%, mas sem horizonte e sem lista de medidas a conta não diz quanto cai por ano (c5). Só entra na pressão se virar texto com valor e prazo. Para a desconfiança, o efeito já aparece no mercado: segundo a Folha, o dólar caiu e a Bolsa subiu com a escolha de Trabuco (c1). A promessa sustenta isso, mas só enquanto não for cobrada.",
+      "quem_decide_e_quando": "Uczai e Moretti (ministro do Planejamento) se reúnem na quarta, 2/12, às 9h (c4). Benevides quer ver Moretti e Trabuco ainda nesta semana (c6). Se houver PEC, Lula decide e o Congresso vota em dois turnos com 3/5 de cada Casa (c4). Benevides diz que talvez não haja tempo para uma PEC até dezembro (c6). Não achei data de posse de Trabuco nem de envio de texto.",
+      "o_que_mudaria": "Pesaria mais, para aliviar, se o governo enviasse um texto com valor, prazo e economia por ano (a PEC ou o plano Moretti). Pesaria menos se a bancada do PT e o governo voltassem a se racharem, como no primeiro ajuste (c4), ou se a PEC mexesse só em emendas e despesas administrativas, com pouco efeito sobre os gastos obrigatórios. Para a desconfiança, o sinal é o dólar e o juro de 10 anos, hoje em R$ 5,57 e 7,6% (c11).",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605",
+       "c606",
+       "c611"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "O Banco Central publicou o Focus de 27/11: os bancos esperam IPCA de 5,17% em 2026 (5,15% na semana anterior) e 5,19% em 2027 (5,12%), a 7ª semana seguida de alta para 2027 (c7, c8). A mediana do PIB de 2027 caiu de 1,00% para 0,90% (c7). A Selic esperada ficou em 13,75% em 2026 e 13,00% em 2027 (c7). A pesquisa foi fechada antes do anúncio de Trabuco (c8). Estágio: previsão dos bancos, não fato consumado.",
+      "pressao": "Inflação esperada; por cima, o juro",
+      "efeito": "É a pressão que o fato mede. Os bancos esperam 5,42% de inflação em 12 meses (c7), contra 4,5% do teto da meta; 2027 aparece 0,69 ponto acima do teto (c9). Para o juro, a Selic esperada para o fim de 2027 foi de 11,75% em 23/10 para 13,00% em 27/11 (c10): o mercado já não aposta em corte. Em dois dias, o Focus foi de 5,41 para 5,42, um passo pequeno; o que pesa é a sequência de semanas de alta.",
+      "quem_decide_e_quando": "O Focus sai toda segunda (próximo, 7/12), e o Banco Central decide a Selic no Copom (não achei a data nas fontes abertas). A primeira leitura com a reação à escolha de Trabuco só aparece nos próximos boletins (c8).",
+      "o_que_mudaria": "Alivia se a inflação esperada de 2027 parar de subir e voltar para perto do teto de 4,5%, ou se a Selic esperada de 2027 voltar a cair de 13,00% (c7, c10). Pesa mais se o boletim de 7/12 ainda não mostrar efeito da escolha de Trabuco, ou se o dólar subir mais, e a mediana for acima de R$ 5,60 (c7).",
+      "vezes": "",
+      "caderno": [
+       "c607",
+       "c608",
+       "c609",
+       "c610"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que mudou na história do ritmo da economia e do emprego com os passos de ontem (30/11 e 1/12)?",
+      "resposta": "O Caged de outubro, divulgado em 30/11, trouxe saldo de +3.271 vagas formais, contra 121,3 mil em setembro. É o pior outubro da série atual (2020) e o pior mês de 2026. O ministro do Trabalho, Luiz Marinho, atribuiu o resultado aos juros altos e negou que o fim da 6x1 tenha causado demissões. O estoque segue na máxima histórica (48.374.598 vínculos), com +707.587 vagas em 12 meses. Em 1/12 a CNC divulgou que a confiança do comércio caiu pela quinta vez seguida, para 95,7 pontos, o menor nível desde maio de 2021. A CNC cita a escala de trabalho e a reforma tributária como motivos.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6"
+      ]
+     },
+     {
+      "pergunta": "Qual o tamanho do saldo do Caged e onde ele se concentra?",
+      "resposta": "O saldo de 3.271 vagas equivale a cerca de 2,7% do de setembro (121.305). Serviços (+28.289) e Comércio (+12.595) criaram vagas. Construção (-15.486), Indústria (-11.764) e Agropecuária (-10.359) destruíram. Centro-Oeste, Sul e Norte tiveram saldo negativo. O estoque de vínculos variou +0,01% no mês. O dado é só de emprego com carteira: o desemprego da PNAD (5,1% até outubro) segue na mínima da série.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c7",
+       "c8",
+       "c9"
+      ]
+     },
+     {
+      "pergunta": "A régua do marco esperado: o PIB do 3º trimestre e o que conta como recessão?",
+      "resposta": "O PIB do 3T saiu hoje (2/12), então não entra no texto. Até ontem valiam as estimativas: a FGV via queda de 0,2% e a prévia do BC, queda de 0,9% no trimestre móvel até setembro. Recessão técnica, na régua do site, exige dois trimestres seguidos de queda; o último PIB publicado até ontem era o do 2T (+0,5%). Desde 2001 houve 7 recessões assim.",
+      "caderno": [
+       "c10",
+       "c11",
+       "c12"
+      ]
+     },
+     {
+      "pergunta": "Quem prevê o quê para 2027?",
+      "resposta": "O Focus de 27/11 mediu PIB de 0,90% em 2027 e Selic de 13,00% no fim de 2027. O Itaú vê 50% de chance de queda do PIB em 2027, com cenário-base de +0,5%. A XP projeta +0,3%, com cenários de -1,1% a +1,6%. Previsão não é fato.",
+      "caderno": [
+       "c13",
+       "c14",
+       "c15"
+      ]
+     },
+     {
+      "pergunta": "Segunda história: o que o discurso de Trabuco e os leilões do BC mudaram para a desconfiança de quem investe?",
+      "resposta": "Em 1/12 o dólar subiu 0,33%, a R$ 5,587, e o Ibovespa caiu 2,08%, a 174.631 pontos, depois do primeiro discurso de Trabuco como futuro ministro. Ele falou em cumprir metas fiscais, conter despesas e estabilizar a dívida, sem valor, prazo ou ato. Defendeu coordenação com a política monetária para criar condições de queda dos juros. O dólar segue abaixo do pico de R$ 6 de 23/11, mas acima dos R$ 5,18 do fim de setembro (dado do site). Os leilões de linha do BC (US$ 1,5 bi, com compromisso de recompra) foram lidos só pelas manchetes, sem o comunicado do BC.",
+      "caderno": [
+       "c16",
+       "c17",
+       "c18"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Página da própria CNC com o Icec de novembro, para trocar c5 e c6 (que citavam a Gazeta do Povo)",
+      "resposta": "A CNC publicou em 01/12/2026, no Portal do Comércio, que o Icec caiu 0,9% em novembro, já descontada a sazonalidade, e foi a 95,7 pontos. Foi a quinta retração seguida e o menor nível desde maio de 2021 (94,5). A queda é de 4,9% contra novembro de 2025. Pela CNC, a intenção de investir caiu 1,8% no mês e a de contratar caiu 1,2%. O subíndice de investimento (IIEC) recuou 1,1%, a 97,6 pontos, e o de condições atuais (Icaec) caiu 3,2%, a 65,9 pontos. 79,1% dos empresários dizem que a economia piorou, a maior parcela desde maio de 2021 (80,5%).",
+      "caderno": [
+       "c5",
+       "c6"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Detalhe dos leilões de linha do BC (data, oferta, taxas e prazos de recompra); o comunicado do BC não foi lido",
+      "resposta": "Segundo a Reuters (publicada pelo InfoMoney), os leilões foram em 30/11/2026, não em 1/12. O BC vendeu US$ 1,5 bilhão de uma oferta de US$ 2 bilhões. No leilão A foram US$ 500 milhões, com recompra em 2/4/2027. No leilão B foi US$ 1 bilhão, com recompra em 4/10/2027. A liquidação é em 2/12/2026. Não abri o comunicado do próprio BC.",
+      "caderno": [
+       "c103"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Notícia do Ministério do Trabalho sobre o Caged de outubro, para trocar c3 (que citava a Agência Brasil) (procurado em: Leitor: gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro --links 'caged' e --links 'outubro; emprego': só apareceram links de menu, nenhuma notícia do Caged de outubro. A Agência Brasil é agência pública, e o sumário executivo do MTE (c1, c2, c8, c9) já sustenta os números.); Páginas do Itaú e da XP com as projeções de PIB de 2027 (trocar c14 e c15) e fonte do fechamento do mercado (c16) (procurado em: Não procurei por falta de tempo. Os próximos lugares são itau.com.br/itaubba-pt/analises-economicas/projecoes, conteudos.xpi.com.br/economia e B3/BC (Ptax) para o fechamento de 1/12.)",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 2,
+     "nao_achou": 2,
+     "muda_o_argumento": "Os leilões de linha foram em 30/11, não em 1/12, e o BC vendeu US$ 1,5 bi de uma oferta de US$ 2 bi. Pela CNC, os números de c5 e c6 se confirmam, mas o subíndice de investimento como um todo caiu 1,1%. A queda de 1,8% é só do item 'investir na própria empresa'."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "f2e650eb04224b4e217b91c4c9523937fc2da370265b43d30dad398d00916de2",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 107,
+      "tokens_entrada": 45459,
+      "tokens_saida": 2979,
+      "tokens_raciocinio": 1552
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "9df9ce5a63af2efc7a624237296437cc43c794ab8c81bef2c7d234100c458fb4",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 25,
+      "tokens_entrada": 7030,
+      "tokens_saida": 1117,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "6ebecaea08a62d3194cf84de6807ec659b753a400407b75ebabd9c539bfc81be",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 177,
+      "tokens_entrada": 47571,
+      "tokens_saida": 5397,
+      "tokens_raciocinio": 4142
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "4ceb7d838dafc006",
+      "artigo": {
+       "titulo": "Saldo de empregos formais cai ao pior outubro desde 2020",
+       "pergunta_semana": "",
+       "texto": "Na segunda-feira, o Ministério do Trabalho informou saldo de 3.271 vagas com carteira em outubro, o pior outubro desde 2020 [c1, c3]. A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo [c1, c2]. O saldo é a diferença entre admissões e desligamentos, não o total de contratações [c1]. O ministro Luiz Marinho atribuiu a fraqueza aos juros altos [c3]. O total de vínculos ainda cresceu 0,01%, enquanto o desemprego ficou na mínima no trimestre até outubro [c2, c12]. Ontem, a CNC registrou queda na intenção dos comerciantes de contratar [c6].\n\nO dólar subiu 0,33% ontem, para R$ 5,587, interrompendo o alívio no câmbio [c16]. Na segunda, o Banco Central vendeu US$ 1,5 bilhão com compromisso de recompra, uma oferta temporária de dólares [c103]. Para emprestar ao governo por dez anos, investidores cobram 7,6% ao ano acima da inflação, contra 7,5% no fim de setembro [c18, c611].\n\nTrabuco prometeu ontem “estabilizar a dívida pública”, que atingiu 83,7% do PIB em outubro [c601, c602]. A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual [c17, c604, c605].\n\nOs bancos elevaram pela sétima semana a previsão de inflação para 2027, no Focus divulgado na segunda-feira [c607, c608]. A estimativa de 5,19%, acima do teto da meta de 4,5%, dificulta o alívio dos juros [c607, c609]. A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco [c608].",
+       "argumento": "A criação líquida de empregos quase parou, enfraquecendo o apoio do trabalho ao consumo, enquanto câmbio, promessas fiscais e expectativas de inflação ainda não oferecem alívio consistente.",
+       "porque": "O ministro do Trabalho, Luiz Marinho, atribuiu a fraqueza do resultado do emprego formal aos juros altos.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "tamanho"
+        },
+        {
+         "item": 2,
+         "lente": "tamanho"
+        },
+        {
+         "item": 3,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 4,
+         "lente": "frequencia"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 225 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O quadro descrito é de sinais mistos, mas com pressão econômica persistente: a criação líquida de empregos formais quase parou e caiu a intenção dos comerciantes de contratar; o dólar voltou a subir e o custo de emprestar ao governo aumentou; a dívida segue alta e as promessas fiscais ainda não mostram economia anual; e a previsão de inflação para 2027 subiu acima do teto da meta. Entre esses pontos, a inflação projetada pesa mais para a perspectiva de juros, embora a fraqueza do emprego também possa enfraquecer o consumo.",
+        "por_que": "O saldo de vagas mede admissões menos desligamentos, e não o total de contratações. Assim, pode haver ligeiro crescimento no estoque de vínculos e desemprego ainda na mínima trimestral, mesmo com pouca criação líquida no mês. Juros altos são a explicação dada pelo ministro para a fraqueza do emprego; já a inflação projetada acima da meta é apresentada como obstáculo ao alívio dos juros. O texto também relaciona a dívida e o pacote anunciado à necessidade de medidas e prazos para estimar a economia anual.",
+        "consequencia": "Se a criação de empregos continuar fraca, o trabalho dará menos apoio ao consumo. Se as expectativas de inflação permanecerem acima da meta, ficará mais difícil reduzir os juros. A combinação de dívida elevada com promessas fiscais ainda sem medidas e prazos deixa sem indicação a economia anual esperada.",
+        "limite": "Os dados e declarações não demonstram que os juros causaram a fraqueza do emprego, nem explicam o que levou à alta do dólar, dos juros cobrados nos títulos ou da previsão de inflação. Também não informam quais medidas e prazos estabilizariam a dívida ou quanto o pacote economizaria por ano. A pesquisa Focus foi coletada até sexta-feira e, segundo o texto, ainda não captura plenamente a reação à escolha de Trabuco."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo.",
+         "o_que_entendi": "Poucas vagas líquidas novas significariam menos sustentação da renda e do consumo.",
+         "o_que_precisei_adivinhar": "O texto não explica esse caminho nem informa se a renda ou o consumo já mudaram; a relação é apresentada como consequência."
+        },
+        {
+         "local": "p3",
+         "trecho": "Trabuco prometeu ontem “estabilizar a dívida pública”, que atingiu 83,7% do PIB em outubro. A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+         "o_que_entendi": "Há uma promessa de estabilizar a dívida e um pacote de R$ 1 trilhão, mas faltam detalhes para estimar a economia por ano.",
+         "o_que_precisei_adivinhar": "Não fica claro a que se refere o valor de R$ 1 trilhão, qual é a relação entre o pacote e a promessa de estabilizar a dívida, nem quem é Trabuco ou qual foi sua escolha mencionada no p4."
+        },
+        {
+         "local": "p4",
+         "trecho": "A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco.",
+         "o_que_entendi": "A pesquisa não abrange plenamente a reação à escolha de Trabuco.",
+         "o_que_precisei_adivinhar": "O texto não identifica a escolha, quem foi escolhido ou qual reação está sendo considerada."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Qual é a ligação entre a promessa de estabilizar a dívida e o pacote de R$ 1 trilhão, e que economia anual se espera?",
+         "trecho_que_a_provocou": "A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+         "por_que_importa_para_entender_a_resposta": "Sem saber a que o valor se refere e como o pacote se conecta à promessa, não dá para entender o alcance do plano fiscal nem avaliar sua contribuição para a dívida."
+        },
+        {
+         "pergunta": "Que escolha de Trabuco ocorreu e por que ela poderia alterar a previsão de inflação?",
+         "trecho_que_a_provocou": "A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco.",
+         "por_que_importa_para_entender_a_resposta": "Sem identificar a escolha e o mecanismo esperado, não se entende por que ela poderia afetar a estimativa de inflação ou a avaliação dos juros."
+        },
+        {
+         "pergunta": "Por quais canais os juros altos reduziram a criação líquida de empregos?",
+         "trecho_que_a_provocou": "O ministro Luiz Marinho atribuiu a fraqueza aos juros altos.",
+         "por_que_importa_para_entender_a_resposta": "A atribuição dá uma causa, mas não mostra como ela produziria a fraqueza observada; isso limita a compreensão da explicação apresentada."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Saldo de empregos formais cai ao pior outubro desde 2020",
+         "como_li": "Entendi que o saldo de vagas formais foi menor do que em qualquer outubro desde 2020; o texto não indica que o saldo tenha ficado negativo."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p1",
+         "trecho": "A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo.",
+         "problema": "Falta explicitar o caminho entre poucas vagas adicionais, renda e consumo. O leitor frio precisou deduzi-lo e ficou sem saber se o texto relata uma mudança já medida no consumo.",
+         "efeito_para_a_leitora": "A resposta principal é entendida, mas exige inferência sobre seu mecanismo e seu alcance.",
+         "evidencias": [
+          "c1 registra admissões menos desligamentos, não uma medida de consumo.",
+          "c2 mostra que o estoque de vínculos ainda cresceu 0,01%.",
+          "c12 mantém o desemprego na mínima no trimestre até outubro.",
+          "O leitor frio identifica expressamente a falta desse caminho."
+         ],
+         "correcao_necessaria": "Substituir a frase por uma explicação curta: menos vagas adicionais significam menos salários novos sustentando o crescimento do consumo. Apresentar isso como menor impulso, sem sugerir queda já medida da renda ou do consumo; compensar a inclusão enxugando o parágrafo."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p3 e p4",
+         "trecho": "Trabuco prometeu ontem “estabilizar a dívida pública” [...] A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco.",
+         "problema": "O artigo não identifica Trabuco como futuro ministro da Fazenda nem explica a escolha mencionada no fechamento. O leitor frio não conseguiu identificar o acontecimento cujo efeito o Focus ainda não permite avaliar plenamente.",
+         "efeito_para_a_leitora": "A ressalva sobre a pesquisa fica sem referência, e falta contexto para entender a importância da promessa fiscal.",
+         "evidencias": [
+          "c17 identifica o primeiro discurso de Trabuco após sua indicação ao cargo.",
+          "c601 identifica Trabuco como futuro ministro da Fazenda e relata a reação favorável do mercado à escolha.",
+          "c608 limita a avaliação da reação à indicação com os dados coletados até 27/11."
+         ],
+         "correcao_necessaria": "Identificar Trabuco como escolhido para a Fazenda na primeira menção e nomear a indicação no trecho sobre o Focus. Se a reação continuar sendo discutida, retomar brevemente sua ligação com a expectativa de condução das contas, sem atribuir à escolha uma mudança já medida nas previsões. Fazer isso por substituição e condensação."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p3",
+         "trecho": "A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+         "problema": "Não fica claro o que o R$ 1 trilhão representa nem se o pacote integra a promessa de Trabuco. O material apresenta iniciativas distintas e apenas um impacto anunciado para uma proposta ainda em elaboração.",
+         "efeito_para_a_leitora": "Ela entende que faltam detalhes, mas não consegue explicar o alcance do valor ou distinguir as duas iniciativas.",
+         "evidencias": [
+          "c601 registra os compromissos anunciados por Trabuco.",
+          "c604 registra que Pedro Uczai disse que levaria uma proposta com impacto de R$ 1 trilhão, ainda sem medidas completas ou estimativas por medida.",
+          "c605 ressalta a ausência de horizonte temporal.",
+          "O leitor frio deixou aberta justamente a relação entre o pacote, a promessa e a economia anual."
+         ],
+         "correcao_necessaria": "Reformular a passagem distinguindo a promessa de Trabuco da proposta que o líder do PT disse que levaria ao governo. Identificar o trilhão como impacto anunciado, sem horizonte informado, e preservar que não é possível calcular a economia anual. Não inventar vínculo entre os planos nem uma estimativa de economia."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "p2 a p4",
+         "trecho": "A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+         "problema": "Predominam frases de extensão semelhante nos três últimos parágrafos, sem uma frase curta que feche as sequências mais longas, como aponta a conferência de voz.",
+         "efeito_para_a_leitora": "O ritmo uniforme dá peso semelhante ao fato, à comparação e ao limite, dificultando destacar a conclusão na leitura pelo celular.",
+         "evidencias": [
+          "A conferência registra: “voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia”.",
+          "Os parágrafos finais encadeiam anúncio, números e limitações em frases de extensão próxima."
+         ],
+         "correcao_necessaria": "Na reformulação do parágrafo fiscal, deixar uma frase curta fechar o limite, por exemplo: “A economia anual ainda não foi detalhada.” Condensar a frase anterior para não alongar o texto nem retirar a explicação."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2",
+       "R3",
+       "R4"
+      ],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p1",
+      "trecho": "A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo.",
+      "problema": "Falta explicitar o caminho entre poucas vagas adicionais, renda e consumo. O leitor frio precisou deduzi-lo e ficou sem saber se o texto relata uma mudança já medida no consumo.",
+      "efeito_para_a_leitora": "A resposta principal é entendida, mas exige inferência sobre seu mecanismo e seu alcance.",
+      "evidencias": [
+       "c1 registra admissões menos desligamentos, não uma medida de consumo.",
+       "c2 mostra que o estoque de vínculos ainda cresceu 0,01%.",
+       "c12 mantém o desemprego na mínima no trimestre até outubro.",
+       "O leitor frio identifica expressamente a falta desse caminho."
+      ],
+      "correcao_necessaria": "Substituir a frase por uma explicação curta: menos vagas adicionais significam menos salários novos sustentando o crescimento do consumo. Apresentar isso como menor impulso, sem sugerir queda já medida da renda ou do consumo; compensar a inclusão enxugando o parágrafo.",
+      "estado": "aberta",
+      "desde_versao": 1
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p3 e p4",
+      "trecho": "Trabuco prometeu ontem “estabilizar a dívida pública” [...] A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco.",
+      "problema": "O artigo não identifica Trabuco como futuro ministro da Fazenda nem explica a escolha mencionada no fechamento. O leitor frio não conseguiu identificar o acontecimento cujo efeito o Focus ainda não permite avaliar plenamente.",
+      "efeito_para_a_leitora": "A ressalva sobre a pesquisa fica sem referência, e falta contexto para entender a importância da promessa fiscal.",
+      "evidencias": [
+       "c17 identifica o primeiro discurso de Trabuco após sua indicação ao cargo.",
+       "c601 identifica Trabuco como futuro ministro da Fazenda e relata a reação favorável do mercado à escolha.",
+       "c608 limita a avaliação da reação à indicação com os dados coletados até 27/11."
+      ],
+      "correcao_necessaria": "Identificar Trabuco como escolhido para a Fazenda na primeira menção e nomear a indicação no trecho sobre o Focus. Se a reação continuar sendo discutida, retomar brevemente sua ligação com a expectativa de condução das contas, sem atribuir à escolha uma mudança já medida nas previsões. Fazer isso por substituição e condensação.",
+      "estado": "aberta",
+      "desde_versao": 1
+     },
+     {
+      "id": "R3",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p3",
+      "trecho": "A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+      "problema": "Não fica claro o que o R$ 1 trilhão representa nem se o pacote integra a promessa de Trabuco. O material apresenta iniciativas distintas e apenas um impacto anunciado para uma proposta ainda em elaboração.",
+      "efeito_para_a_leitora": "Ela entende que faltam detalhes, mas não consegue explicar o alcance do valor ou distinguir as duas iniciativas.",
+      "evidencias": [
+       "c601 registra os compromissos anunciados por Trabuco.",
+       "c604 registra que Pedro Uczai disse que levaria uma proposta com impacto de R$ 1 trilhão, ainda sem medidas completas ou estimativas por medida.",
+       "c605 ressalta a ausência de horizonte temporal.",
+       "O leitor frio deixou aberta justamente a relação entre o pacote, a promessa e a economia anual."
+      ],
+      "correcao_necessaria": "Reformular a passagem distinguindo a promessa de Trabuco da proposta que o líder do PT disse que levaria ao governo. Identificar o trilhão como impacto anunciado, sem horizonte informado, e preservar que não é possível calcular a economia anual. Não inventar vínculo entre os planos nem uma estimativa de economia.",
+      "estado": "aberta",
+      "desde_versao": 1
+     },
+     {
+      "id": "R4",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "p2 a p4",
+      "trecho": "A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual.",
+      "problema": "Predominam frases de extensão semelhante nos três últimos parágrafos, sem uma frase curta que feche as sequências mais longas, como aponta a conferência de voz.",
+      "efeito_para_a_leitora": "O ritmo uniforme dá peso semelhante ao fato, à comparação e ao limite, dificultando destacar a conclusão na leitura pelo celular.",
+      "evidencias": [
+       "A conferência registra: “voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia”.",
+       "Os parágrafos finais encadeiam anúncio, números e limitações em frases de extensão próxima."
+      ],
+      "correcao_necessaria": "Na reformulação do parágrafo fiscal, deixar uma frase curta fechar o limite, por exemplo: “A economia anual ainda não foi detalhada.” Condensar a frase anterior para não alongar o texto nem retirar a explicação.",
+      "estado": "aberta",
+      "desde_versao": 1
+     }
+    ],
+    "correcoes": 0,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "O que a quase parada na criação de empregos muda na leitura da economia?",
+     "resposta_central": "O saldo quase nulo enfraquece o apoio do trabalho ao consumo, mas não representa queda do total de empregos nem aumento já observado do desemprego.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "Foram poucas contratações ou pouca criação líquida de vagas?",
+       "por_que_e_necessaria": "Confundir saldo com admissões exageraria a deterioração do trabalho.",
+       "resposta_que_o_texto_da": "O saldo desconta os desligamentos das admissões. O total de vínculos ainda cresceu ligeiramente, com desemprego na mínima.",
+       "evidencias": [
+        "c1",
+        "c2",
+        "c3",
+        "c12"
+       ]
+      },
+      {
+       "pergunta": "Por que o emprego perdeu força e há outro sinal de cautela?",
+       "por_que_e_necessaria": "Permite apresentar a explicação atribuída ao ministro e distinguir contratações realizadas de intenções.",
+       "resposta_que_o_texto_da": "Marinho atribuiu a fraqueza aos juros altos; a CNC registrou queda na intenção dos comerciantes de contratar.",
+       "evidencias": [
+        "c3",
+        "c6"
+       ]
+      },
+      {
+       "pergunta": "O alívio financeiro continuou?",
+       "por_que_e_necessaria": "A intervenção do BC poderia ser confundida com melhora persistente da confiança.",
+       "resposta_que_o_texto_da": "O dólar voltou a subir após a venda temporária de dólares, e o juro longo permanece acima do fim de setembro.",
+       "evidencias": [
+        "c16",
+        "c18",
+        "c103",
+        "c611"
+       ]
+      },
+      {
+       "pergunta": "As promessas fiscais e o Focus permitem esperar menos pressão?",
+       "por_que_e_necessaria": "É preciso separar anúncio de economia efetiva e previsão de decisão sobre juros.",
+       "resposta_que_o_texto_da": "As propostas ainda não permitem estimar economia anual; a sequência de revisões da inflação dificulta o alívio dos juros, sem medir plenamente a reação à indicação de Trabuco.",
+       "evidencias": [
+        "c17",
+        "c601",
+        "c602",
+        "c604",
+        "c605",
+        "c607",
+        "c608",
+        "c609"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "O Caged mede o saldo mensal do emprego formal, não a taxa de desemprego: a criação líquida quase parou, mas o total de vínculos ainda aumentou.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "O PIB confirmou recessão?",
+       "motivo": "O resultado previsto para 2/12 está fora do corte temporal; o emprego não substitui essa medição."
+      },
+      {
+       "pergunta": "Qual banco prevê queda da economia em 2027?",
+       "motivo": "As projeções já foram tratadas e não são necessárias para dimensionar a novidade do emprego."
+      },
+      {
+       "pergunta": "Quais setores e regiões perderam vagas?",
+       "motivo": "O detalhamento não altera a resposta central e alongaria o texto de dia comum."
+      },
+      {
+       "pergunta": "Como seria a PEC sugerida pelo relator?",
+       "motivo": "A proposta não tem texto definido e o trecho disponível está marcado como não conferido."
+      }
+     ]
+    },
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "O Novo Caged registrou saldo de +3.271 vagas formais em outubro de 2026, com 2.107.702 admissões e 2.104.431 desligamentos; o acumulado do ano é +1.263.935 e o de 12 meses é +707.587.",
+     "numeros": [
+      "3.271",
+      "2.107.702",
+      "2.104.431",
+      "1.263.935",
+      "707.587"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério do Trabalho (sumário executivo do Novo Caged)",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/sumario-executivo_outubro-de-2026.pdf",
+      "data": "2026-11-30",
+      "trecho": "o emprego celetista no Brasil apresentou aumento em outubro de 2026, registrando saldo de +3.271 postos de trabalho. Esse resultado decorreu de 2.107.702 admissões e de 2.104.431 desligamentos."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "O estoque de vínculos celetistas é de 48.374.598, variação de +0,01% sobre setembro.",
+     "numeros": [
+      "48.374.598",
+      "0,01%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério do Trabalho (sumário executivo do Novo Caged)",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/sumario-executivo_outubro-de-2026.pdf",
+      "data": "2026-11-30",
+      "trecho": "Outubro de 2026 contabilizou 48.374.598 vínculos, o que representa uma variação de +0,01% em relação ao estoque do mês anterior."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "O resultado foi o pior outubro da metodologia atual (2020) e o pior mês de 2026; o ministro Luiz Marinho atribuiu o resultado aos juros altos e negou efeito da 6x1.",
+     "numeros": [
+      "3,2 mil",
+      "121,3 mil"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil (agência pública de notícias)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+      "data": "2026-11-30",
+      "trecho": "O ministro do Trabalho e Emprego, Luiz Marinho, disse acreditar que os juros altos são um fator importante a influir negativamente no mercado de trabalho. Ele negou que o fim da escala 6x1 possa ter provocado um número maior de demissões."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "Frase do ministro sobre a 6x1.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil (agência pública de notícias)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+      "data": "2026-11-30",
+      "trecho": "\"Até porque, se acontecer um impacto, provocará contratação e não demissão\", afirmou."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC)",
+     "afirmacao": "A CNC informou que o Icec caiu 0,9% em novembro, já descontada a sazonalidade, a 95,7 pontos. Foi a quinta retração seguida e o menor nível desde maio de 2021 (94,5), com queda anual de 4,9%. 79,1% dos empresários disseram que a economia piorou.",
+     "numeros": [
+      "0,9%",
+      "95,7",
+      "94,5",
+      "4,9%",
+      "79,1%",
+      "80,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "CNC (Portal do Comércio)",
+      "url": "https://portaldocomercio.org.br/acoes-institucionais/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
+      "data": "2026-12-01",
+      "trecho": "O indicador recuou 0,9% em novembro, já descontados os efeitos sazonais, descendo para 95,7 pontos. Com o resultado, o indicador permanece pelo terceiro mês seguido abaixo da linha de neutralidade (100 pontos) e no menor patamar desde maio de 2021, quando marcou 94,5 pontos. Na comparação anual, a queda chega a 4,9%."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": false,
+      "classe": "dono"
+     },
+     "fonte_anterior": {
+      "quem": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/escala-5x2-reforma-tributaria-derrubam-confianca-comercio-novembro/",
+      "data": "2026-12-01",
+      "trecho": "O Índice de Confiança do Empresário do Comércio (Icec) caiu 0,9% no mês, atingindo 95,7 pontos, o menor resultado desde maio de 2021, além de registrar queda de 4,9% em relação a novembro do ano passado.",
+      "afirmacao": "A CNC informou que o Icec caiu 0,9% em novembro, a 95,7 pontos, a quinta queda seguida e o menor nível desde maio de 2021; a CNC aponta a escala de trabalho e a reforma tributária; 79,1% dos entrevistados disseram que a economia piorou.",
+      "numeros": [
+       "0,9%",
+       "95,7",
+       "79,1%",
+       "maio de 2021"
+      ]
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "documento",
+     "dono": "Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC)",
+     "afirmacao": "Pela CNC, o subíndice de investimento (IIEC) caiu 1,1% no mês, a 97,6 pontos. A intenção de investir na empresa recuou 1,8% e a de contratar, 1,2%. O índice de condições atuais caiu 3,2%, a 65,9 pontos.",
+     "numeros": [
+      "1,1%",
+      "97,6",
+      "1,8%",
+      "1,2%",
+      "3,2%",
+      "65,9"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "CNC (Portal do Comércio)",
+      "url": "https://portaldocomercio.org.br/acoes-institucionais/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
+      "data": "2026-12-01",
+      "trecho": "O subíndice de intenções de investimento (IIEC) caiu 1,1% em novembro e 3,6% frente a novembro do ano passado, fixando-se em 97,6 pontos. A intenção de investir na própria empresa retraiu 1,8% no mês (-6,6% no ano), enquanto a intenção de contratação de funcionários recuou 1,2% na margem"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": false,
+      "classe": "dono"
+     },
+     "fonte_anterior": {
+      "quem": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/economia/escala-5x2-reforma-tributaria-derrubam-confianca-comercio-novembro/",
+      "data": "2026-12-01",
+      "trecho": "A intenção de investir nos próprios negócios caiu 1,8%, enquanto a disposição para contratar funcionários recuou 1,2%",
+      "afirmacao": "Na CNC, o indicador de intenção de investir caiu 1,8% e a disposição de contratar recuou 1,2%; fala do economista-chefe da CNC.",
+      "numeros": [
+       "1,8%",
+       "1,2%"
+      ]
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O saldo de outubro foi cerca de 2,7% do de setembro.",
+     "numeros": [
+      "2,7"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"3271/121305*100\"",
+     "saida": "3271/121305*100 = 2,6965 (com 3 casas: 2,697; com 2 casas: 2,70; com 1 casa: 2,7)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "3271/121305*100 = 2,6965 (com 3 casas: 2,697; com 2 casas: 2,70; com 1 casa: 2,7)\n"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "Saldo por setor em outubro: Serviços +28.289, Comércio +12.595, Agropecuária -10.359, Indústria -11.764, Construção -15.486.",
+     "numeros": [
+      "28.289",
+      "12.595",
+      "-10.359",
+      "-11.764",
+      "-15.486"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério do Trabalho (sumário executivo do Novo Caged)",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/sumario-executivo_outubro-de-2026.pdf",
+      "data": "2026-11-30",
+      "trecho": "Serviços (+28.289 postos); Comércio (+12.595 postos); Agropecuária (-10.359 postos); Indústria (-11.764 postos); Construção (-15.486 postos)."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "Por região: Sudeste +9.539, Nordeste +3.772, Norte -1.032, Sul -3.894, Centro-Oeste -5.253; salário médio de admissão R$ 2.420,63, queda real de 0,58% sobre setembro.",
+     "numeros": [
+      "9.539",
+      "3.772",
+      "-1.032",
+      "-3.894",
+      "-5.253",
+      "2.420,63",
+      "-0,58%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério do Trabalho (sumário executivo do Novo Caged)",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/sumario-executivo_outubro-de-2026.pdf",
+      "data": "2026-11-30",
+      "trecho": "o salário médio de admissão em outubro/2026 foi de R$ 2.420,63. Comparado ao mês anterior, houve uma redução real de R$ 14,12 no salário médio de admissão, uma variação em torno de -0,58%."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Régua das recessões: PIB do 2T2026 foi +0,5%; desde 2001 há 7 recessões de 2 ou mais trimestres seguidos de queda.",
+     "numeros": [
+      "0,5%"
+     ],
+     "comando": ".venv/bin/python src/conta.py recessoes",
+     "saida": "Últimos 8 trimestres: 3T2024 0,9%, 4T2024 0,1%, 1T2025 1,3%, 2T2025 0,4%, 3T2025 0,1%, 4T2025 0,2%, 1T2026 1,1%, 2T2026 0,5%",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "PIB contra o trimestre anterior, com ajuste sazonal (IBGE, tabela 5932, variável 6564: PIB dessazonalizado contra o trimestre imediatamente anterior, uma casa decimal.). Último: 2T2026 (0,5%).\nRecessões, contadas como 2 ou mais trimestres seguidos de queda:\nde 2T2001 a 4T2001: quedas de -0,5%, -0,5%, -0,3%\nde 1T2003 a 2T2003: quedas de -0,4%, -0,8%\nde 4T2008 a 1T2009: quedas de -3,8%, -1,4%\nde 2T2014 a 3T2014: quedas de -1,5%, -0,1%\nde 1T2015 a 1T2016: quedas de -0,8%, -2,4%, -1,6%, -0,8%, -1,4%\nde 3T2016 a 4T2016: quedas de -0,5%, -0,1%\nde 1T2020 a 2T2020: quedas de -2,3%, -8,9%\nÚltimos 8 trimestres: 3T2024 0,9%, 4T2024 0,1%, 1T2025 1,3%, 2T2025 0,4%, 3T2025 0,1%, 4T2025 0,2%, 1T2026 1,1%, 2T2026 0,5%\n"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A prévia do PIB do BC caiu 0,9% nos 3 meses até setembro, a maior queda desde maio de 2021.",
+     "numeros": [
+      "0,9%"
+     ],
+     "comando": "",
+     "saida": "A prévia do PIB caiu 0,9% no trimestre até setembro, contra os 3 meses anteriores. É a maior queda desde maio de 2021.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c12",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Desemprego no trimestre até outubro: 5,1%, o menor desde 2012, igual à mínima de dezembro de 2025.",
+     "numeros": [
+      "5,1%"
+     ],
+     "comando": "",
+     "saida": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c13",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Focus de 27/11: PIB 2027 de 0,90% e Selic 2027 de 13,00%.",
+     "numeros": [
+      "0,90",
+      "13,00"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-11-20",
+     "saida": "2026-11-27: PIB Total 2027: 0,90 / 2026-11-27: Selic 2027: 13,00",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-11-27: Câmbio 2026: 5,60\n2026-11-27: Câmbio 2027: 5,50\n2026-11-27: Câmbio 2028: 5,51\n2026-11-27: Câmbio 2029: 5,55\n2026-11-27: Câmbio 2030: 5,60\n2026-11-27: IPCA 2026: 5,17\n2026-11-27: IPCA 2027: 5,19\n2026-11-27: IPCA 2028: 4,00\n2026-11-27: IPCA 2029: 4,00\n2026-11-27: IPCA 2030: 3,92\n2026-11-27: IPCA 12m: 5,42\n2026-11-27: PIB Total 2026: 1,70\n2026-11-27: PIB Total 2027: 0,90\n2026-11-27: PIB Total 2028: 1,70\n2026-11-27: PIB Total 2029: 2,00\n2026-11-27: PIB Total 2030: 2,00\n2026-11-27: Selic 2026: 13,75\n2026-11-27: Selic 2027: 13,00\n2026-11-27: Selic 2028: 11,25\n2026-11-27: Selic 2029: 10,75\n2026-11-27: Selic 2030: 10,25\n"
+     }
+    },
+    {
+     "id": "c14",
+     "tipo": "documento",
+     "dono": "Itaú",
+     "afirmacao": "O Itaú mantém alta de 0,5% do PIB em 2027, mas vê 50% de chance de queda (InfoMoney, 25/11).",
+     "numeros": [
+      "0,5%",
+      "50%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/itau-ve-50-chance-pib-negativo-2027/",
+      "data": "2026-11-25",
+      "trecho": "O Itaú mantém alta de 0,5% do PIB em 2027, mas vê metade de chance de queda"
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c15",
+     "tipo": "documento",
+     "dono": "XP",
+     "afirmacao": "A XP projeta PIB de 0,3% em 2027, com cenários de -1,1% a +1,6% (InfoMoney, 19/11).",
+     "numeros": [
+      "0,3%",
+      "-1,1%",
+      "1,6%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/pib-de-2027-xp-projecao-cenarios-economia/",
+      "data": "2026-11-19",
+      "trecho": "A XP prevê crescimento de 0,3% do PIB em 2027, perto de estagnar, e vê queda de 1,1% se o cenário piorar."
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c16",
+     "tipo": "documento",
+     "dono": "Poder360",
+     "afirmacao": "Em 1/12 o dólar subiu 0,33% a R$ 5,587 e o Ibovespa caiu 2,08% a 174.631,18 pontos, em reação às falas de Trabuco e de Galípolo na Febraban.",
+     "numeros": [
+      "0,33%",
+      "5,587",
+      "2,08%",
+      "174.631,18"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/",
+      "data": "2026-12-01",
+      "trecho": "O dólar subiu 0,33% e fechou a R$ 5,587 nesta 3ª feira (1º.dez.2026). O Ibovespa caiu 2,08% e foi aos 174.631,18 pontos."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c17",
+     "tipo": "documento",
+     "dono": "Luiz Carlos Trabuco",
+     "afirmacao": "Trabuco, no primeiro discurso após a indicação, listou as prioridades fiscais sem valor ou prazo e defendeu coordenação entre as políticas fiscal e monetária (relato do Poder360).",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/",
+      "data": "2026-12-01",
+      "trecho": "Em seu 1º discurso depois de ser indicado para o cargo, disse que as prioridades serão cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida pública."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c18",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "O dólar foi de R$ 5,18 para R$ 5,57 e o juro de 10 anos de 7,5% para 7,6%, do fim de setembro a 1/12.",
+     "numeros": [
+      "5,18",
+      "5,57",
+      "7,5%",
+      "7,6%"
+     ],
+     "comando": "",
+     "saida": "O dólar foi de R$ 5,18 para R$ 5,57, e o juro de 10 anos foi de 7,5% para 7,6% ao ano, do fim de setembro a 1/12.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c103",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil",
+     "afirmacao": "Em 30/11/2026 o BC vendeu US$ 1,5 bilhão em dois leilões de linha, de uma oferta de US$ 2 bilhões. No leilão A foram US$ 500 milhões, com recompra em 2/4/2027. No leilão B foi US$ 1 bilhão, com recompra em 4/10/2027. A liquidação é em 2/12/2026.",
+     "numeros": [
+      "US$1,5 bilhão",
+      "US$2 bilhões",
+      "US$500 milhões",
+      "US$1 bilhão",
+      "5,671000%",
+      "5,988000%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Reuters)",
+      "url": "https://www.infomoney.com.br/mercados/banco-central-vende-total-de-us15-bilhao-em-dois-leiloes-de-linha/",
+      "data": "2026-11-30",
+      "trecho": "O Banco Central vendeu nesta manhã de segunda-feira um total de US$1,5 bilhão em dois leilões de linha (venda de dólares com compromisso de recompra) realizados simultaneamente. A oferta total era de US$2 bilhões."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Luiz Carlos Trabuco Cappi, futuro ministro da Fazenda",
+     "afirmacao": "Trabuco disse na Febraban, em 1/12, que os compromissos são cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida; a Folha diz que o mercado reagiu com queda do dólar e alta da Bolsa à sua escolha.",
+     "numeros": [
+      "83,7%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/seremos-capazes-de-transformar-energia-produtiva-do-brasil-em-pib-e-crescimento-diz-trabuco.shtml",
+      "data": "2026-12-01",
+      "trecho": "\"Não partimos de uma folha de papel em branco. Temos base sólida\", disse ele durante o almoço de fim de ano da Febraban (Federação Brasileira de Bancos) , nesta terça-feira (1°). \"Nossos compromissos são claros: cumprir as metas fiscais contendo o crescimento das despesas e estabilizar a dívida pública.\""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Banco Central",
+     "afirmacao": "A dívida pública bruta chegou a 83,7% do PIB em outubro, R$ 11,3 trilhões, dado do Banco Central citado pela Folha (a página do BC não foi aberta).",
+     "numeros": [
+      "83,7%",
+      "R$ 11,3 trilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/seremos-capazes-de-transformar-energia-produtiva-do-brasil-em-pib-e-crescimento-diz-trabuco.shtml",
+      "data": "2026-12-01",
+      "trecho": "A dívida pública atingiu 83,7% do PIB (Produto Interno Bruto) em outubro, mantendo-se no nível mais alto em cinco anos, conforme dados divulgados pelo Banco Central na segunda-feira (30). O saldo do endividamento do país equivale a R$ 11,3 trilhões."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Governo Lula (reportagem da Folha)",
+     "afirmacao": "A Folha informa que Lula avalia enviar uma PEC para conter gastos obrigatórios a partir de 2027, e que o texto ainda não está pronto.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/seremos-capazes-de-transformar-energia-produtiva-do-brasil-em-pib-e-crescimento-diz-trabuco.shtml",
+      "data": "2026-12-01",
+      "trecho": "Como mostrou a Folha , Lula avalia enviar uma PEC (Proposta de Emenda à Constituição) para conter os gastos obrigatórios a partir de 2027. O presidente sinalizou a auxiliares estar disposto a debater o assunto, mas o texto ainda não está pronto."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Pedro Uczai, líder do PT na Câmara",
+     "afirmacao": "Uczai disse que levará a Moretti um pacote de R$ 1 trilhão, sem lista completa nem economia por medida; reunião marcada para quarta (2/12), às 9h.",
+     "numeros": [
+      "R$ 1 trilhão",
+      "2/12",
+      "9h"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-diz-que-levara-a-moretti-proposta-de-ajuste-fiscal-de-r-1-tri-sem-detalhar-medidas.shtml",
+      "data": "2026-12-01",
+      "trecho": "o líder do PT na Câmara dos Deputados, Pedro Uczai (SC), afirmou nesta terça-feira (1º) que deve levar ao ministro do Orçamento e Planejamento, Bruno Moretti , uma proposta de pacote fiscal com impacto de R$ 1 trilhão. Os dois vão se reunir nesta quarta-feira (2). As medidas ainda estão sendo desenhadas, e o líder não apresentou o cardápio completo de propostas ou as estimativas de economia que cada uma representaria."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "R$ 1 trilhão do pacote do PT equivale a cerca de 8,8% da dívida de R$ 11,3 trilhões, sem horizonte de tempo.",
+     "numeros": [
+      "8,8496"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"1/11.3*100\"",
+     "saida": "1/11.3*100 = 8,8496 (com 3 casas: 8,850; com 2 casas: 8,85; com 1 casa: 8,8)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "1/11.3*100 = 8,8496 (com 3 casas: 8,850; com 2 casas: 8,85; com 1 casa: 8,8)\n"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "documento",
+     "dono": "Mauro Benevides Filho, deputado (União Brasil-CE), relator do primeiro ajuste",
+     "afirmacao": "Benevides sugeriu uma PEC com metas para despesas administrativas, freio nas emendas e regras novas para precatórios; diz que cabe à Fazenda e ao Planejamento decidir; o governo ainda não detalhou a segunda etapa do ajuste.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/relator-do-projeto-fiscal-sugere-pec-de-controle-de-despesas-administrativas-emendas-e-precatorios/",
+      "data": "2026-11-30",
+      "trecho": "“São sugestões minhas. Obviamente, os ministérios da Fazenda e do Planejamento é que vão decidir o que deve ser feito. Mas, como o presidente Lula quer mais investimentos, estou sugerindo fórmulas para aumentar investimentos do governo federal, ao cortar despesas administrativas, entre outras coisas”, afirmou Benevides à reportagem."
+     },
+     "conferencia": {
+      "status": "trecho_nao_achado",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "documento",
+     "dono": "Banco Central (Focus, medianas dos bancos)",
+     "afirmacao": "No Focus de 27/11, IPCA 2026 em 5,17, IPCA 2027 em 5,19, PIB 2027 em 0,90, Selic 2027 em 13,00 e IPCA de 12 meses suavizado em 5,42.",
+     "numeros": [
+      "5,17",
+      "5,19",
+      "0,90",
+      "13,00",
+      "5,42"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/focus/focus/R20261127.pdf",
+      "data": "2026-11-30",
+      "trecho": "IPCA (variação %) 5,22 5,15 5,17 ▲ (2) 147 5,18 51 4,76 5,12 5,19 ▲ (7) 146 5,20 51"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c608",
+     "tipo": "documento",
+     "dono": "Banco Central (Focus)",
+     "afirmacao": "Segundo o Poder360, foi a 7ª semana seguida de piora para IPCA e PIB de 2027, e a coleta, até 27/11, não permite avaliar a reação à escolha de Trabuco.",
+     "numeros": [
+      "7ª semana"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/mercado-eleva-projecao-de-inflacao-para-517-em-2026/",
+      "data": "2026-11-30",
+      "trecho": "Foi a 7ª semana consecutiva de piora nas projeções para os 2 indicadores de 2027. É o 1º Boletim Focus divulgado depois da escolha de Luiz Carlos Trabuco para o Ministério da Fazenda . O levantamento, com dados coletados até 6ª feira (27.nov), ainda não permite avaliar plenamente a reação do mercado à indicação."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c609",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A inflação esperada pelos bancos para 2027 (5,19%) fica 0,69 ponto acima do teto da meta (4,5%).",
+     "numeros": [
+      "0,69"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"5.19-4.5\"",
+     "saida": "5.19-4.5 = 0,6900 (com 3 casas: 0,690; com 2 casas: 0,69; com 1 casa: 0,7)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "5.19-4.5 = 0,6900 (com 3 casas: 0,690; com 2 casas: 0,69; com 1 casa: 0,7)\n"
+     }
+    },
+    {
+     "id": "c610",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A Selic esperada para 2027 subiu de 11,75 (23/10) para 13,00 (27/11) no Focus guardado pelo site.",
+     "numeros": [
+      "11,75",
+      "13,00"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-10-15",
+     "saida": "2026-10-23: Selic 2027: 11,75 ... 2026-11-27: Selic 2027: 13,00",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "nao_confere",
+      "por_que": "número que não está nos dados do site nem num fato da memória com fonte"
+     }
+    },
+    {
+     "id": "c611",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Dados do site: dívida em 83,7% do PIB (82,5% em julho); dólar a R$ 5,57 e juro de 10 anos em 7,6% em 1/12; inflação esperada de 5,4% contra teto de 4,5%.",
+     "numeros": [
+      "83,7%",
+      "82,5%",
+      "5,57",
+      "7,6%",
+      "5,4%",
+      "4,5%"
+     ],
+     "comando": "",
+     "saida": "A dívida do governo foi de 82,5% para 83,7% do PIB, de julho a outubro. O dólar foi de R$ 5,18 para R$ 5,57, e o juro de 10 anos foi de 7,5% para 7,6% ao ano, do fim de setembro a 1/12.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+      "o texto tem 225 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "ritmo_emprego",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "desconfianca_eleicao",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "contas_governo",
+     "lente": "o_que_mudaria"
+    },
+    {
+     "historia": "juro_inflacao",
+     "lente": "frequencia"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-11-29",
+     "titulo": "Alívio com Trabuco ainda deixa dólar e juro longo acima do pré-eleição"
+    },
+    {
+     "data": "2026-11-27",
+     "titulo": "Prévia sugere alívio além dos combustíveis, sem garantir juro menor"
+    },
+    {
+     "data": "2026-11-26",
+     "titulo": "Quarta queda da intenção de consumo reforça alerta para a atividade"
+    }
+   ],
+   "titulo": "Saldo de empregos formais cai ao pior outubro desde 2020",
+   "texto": "Na segunda-feira, o Ministério do Trabalho informou saldo de 3.271 vagas com carteira em outubro, o pior outubro desde 2020 [c1, c3]. A quase parada na criação líquida de empregos enfraquece o apoio do trabalho ao consumo [c1, c2]. O saldo é a diferença entre admissões e desligamentos, não o total de contratações [c1]. O ministro Luiz Marinho atribuiu a fraqueza aos juros altos [c3]. O total de vínculos ainda cresceu 0,01%, enquanto o desemprego ficou na mínima no trimestre até outubro [c2, c12]. Ontem, a CNC registrou queda na intenção dos comerciantes de contratar [c6].\n\nO dólar subiu 0,33% ontem, para R$ 5,587, interrompendo o alívio no câmbio [c16]. Na segunda, o Banco Central vendeu US$ 1,5 bilhão com compromisso de recompra, uma oferta temporária de dólares [c103]. Para emprestar ao governo por dez anos, investidores cobram 7,6% ao ano acima da inflação, contra 7,5% no fim de setembro [c18, c611].\n\nTrabuco prometeu ontem “estabilizar a dívida pública”, que atingiu 83,7% do PIB em outubro [c601, c602]. A promessa e o pacote de R$ 1 trilhão anunciado pelo líder do PT ainda precisam de medidas e prazos para indicar economia anual [c17, c604, c605].\n\nOs bancos elevaram pela sétima semana a previsão de inflação para 2027, no Focus divulgado na segunda-feira [c607, c608]. A estimativa de 5,19%, acima do teto da meta de 4,5%, dificulta o alívio dos juros [c607, c609]. A coleta até sexta-feira ainda não permite avaliar plenamente a reação à escolha de Trabuco [c608].",
+   "argumento": "A criação líquida de empregos quase parou, enfraquecendo o apoio do trabalho ao consumo, enquanto câmbio, promessas fiscais e expectativas de inflação ainda não oferecem alívio consistente.",
+   "porque": "O ministro do Trabalho, Luiz Marinho, atribuiu a fraqueza do resultado do emprego formal aos juros altos.",
+   "pressao": "ritmo",
+   "duracao_s": 422
+  },
+  "termina_em": "ritmo"
+ },
+ "avisos_ao_pedro": [
+  "O texto do dia de 02/12 abriu uma história nova: Firjan estima que El Niño pode cortar até 1,1% do PIB, ou R$ 143 bi. A revisão de domingo completa a ficha; veja se ela merece ficar."
+ ]
+}
