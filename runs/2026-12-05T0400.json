@@ -1,0 +1,4668 @@
+{
+ "id": "2026-12-05T0400",
+ "gerado_em": "2026-12-05T04:00:05-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-05T04:00:27-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 1.6952,
+     "numeroRespondentes": 116
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 0.8988,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 1.7,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 2.0,
+     "numeroRespondentes": 79
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 77
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 5.1715,
+     "numeroRespondentes": 147
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 5.1885,
+     "numeroRespondentes": 146
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 4.0,
+     "numeroRespondentes": 135
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 3.925,
+     "numeroRespondentes": 118
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 13.75,
+     "numeroRespondentes": 144
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 13.0,
+     "numeroRespondentes": 143
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 11.25,
+     "numeroRespondentes": 127
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 10.75,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 10.25,
+     "numeroRespondentes": 113
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2026",
+     "Mediana": 5.6,
+     "numeroRespondentes": 120
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2027",
+     "Mediana": 5.5,
+     "numeroRespondentes": 119
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2028",
+     "Mediana": 5.512,
+     "numeroRespondentes": 97
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2029",
+     "Mediana": 5.55,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-11-27",
+     "DataReferencia": "2030",
+     "Mediana": 5.6,
+     "numeroRespondentes": 92
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-11-27",
+    "Mediana": 5.4183,
+    "numeroRespondentes": 136
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-05T07:00:05+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Poder360": 23,
+    "Estadão": 21,
+    "Valor": 40,
+    "InfoMoney": 40,
+    "Folha": 40,
+    "g1": 16,
+    "Agência Brasil": 6,
+    "Gazeta do Povo": 5
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 8
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 64
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 19
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 100
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 10
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 37
+    },
+    "GDELT": {
+     "http": 429,
+     "erro": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+    }
+   },
+   "n_itens": 191
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-03",
+   "2026-12-04"
+  ],
+  "no_acervo": 307,
+  "na_cesta": 191,
+  "coletas_24h": 24
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "1c350cc8cb80206be899ed28f85c8fd689dfcce02546e723764ea5be0a05fe69",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.2810458,
+   "turnos": 3,
+   "duracao_s": 62,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "16f21203-c0c2-417d-9212-a4b7ac1b1e1c"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n070",
+      "n077",
+      "n092",
+      "n017"
+     ],
+     "outras_ids": [
+      "n099"
+     ],
+     "titulo_evento": "Governo deve anunciar na segunda o novo ajuste das contas, e não na sexta",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "regra_fiscal",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 2,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O governo adiou para segunda o pacote de até R$ 80 bi, e o Senado já tem relator para a proposta de emenda. Se o corte vier crível, as contas melhoram e o juro que o governo paga pode ceder."
+    },
+    {
+     "noticia_ids": [
+      "n120",
+      "n019",
+      "n039",
+      "n013",
+      "n115",
+      "n105"
+     ],
+     "outras_ids": [
+      "n149",
+      "n153",
+      "n122"
+     ],
+     "titulo_evento": "Juros futuros sobem, dólar passa de R$ 5,70 e Bolsa cai 3,5% na semana",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 2,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Investidores reagiram ao relato de que os pisos de saúde e educação ficam fora do corte. O juro que o governo paga para se financiar sobe, e crédito e investimento ficam mais caros."
+    },
+    {
+     "noticia_ids": [
+      "n117",
+      "n133",
+      "n135",
+      "n007"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Banco Central liquida instituições do grupo BMP, que atinge 157 classes de fundos",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "banco_central",
+     "decisor": "banco_central",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O grupo fornece infraestrutura financeira a varejistas, e a liquidação atinge fundos com R$ 21,1 bi. O crédito para quem depende dessas plataformas fica mais difícil."
+    },
+    {
+     "noticia_ids": [
+      "n140",
+      "n041"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "OCDE reduz previsão de crescimento do Brasil em 2026 e 2027",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A OCDE cortou a projeção para o Brasil por causa do juro alto e vê a economia mais lenta em 2027, depois da queda de 0,4% do PIB no 3º trimestre."
+    },
+    {
+     "noticia_ids": [
+      "n006"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Lula vai sancionar com veto parcial o projeto das dívidas rurais",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "credito_publico",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A sanção com veto parcial deve dar fôlego a produtores com dívida em atraso, que chega a R$ 27,9 bi no crédito rural, e reduz o risco de o campo frear o PIB de 2027."
+    },
+    {
+     "noticia_ids": [
+      "n104",
+      "n106",
+      "n142",
+      "n066"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "EUA fecham 6 mil vagas em novembro, e juro pode subir 0,25 ponto na semana",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O emprego americano perdeu fôlego, mas a inflação lá sustenta a aposta de alta de juros do banco central americano. Juro alto nos EUA atrai dinheiro de volta e pressiona o dólar aqui."
+    },
+    {
+     "noticia_ids": [
+      "n001",
+      "n010",
+      "n044",
+      "n086"
+     ],
+     "outras_ids": [
+      "n084",
+      "n138",
+      "n189"
+     ],
+     "titulo_evento": "Nvidia adia balanço e admite falha em controles, e as bolsas de tecnologia caem",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "empresa",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A queda das ações de tecnologia nos EUA reforça a aversão a risco lá fora, e esse movimento pode chegar à Bolsa e ao dólar no Brasil."
+    },
+    {
+     "noticia_ids": [
+      "n113",
+      "n075",
+      "n103",
+      "n132",
+      "n154"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Ministério do Trabalho publica regras do fim da escala 6x1 para 12 categorias",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "preco_regulacao",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fim_da_escala_6x1",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A portaria define jornada e folga de telemarketing, petroleiros e outras categorias a partir de 16 de dezembro. As empresas passam a ter custo maior com pessoal, e supermercados já vão fechar mais cedo."
+    },
+    {
+     "noticia_ids": [
+      "n032",
+      "n053",
+      "n096"
+     ],
+     "outras_ids": [
+      "n137",
+      "n185"
+     ],
+     "titulo_evento": "Segundo leilão de baterias seleciona 24 projetos e R$ 5,5 bi em investimentos",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "agencia",
+     "instrumento": "preco_regulacao",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "leilao-de-baterias",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O leilão da Aneel contratou 824 MW sem exigência de conteúdo nacional e traz investimento privado em energia, o que ajuda a atividade nos próximos anos."
+    },
+    {
+     "noticia_ids": [
+      "n042",
+      "n043",
+      "n055",
+      "n056",
+      "n057"
+     ],
+     "outras_ids": [
+      "n061",
+      "n065",
+      "n038",
+      "n040"
+     ],
+     "titulo_evento": "Balança comercial tem superávit de US$ 7,7 bi em novembro, puxada por petróleo",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "balanca-comercial",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "As exportações cresceram 24,4% no mês, com petróleo e combustíveis, e o saldo do ano chega a US$ 78,5 bi. Mais dólares entrando dão sustentação à atividade e ao câmbio."
+    },
+    {
+     "noticia_ids": [
+      "n029",
+      "n118"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Petróleo cai com expectativa de mais oferta global em 2027",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Estoques maiores nos EUA e a perspectiva de excedente de oferta derrubam o preço lá fora, o que alivia combustíveis e inflação aqui."
+    },
+    {
+     "noticia_ids": [
+      "n116"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Itaú diz que 2027 segue com traços de estagflação",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Itaú vê crescimento fraco com preços ainda pressionados em 2027 e alerta que a trajetória da dívida pública pede um ajuste fiscal crível."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261205-01",
+  "ev-20261205-02",
+  "ev-20261205-03",
+  "ev-20261205-04",
+  "ev-20261205-05",
+  "ev-20261205-06",
+  "ev-20261205-07",
+  "ev-20261205-08",
+  "ev-20261205-09",
+  "ev-20261205-10",
+  "ev-20261205-11",
+  "ev-20261205-12"
+ ],
+ "eventos_descartados": [],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.099285274025721,
+     "ref": "2026-09",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.21222045815891427
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-05",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -0.04999999999999982,
+     "ref": "2026-10",
+     "nivel": 4.63,
+     "antes": 4.68,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.0018750354545562322
+    }
+   ],
+   "ruim": -0.646262172739573,
+   "cenario_ruim": -1.936810347154383,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.8605488709830245,
+    "ref": "2026-09"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.9651666666666667,
+    "ref": "2026-11-27",
+    "ano": 1.6952,
+    "ano_seguinte": 0.8988
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.903466475934429,
+    "ref": "2026-12-05",
+    "selic": 13.75,
+    "inflacao_esperada": 5.4183,
+    "focus_data": "2026-11-27"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.11000000000000032,
+    "ref": "2026-12-03",
+    "nivel": 7.54,
+    "mediana": 7.43,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 11.084229215850772,
+    "ref": "2026-12-04",
+    "nivel": 5.6934
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.409999999999997,
+    "ref": "2026-10",
+    "nivel": 83.7
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": 4.955150476757897,
+    "ref": "2026-10",
+    "nivel": 224.9099476289
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.7,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 82.55,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.1500000000000057,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.7,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6934,
+       "dia": "2026-12-04",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.892103688548314,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.54,
+       "dia": "2026-12-03",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": -0.009999999999999787,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.54,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 81,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.4183,
+       "dia": "2026-11-27",
+       "ref": "2026-11",
+       "antes": 4.553,
+       "dia_antes": "2026-08-31",
+       "ref_antes": "2026-08",
+       "mudanca": 0.8653000000000004,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.4183,
+      "ref": "2026-11",
+      "desde": "2001",
+      "meses": 300,
+      "pior_que_pct": 67,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-05",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.903466475934429,
+      "ref": "2026-11",
+      "desde": "2002",
+      "meses": 299,
+      "pior_que_pct": 63,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.77734,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 110.31795,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": -0.8605488709830356,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 365019.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 369742.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -1.2773771981543836,
+       "corte": 2.97645,
+       "lado": 0,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "contas": {
+    "saldo": -0.6,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261205-01"
+    ]
+   },
+   "mercado": {
+    "saldo": 2.0,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20261205-02"
+    ]
+   },
+   "credito": {
+    "saldo": 0.85,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261205-03",
+     "ev-20261205-05"
+    ]
+   },
+   "atividade": {
+    "saldo": 0.3125,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261205-08",
+     "ev-20261205-09",
+     "ev-20261205-04",
+     "ev-20261205-12"
+    ]
+   },
+   "externo": {
+    "saldo": 0.0,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261205-06",
+     "ev-20261205-07",
+     "ev-20261205-10",
+     "ev-20261205-11"
+    ]
+   }
+  },
+  "saldo": 2.5625,
+  "sentido": "piora",
+  "n": 12
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,1% em um ano (prévia do PIB, de julho a setembro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,9% no trimestre até setembro, contra os 3 meses anteriores. É a maior queda desde maio de 2021.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,9% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,6% em um ano até outubro (IPCA). Um ano antes, a alta era de 4,7%: os preços sobem no mesmo ritmo.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,4%), a Selic de 13,75% rende 7,9% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,5% ao ano acima da inflação para pegar dinheiro até 2035 (3/12). É 0,1 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,69 em 4/12, 11,1% mais caro que no começo de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,7% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 5,0% mais caros em 6 meses até outubro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-04T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "palavra que o site trocou: diga o juro de 10 anos (o que o governo paga, acima da inflação, para pegar dinheiro emprestado por uns 10 anos) e, para a pressão, Desconfiança de quem investe: Juros futuros sobem, dólar passa de R$ 5,70 e Bolsa cai 3,5%",
+   "título com 81 caracteres: Banco Central liquida instituições do grupo BMP, que atinge ",
+   "sigla que a leitora não conhece (BMP): escreva o nome por extenso, se ele explica: Banco Central liquida instituições do grupo BMP, que atinge ",
+   "sigla que a leitora não conhece (OCDE): escreva o nome por extenso, se ele explica: OCDE reduz previsão de crescimento do Brasil em 2026 e 2027",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Lula vai sancionar com veto parcial o projeto das dívidas ru",
+   "palavra que o site trocou: cada pressão piorou, ficou igual ou melhorou: Ministério do Trabalho publica regras do fim da escala 6x1 p",
+   "jargão que o leitor não conhece: Itaú diz que 2027 segue com traços de estagflação"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261205-01",
+    "titulo": "Governo deve anunciar na segunda o novo ajuste das contas, e não na sexta",
+    "estagio": "anuncio",
+    "tamanho": 2,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O governo adiou para segunda o pacote de até R$ 80 bi, e o Senado já tem relator para a proposta de emenda. Se o corte vier crível, as contas melhoram e o juro que o governo paga pode ceder.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Estadão",
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Ajuste fiscal: 2ª etapa deve ser anunciada na segunda-feira, indicam assessores da Câmara",
+      "url": "https://www.estadao.com.br/economia/ajuste-fiscal-2-etapa-deve-ser-anunciada-na-segunda-feira-indicam-assessores-da-camara/",
+      "publicado_em": "2026-12-04T16:08+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Anúncio de novo pacote fiscal do governo deve acontecer na próxima semana",
+      "url": "https://www.infomoney.com.br/politica/anuncio-de-novo-pacote-fiscal-do-governo-deve-acontecer-na-proxima-semana/",
+      "publicado_em": "2026-12-04T15:48+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo Lula deixa novo pacote fiscal para 2ª feira",
+      "url": "https://www.poder360.com.br/poder-governo/governo-lula-deixa-novo-pacote-fiscal-para-2a-feira/",
+      "publicado_em": "2026-12-04T14:32+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Camilo Santana vai relatar PEC de ajuste fiscal no Senado; Jaques Wagner vai apresentar texto",
+      "url": "https://www.estadao.com.br/economia/camilo-santana-vai-relatar-pec-de-ajuste-fiscal-no-senado-jaques-wagner-vai-apresentar-texto/",
+      "publicado_em": "2026-12-04T21:45+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261205-02",
+    "titulo": "Juros futuros sobem, dólar passa de R$ 5,70 e Bolsa cai 3,5% na semana",
+    "estagio": "dado",
+    "tamanho": 2,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Investidores reagiram ao relato de que os pisos de saúde e educação ficam fora do corte. O juro que o governo paga para se financiar sobe, e crédito e investimento ficam mais caros.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 9,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Juros futuros disparam novamente pressionados por decepção com ajuste fiscal",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/04/juros-futuros-disparam-novamente-pressionados-por-decepcao-com-ajuste-fiscal.ghtml",
+      "publicado_em": "2026-12-04T12:32+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Dólar sobe 0,40% e fecha a R$ 5,708; Bolsa cai 0,23%",
+      "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-040-e-bolsa-cai-023-nesta-6a-feira/",
+      "publicado_em": "2026-12-04T21:27+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "publicado_em": "2026-12-04T19:43-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Ibovespa tem leve baixa nesta 6ª entre payroll e cautela fiscal e cai 3,5% na semana",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/",
+      "publicado_em": "2026-12-04T21:53+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Taxas do Tesouro disparam e prefixado volta ao maior nível desde o anúncio de Trabuco",
+      "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-04122026/",
+      "publicado_em": "2026-12-04T12:56+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
+      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/",
+      "publicado_em": "2026-12-04T13:48+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261205-03",
+    "titulo": "Banco Central liquida instituições do grupo BMP, que atinge 157 classes de fundos",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "banco_central",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O grupo fornece infraestrutura financeira a varejistas, e a liquidação atinge fundos com R$ 21,1 bi. O crédito para quem depende dessas plataformas fica mais difícil.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Banco Central decreta liquidação extrajudicial de duas instituições do grupo BMP",
+      "url": "https://www.estadao.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-de-duas-instituicoes-do-grupo-bmp-npr/",
+      "publicado_em": "2026-12-04T12:50+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Banco Central decreta liquidação extrajudicial de duas empresas de crédito do grupo BMP e da Conta Pronta",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/banco-central-liquida-bmp.ghtml",
+      "publicado_em": "2026-12-04T11:33+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "BC liquida instituições de grupo que fornece infraestrutura financeira para Casas Bahia e Mercado Pago",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bc-liquida-instituicoes-de-grupo-que-fornece-infraestrutura-financeira-para-casas-bahia-e-mercado-pago.shtml",
+      "publicado_em": "2026-12-04T11:25-03:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Liquidação da BMP alcança 157 classes de FIDCs, com R$ 21,1 bi, diz Credit Guide",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/04/liquidao-da-bmp-alcana-157-classes-de-fidcs-com-r-211-bi-diz-credit-guide.ghtml",
+      "publicado_em": "2026-12-04T23:10+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261205-04",
+    "titulo": "OCDE reduz previsão de crescimento do Brasil em 2026 e 2027",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "mundo",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "A OCDE cortou a projeção para o Brasil por causa do juro alto e vê a economia mais lenta em 2027, depois da queda de 0,4% do PIB no 3º trimestre.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Estadão",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "OCDE reduz previsão de crescimento do Brasil e vê desaceleração da economia em 2027",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml",
+      "publicado_em": "2026-12-04T11:09+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Brasil segue atrás da economia mundial, segundo a OCDE",
+      "url": "https://www.estadao.com.br/economia/brasil-segue-atras-da-economia-mundial-ocde/",
+      "publicado_em": "2026-12-04T19:34+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261205-05",
+    "titulo": "Lula vai sancionar com veto parcial o projeto das dívidas rurais",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A sanção com veto parcial deve dar fôlego a produtores com dívida em atraso, que chega a R$ 27,9 bi no crédito rural, e reduz o risco de o campo frear o PIB de 2027.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Estadão"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Lula vai sancionar com veto parcial projeto de lei das dívidas rurais, em ‘gesto’ ao agro",
+      "url": "https://www.estadao.com.br/economia/agronegocios/lula-vai-sancionar-com-veto-parcial-projeto-de-lei-das-dividas-rurais-em-gesto-ao-agro/",
+      "publicado_em": "2026-12-04T23:35+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261205-06",
+    "titulo": "EUA fecham 6 mil vagas em novembro, e juro pode subir 0,25 ponto na semana",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O emprego americano perdeu fôlego, mas a inflação lá sustenta a aposta de alta de juros do banco central americano. Juro alto nos EUA atrai dinheiro de volta e pressiona o dólar aqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "EUA fecham 6.000 vagas em novembro; desemprego fica em 4,0%",
+      "url": "https://www.poder360.com.br/poder-internacional/eua-fecham-6-000-vagas-em-novembro-desemprego-fica-em-40/",
+      "publicado_em": "2026-12-04T13:48+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "EUA eliminam 6 mil empregos em novembro; previsão era de gerar mais 90 mil",
+      "url": "https://www.estadao.com.br/economia/eua-eliminam-6-mil-empregos-em-novembro-previsao-era-de-gerar-mais-90-mil/",
+      "publicado_em": "2026-12-04T13:40+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Desemprego nos EUA cai a 4%, mas número de vagas também reduz em novembro",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desemprego-nos-eua-cai-a-4-mas-numero-de-vagas-tambem-reduz-em-novembro.shtml",
+      "publicado_em": "2026-12-04T11:01-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
+      "url": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
+      "publicado_em": "2026-12-04T16:49+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261205-07",
+    "titulo": "Nvidia adia balanço e admite falha em controles, e as bolsas de tecnologia caem",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A queda das ações de tecnologia nos EUA reforça a aversão a risco lá fora, e esse movimento pode chegar à Bolsa e ao dólar no Brasil.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Nvidia adia balanço trimestral e admite falhas em investigação sobre CEO",
+      "url": "https://www.poder360.com.br/poder-tech/nvidia-adia-balanco-trimestral-e-admite-falhas-em-investigacao-sobre-ceo/",
+      "publicado_em": "2026-12-05T01:54+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
+      "url": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
+      "publicado_em": "2026-12-04T22:25+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Nvidia identifica 'deficiência relevante' em controles sobre relatórios financeiros",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nvidia-identifica-deficiencia-relevante-em-controles-sobre-relatorios-financeiros.shtml",
+      "publicado_em": "2026-12-04T19:20-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral",
+      "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
+      "publicado_em": "2026-12-04T14:54+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261205-08",
+    "titulo": "Ministério do Trabalho publica regras do fim da escala 6x1 para 12 categorias",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A portaria define jornada e folga de telemarketing, petroleiros e outras categorias a partir de 16 de dezembro. As empresas passam a ter custo maior com pessoal, e supermercados já vão fechar mais cedo.",
+    "historia": "fim_da_escala_6x1",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Ministério do Trabalho publica portaria para regulamentar jornada de regimes especiais de trabalho",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/04/ministrio-do-trabalho-publica-portaria-para-regulamentar-jornada-de-regimes-especiais-de-trabalho.ghtml",
+      "publicado_em": "2026-12-04T12:58+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+      "publicado_em": "2026-12-04T15:50-03:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Veja o que muda para telemarketing, petroleiro, caminhoneiro e mais 9 profissões com o fim da escala 6x1",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml",
+      "publicado_em": "2026-12-04T13:52-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml",
+      "publicado_em": "2026-12-04T11:38+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Saem regras do fim da escala 6x1 para telemarketing, petroleiros e outros; veja lista de profissões",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml",
+      "publicado_em": "2026-12-04T09:28-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20261205-09",
+    "titulo": "Segundo leilão de baterias seleciona 24 projetos e R$ 5,5 bi em investimentos",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O leilão da Aneel contratou 824 MW sem exigência de conteúdo nacional e traz investimento privado em energia, o que ajuda a atividade nos próximos anos.",
+    "historia": "nova",
+    "tema_novo": "leilao-de-baterias",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Segundo leilão de baterias seleciona 24 projetos e viabiliza R$ 5,5 bilhões em investimentos",
+      "url": "https://www.estadao.com.br/economia/negocios/segundo-leilao-baterias-seleciona-24-projetos-investimentos/",
+      "publicado_em": "2026-12-04T20:05+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Segundo leilão de baterias contrata mais 824 MW e R$5,5 bi em investimentos",
+      "url": "https://www.infomoney.com.br/brasil/segundo-leilao-de-baterias-contrata-mais-824-mw-e-r55-bi-em-investimentos/",
+      "publicado_em": "2026-12-04T18:36+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Leilões de baterias contratam 2,9 GW com investimentos de R$ 20,4 bilhões",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-contrata-investimentos-de-r-204-bilhoes-no-2o-dia.shtml",
+      "publicado_em": "2026-12-04T14:07-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20261205-10",
+    "titulo": "Balança comercial tem superávit de US$ 7,7 bi em novembro, puxada por petróleo",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "dados",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "As exportações cresceram 24,4% no mês, com petróleo e combustíveis, e o saldo do ano chega a US$ 78,5 bi. Mais dólares entrando dão sustentação à atividade e ao câmbio.",
+    "historia": "nova",
+    "tema_novo": "balanca-comercial",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 9,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
+      "url": "https://www.infomoney.com.br/economia/balanca-comercial-registra-superavit-de-us-77-bilhoes-em-novembro/",
+      "publicado_em": "2026-12-04T19:28+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Superávit comercial fica em US$ 7,7 bilhões em novembro e acumula alta de 33,6% no ano",
+      "url": "https://www.estadao.com.br/economia/balanca-comercial-superavit-novembro-2026/",
+      "publicado_em": "2026-12-04T19:23+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Superavit da balança comercial sobe 33% e vai a US$ 7,66 bi",
+      "url": "https://www.poder360.com.br/poder-economia/superavit-da-balanca-comercial-sobe-33-e-vai-a-us-766-bi/",
+      "publicado_em": "2026-12-04T18:28+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+      "publicado_em": "2026-12-04T18:26+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Balança comercial tem superávit de US$ 7,66 bi em novembro, 2º melhor resultado para o mês",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-766-bi-em-novembro-2o-melhor-resultado-para-o-mes.ghtml",
+      "publicado_em": "2026-12-04T18:11+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E11",
+    "ordem": 11,
+    "evento": "ev-20261205-11",
+    "titulo": "Petróleo cai com expectativa de mais oferta global em 2027",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Estoques maiores nos EUA e a perspectiva de excedente de oferta derrubam o preço lá fora, o que alivia combustíveis e inflação aqui.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "InfoMoney",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-04122026/",
+      "publicado_em": "2026-12-04T20:30+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Petróleo amplia perdas com projeções de expansão da oferta global",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/04/petrleo-amplia-perdas-com-projees-de-expanso-da-oferta-global.ghtml",
+      "publicado_em": "2026-12-04T12:45+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E12",
+    "ordem": 12,
+    "evento": "ev-20261205-12",
+    "titulo": "Itaú diz que 2027 segue com traços de estagflação",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O Itaú vê crescimento fraco com preços ainda pressionados em 2027 e alerta que a trajetória da dívida pública pede um ajuste fiscal crível.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Itaú: cenário para 2027 continua a apresentar características de estagflação",
+      "url": "https://www.infomoney.com.br/economia/itau-cenario-para-2027-continua-a-apresentar-caracteristicas-de-estagflacao/",
+      "publicado_em": "2026-12-04T12:54+00:00"
+     }
+    ]
+   }
+  ],
+  "datas": [
+   {
+    "data": "2026-12-03",
+    "tipo": "pim",
+    "nome": "a produção industrial (IBGE)"
+   }
+  ],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E2"
+    ],
+    "jornais": 5,
+    "fato_grande": true
+   },
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E7",
+     "E6"
+    ],
+    "jornais": 5,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E3",
+     "E5"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   },
+   {
+    "id": "fim_da_escala_6x1",
+    "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+    "pressao": "emprego",
+    "pressoes": [
+     "emprego",
+     "inflacao",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E8"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   },
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, o ajuste prometido e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E1"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a desaceleração e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E4",
+     "E12"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E11"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "leilao-de-baterias",
+    "titulo": "Segundo leilão de baterias seleciona 24 projetos e R$ 5,5 bi em investimentos",
+    "candidatos": [
+     "E9"
+    ],
+    "dias": 2
+   },
+   {
+    "tema": "balanca-comercial",
+    "titulo": "Balança comercial tem superávit de US$ 7,7 bi em novembro, puxada por petróleo",
+    "candidatos": [
+     "E10"
+    ],
+    "dias": 1
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "desconfianca_eleicao",
+   "titulo": "Desconfiança de quem investe depois da eleição",
+   "pontos": 2.0,
+   "motivo": "a história que mais andou (empate decidido pelos jornais)",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": "fed_juros_eua",
+   "novidade": []
+  },
+  "final": "E2",
+  "mesma_historia": [],
+  "segunda_historia": [
+   "E7",
+   "E6"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Dólar sobe pela quinta sessão seguida",
+  "paragrafos": [
+   "Investidores levaram o dólar comercial a R$ 5,708 ontem, na quinta alta seguida, ampliando a pressão no câmbio. A moeda acumulou avanço de 3,5% na semana. Segundo o Poder360, investidores entenderam que preservar as regras dos gastos mínimos de saúde e educação limita o espaço para conter despesas. O pacote ainda é esperado para segunda-feira, dia 7.",
+   "O BLS, órgão de estatísticas do trabalho dos EUA, registrou perda de 6 mil vagas em novembro. Para Ivo Chermont, da Quantitas, isso reduz a pressão por altas de juros pelo Fed, o banco central americano. O dado ajudou os juros futuros brasileiros, taxas negociadas para prazos adiante, a devolver quase toda a alta inicial ligada às expectativas sobre o pacote. O alívio veio de fora. Mas Chermont prevê que o Fed “ainda vai subir os juros na quarta-feira”.",
+   "O Banco Central decretou ontem a liquidação de duas instituições do conglomerado BMP e da Conta Pronta. As duas do BMP somam 0,012% dos ativos do sistema financeiro. O risco para o crédito está nos clientes das plataformas do grupo, como Casas Bahia, identificada pela Broadcast.",
+   "O Ministério do Trabalho publicou na quinta-feira regras do fim da escala 6x1 para profissões com jornadas especiais. No telemarketing, menos horas com a mesma remuneração encarecem a hora trabalhada e podem pressionar preços. A transição começa em 16/12, e a compensação de horários depende de acordo ou convenção coletiva."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "Investidores levaram o dólar comercial a R$ 5,708 ontem, na quinta alta seguida, ampliando a pressão no câmbio. A moeda acumulou avanço de 3,5% na semana. Segundo o Poder360, investidores entenderam que preservar as regras dos gastos mínimos de saúde e educação limita o espaço para conter despesas. O pacote ainda é esperado para segunda-feira, dia 7.",
+     "O BLS, órgão de estatísticas do trabalho dos EUA, registrou perda de 6 mil vagas em novembro. Para Ivo Chermont, da Quantitas, isso reduz a pressão por altas de juros pelo Fed, o banco central americano. O dado ajudou os juros futuros brasileiros, taxas negociadas para prazos adiante, a devolver quase toda a alta inicial ligada às expectativas sobre o pacote. O alívio veio de fora. Mas Chermont prevê que o Fed “ainda vai subir os juros na quarta-feira”.",
+     "O Banco Central decretou ontem a liquidação de duas instituições do conglomerado BMP e da Conta Pronta. As duas do BMP somam 0,012% dos ativos do sistema financeiro. O risco para o crédito está nos clientes das plataformas do grupo, como Casas Bahia, identificada pela Broadcast.",
+     "O Ministério do Trabalho publicou na quinta-feira regras do fim da escala 6x1 para profissões com jornadas especiais. No telemarketing, menos horas com a mesma remuneração encarecem a hora trabalhada e podem pressionar preços. A transição começa em 16/12, e a compensação de horários depende de acordo ou convenção coletiva."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-05T04:02:30-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "d55dce72e3ac2aa954a2d268b7bd144197b4dd8828ab5ed8164cdeb6bdc2bc32",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.8697076,
+     "turnos": 14,
+     "duracao_s": 56,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "36eb613a-6e54-4367-afec-2256c09064ce"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "0e19f2798c53a2233b8baf0b266993d1be165168625e4b05df7c3a133d71abce",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.5458374,
+     "turnos": 10,
+     "duracao_s": 74,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "fccbfa7d-11e2-4c9a-be7b-569108e110e5"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "7c044c939952b741fe163e97d96f09040dde7e3acc9aef7c23f70d5e2ff6f141",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.27706519999999996,
+     "turnos": 9,
+     "duracao_s": 62,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "83ecaff0-6093-434e-98e9-0bbccee6f676"
+    }
+   ],
+   "offline": false,
+   "historia": "desconfianca_eleicao",
+   "segunda": "fed_juros_eua",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "desconfianca_eleicao",
+     "titulo": "Desconfiança de quem investe depois da eleição",
+     "pontos": 2.0,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "fed_juros_eua",
+     "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+     "pontos": 2.0,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "credito_inadimplencia",
+     "titulo": "Crédito caro e inadimplência recorde",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "fim_da_escala_6x1",
+     "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Decisão tomada: o Banco Central decretou em 4/12 a liquidação extrajudicial de duas instituições do conglomerado BMP e da Conta Pronta. Pelo g1, as duas do BMP somam 0,012% dos ativos do sistema financeiro e não têm captação coberta pelo FGC. O 'R$ 21,1 bi em 157 classes de FIDC' é do Valor, a partir da Credit Guide: não consegui abrir nem confirmar. Sobre as dívidas rurais, é anúncio sem ato formal: o Estadão/Broadcast apurou, com interlocutores, que Lula deve sancionar com veto a seis trechos. O governo tem até segunda, 7/12, para decidir. O R$ 27,9 bi de atraso no crédito rural não apareceu na página que abri.",
+      "pressao": "Dívidas das famílias",
+      "efeito": "Pesa pouco na pressão das dívidas das famílias, cuja medida é a parte da renda que vai para parcelas e juros: 29,0% em setembro, o maior valor da série (começa em 2005). Os 0,012% dos ativos mostram que o BMP é pequeno para o sistema; a liquidação mexe no crédito de quem usa as plataformas dele, como Casas Bahia, segundo a Broadcast. A notícia não mostra que o crédito encarece de modo geral. O veto parcial das dívidas rurais não mexe nessa medida, que é de famílias. O alívio é para produtores: a MP renegociou só R$ 28,04 bi dos R$ 100 bi possíveis. O Estadão diz que ainda haverá custo fiscal, que o Tesouro calcula.",
+      "quem_decide_e_quando": "Rural: Lula e a Casa Civil, até segunda, 7/12. Depois da sanção, o governo regulamenta, e as renegociações valem por mais 120 dias, prorrogáveis por outros 120. BMP: o liquidante nomeado pelo Banco Central, que segue apurando responsabilidades e não deu data.",
+      "o_que_mudaria": "Para o BMP: restrição de crédito ou novas liquidações em outras empresas de infraestrutura financeira. Para o crédito rural: o custo do Tesouro e o texto final dos vetos. Se a renegociação passar muito dos R$ 28,04 bi, o alívio para o campo e a conta fiscal crescem juntos.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605",
+       "c606"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Decisão tomada: a Portaria nº 2.141 do Ministério do Trabalho e Emprego, publicada no Diário Oficial em 3/12, regulamenta a Emenda Constitucional 141/2026 para regimes especiais: telemarketing, mineração, jornalistas, artistas, transporte e embarcados. Segundo o Valor, a jornada cai de 44 para 42 horas em 16/12 e para 40 horas em dezembro de 2027. Em telemarketing, a transição vai de 36 horas semanais (a partir de 16/12/2026) a 34 (a partir de 16/12/2027) e a 30 (a partir de 16/12/2028). A compensação de horários depende de acordo ou convenção coletiva. O fechamento mais cedo dos supermercados, citado no resumo, não apareceu nas páginas que abri.",
+      "pressao": "Ritmo da economia",
+      "efeito": "Não mexe hoje em nenhuma medida do site. A portaria só detalha como a emenda vale para 12 categorias, e a redução de horas é gradual. Se houver efeito, será por dois canais: custo das empresas, que pode entrar nos preços e pesar na inflação esperada (5,4%, acima do teto de 4,5%), e vagas ou horas trabalhadas. O desemprego está no menor valor da série, 5,1%, o que dá folga ao mercado de trabalho. O tamanho do efeito não está nos documentos que abri: não há estimativa de custo.",
+      "quem_decide_e_quando": "As regras valem a partir de 16/12/2026. As categorias com compensação precisam fechar convenção ou acordo coletivo. A Agência Brasil lista como relacionadas uma audiência de conciliação marcada pelo ministro Dino, do STF, sobre o fim da 6x1, e a atualização do eSocial até 15/1. Não abri essas páginas e não sei a data da audiência.",
+      "o_que_mudaria": "A audiência no STF mudar a transição ou o prazo. A inflação de serviços, o Focus ou as vagas formais mostrarem alta ligada ao custo de pessoal depois de 16/12. Ou o desemprego, hoje em 5,1%, começar a subir.",
+      "vezes": "",
+      "caderno": [
+       "c607",
+       "c608",
+       "c609",
+       "c610"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que mudou na história de ontem (4/12) e por quê?",
+      "resposta": "O alívio da escolha de Trabuco foi devolvido em parte. O Valor diz que o governo resistiu a mexer nas regras ou a reduzir saúde, educação e benefícios sociais, e que o mercado leu isso como sinal de que um ajuste robusto 'ainda é um sonho distante'. O Poder360 diz que a decisão de manter os pisos aumentou a dúvida do mercado sobre a capacidade de conter a despesa. O dólar fechou a R$ 5,708 (+3,5% na semana) e a Bolsa caiu 3,56% na semana. Os juros futuros chegaram a subir quase 30 pontos-base nos prazos longos, mas recuaram porque o payroll americano fraco aliviou. A fonte primária dos 'pisos fora do corte' foi relato de imprensa; não achei documento oficial.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5"
+      ]
+     },
+     {
+      "pergunta": "Qual é o tamanho do movimento e a régua?",
+      "resposta": "O dólar de 4/12 (R$ 5,7084) está 3,5% acima do de 27/11 (R$ 5,515) e 13,3% acima de 23/10 (R$ 5,04). O dólar de dezembro (PTAX 5,6934) é o maior desde maio de 2025 e supera 97% dos meses desde 2002. Se a alta de 7,5% em 12 meses persistir, o BC estima cerca de 0,8 ponto a mais no IPCA em 12 meses. O Focus de 27/11 vê IPCA em 12 meses de 5,42%, contra teto da meta de 4,5%. O novo pacote fiscal é de 'até R$ 80 bi' segundo a manchete do site, valor que não confirmei em documento.",
+      "caderno": [
+       "c3",
+       "c6",
+       "c7",
+       "c8",
+       "c9",
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "O que atenuou o dia e o que vem a seguir?",
+      "resposta": "Os EUA fecharam 6 mil vagas em novembro (previsão: +90 mil) e o desemprego ficou em 4,0%, segundo o BLS. Os Treasuries de 10 anos caíram de 5,092% para 5,010% no horário citado pelo Valor, e o DXY caiu 0,13%. Mesmo assim, o Fed deve subir 0,25 ponto na quarta (9/12), dia do Copom, e o pacote fiscal é esperado na segunda (7/12). Um economista da tesouraria de banco disse ao Valor que 'a credibilidade dá tempo, não ajuste fiscal'.",
+      "caderno": [
+       "c1",
+       "c3",
+       "c5",
+       "c11"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Tamanho do novo pacote (até R$ 80 bi) e de cada medida, inclusive dos pisos",
+      "resposta": "Em 11/11/2026, a InfoMoney diz que o pacote negociado com senadores 'pode alcançar R$ 80 bilhões em 2027' e que 'o governo ainda não informou quanto desse valor viria especificamente das mudanças nos pisos constitucionais'. Não há valor oficial de cada medida. Sites desconhecidos dão faixas diferentes: R$ 50 a 80 bi, R$ 70 a 80 bi, e cerca de R$ 3,5 bi em quatro anos para a mudança dos pisos. Nenhuma dessas faixas foi confirmada em jornal conhecido ou em documento do governo.",
+      "caderno": [
+       "c102"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Revisão do payroll de outubro: 144 mil (Valor) ou 165 mil (memória do site)",
+      "resposta": "O BLS revisou outubro de +165 mil para +144 mil e setembro de +60 mil para +3 mil. Somados, os dois meses ficaram 78 mil abaixo do que tinha sido divulgado (divulgação de 4/12/2026).",
+      "caderno": [
+       "c101"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Trocar c1, c2, c4 e c11 pela página do dono (procurado em: Buscas: 'pacote fiscal segunda etapa R$ 80 bilhões pisos saúde educação dezembro 2026'; 'Agência Brasil ajuste fiscal pisos saúde educação Lula PEC dezembro 2026'; 'Lula retira pisos saúde educação PEC ajuste fiscal 2027' (g1, Folha, Valor, Agência Brasil, InfoMoney). Nenhum documento oficial; as falas de c4 e c11 só estão nas reportagens.)",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 2,
+     "nao_achou": 1,
+     "muda_o_argumento": "O BLS confirma o payroll de outubro em 144 mil, como diz o Valor; os 165 mil da memória do site eram o número de antes da revisão. Os 'até R$ 80 bi' vêm da InfoMoney de 11/11, que ouviu fontes do governo: não há documento oficial do pacote, e o valor de cada medida não foi divulgado."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "908bb23cd5d6e8d70902f005340879d13a17c47037c8ca0b985bf35cf0709957",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 98,
+      "tokens_entrada": 42660,
+      "tokens_saida": 2684,
+      "tokens_raciocinio": 1333
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "160ec97c93851360efe14ed2107f8fa1216b45039a6bfe86dc6fd935b717f3bb",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 25,
+      "tokens_entrada": 7031,
+      "tokens_saida": 1202,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "fe6cc607f5048315274a449147f363e9b6bdbf559f90bf1d7fc82b34a84f1fed",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 136,
+      "tokens_entrada": 44913,
+      "tokens_saida": 5150,
+      "tokens_raciocinio": 3624
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "fbf8f856f3818d7697f2c1365e0ea6d74fe8b467d2cce88a5342e8a140f2320d",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 62,
+      "tokens_entrada": 44719,
+      "tokens_saida": 2557,
+      "tokens_raciocinio": 1010
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "77b01a30e3b1af92cc945702db84f96e3ca614f9399d4949368dea1525bfb9d9",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 27,
+      "tokens_entrada": 7005,
+      "tokens_saida": 1287,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "cdd2f8b9a9f1818fcc754c5377aebbba7f030a335e4b2fea0c6310f0f75040a0",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 378,
+      "tokens_entrada": 47240,
+      "tokens_saida": 940,
+      "tokens_raciocinio": 654
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "86bf40a6afa940e9",
+      "artigo": {
+       "titulo": "Dólar sobe pela quinta sessão seguida",
+       "pergunta_semana": "",
+       "texto": "Investidores levaram o dólar comercial a R$ 5,708 ontem, na quinta alta seguida, ampliando a pressão no câmbio [c3]. A moeda acumulou avanço de 3,5% na semana [c3]. Segundo o Poder360, a manutenção das regras dos gastos mínimos de saúde e educação aumentou a dúvida sobre a capacidade do governo de conter despesas e estabilizar a dívida [c2]. O governo deve apresentar as medidas na segunda-feira, dia 7 [c2].\n\nO BLS, órgão de estatísticas do trabalho dos EUA, registrou perda de 6 mil vagas em novembro [c5]. O resultado ajudou os juros futuros brasileiros, taxas negociadas para prazos adiante, a devolver quase toda a alta inicial provocada pela decepção com o ajuste [c1]. Foi um alívio vindo de fora, embora Ivo Chermont, economista-chefe da Quantitas, ainda previsse que o Fed “ainda vai subir os juros na quarta-feira” [c1, c11].\n\nO Banco Central decretou ontem a liquidação de duas instituições do conglomerado BMP e da Conta Pronta [c601]. As duas do BMP representam apenas 0,012% dos ativos do sistema financeiro, mas forneciam infraestrutura financeira a empresas como Casas Bahia, segundo apuração da Broadcast [c601, c602]. O risco para o crédito se concentra em quem depende dessas plataformas, sem evidência de encarecimento generalizado nessa notícia [c601, c602].\n\nO Ministério do Trabalho publicou na quinta-feira regras do fim da escala 6x1 para profissões com jornadas especiais, como telemarketing e trabalho embarcado [c607, c608]. A redução gradual das horas pode pressionar custos das empresas e preços, mas ainda não representa mudança observada no emprego ou na inflação [c607, c608]. As regras começam a valer em 16/12, e a compensação de horários depende de acordo ou convenção coletiva [c607, c608].",
+       "argumento": "A sequência de altas do dólar mostra pressão doméstica renovada, enquanto o emprego fraco nos EUA atenuou a reação dos juros futuros brasileiros.",
+       "porque": "Segundo o Poder360, a manutenção das regras dos pisos de saúde e educação aumentou a dúvida dos investidores sobre a capacidade do governo de conter despesas e estabilizar a dívida.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "frequencia"
+        },
+        {
+         "item": 2,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 3,
+         "lente": "tamanho"
+        },
+        {
+         "item": 4,
+         "lente": "quem_decide"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (Broadcast, Poder360); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 256 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O dólar subiu pela quinta sessão consecutiva e avançou 3,5% na semana. Entre os fatores mencionados, pesa mais a dúvida sobre o controle dos gastos e da dívida pública. A notícia também relata que a liquidação de instituições pode afetar empresas dependentes de suas plataformas e que novas regras de jornada podem pressionar custos; nenhum desses efeitos aparece como impacto já observado. O dado de emprego dos EUA trouxe alívio aos juros futuros brasileiros, mas não impediu a alta do dólar.",
+        "por_que": "A manutenção das regras de gastos mínimos em saúde e educação aumentou a dúvida sobre a capacidade do governo de conter despesas e estabilizar a dívida. Em sentido contrário, a perda de vagas registrada nos EUA ajudou os juros futuros brasileiros a devolver quase toda a alta inicial. A matéria também aponta possíveis efeitos da liquidação do BMP e da Conta Pronta sobre clientes que dependem de sua infraestrutura e da redução gradual de jornada sobre custos e preços.",
+        "consequencia": "O dólar fechou a R$ 5,708 após cinco altas seguidas. Para empresas dependentes das plataformas liquidadas, há risco concentrado de crédito; para empresas afetadas pelas novas regras, pode haver pressão de custos e preços. As medidas do governo são esperadas para segunda-feira, dia 7, e as regras de jornada começam a valer em 16/12.",
+        "limite": "O texto não detalha como a manutenção das regras de gastos mínimos afeta a capacidade de conter despesas, nem quais medidas o governo apresentará ou se serão suficientes. Não aponta efeito generalizado da liquidação sobre o crédito, nem mudança já observada no emprego ou na inflação por causa das regras de jornada. Também atribui a Chermont a previsão de que o Fed ainda subiria os juros na quarta-feira, sem explicar como essa previsão se relaciona com o restante do quadro."
+       },
+       "dificuldades": [
+        {
+         "local": "p2",
+         "trecho": "“decepção com o ajuste”",
+         "o_que_entendi": "Houve um ajuste que decepcionou investidores e provocou a alta inicial dos juros futuros brasileiros.",
+         "o_que_precisei_adivinhar": "O texto não identifica qual ajuste foi decepcionante nem esclarece se era uma medida, dado ou outro evento."
+        },
+        {
+         "local": "p2",
+         "trecho": "“o Fed ‘ainda vai subir os juros na quarta-feira’”",
+         "o_que_entendi": "Chermont previa uma alta de juros pelo Fed na quarta-feira.",
+         "o_que_precisei_adivinhar": "Não fica claro por que essa previsão é relevante para o alívio nos juros futuros brasileiros, nem como se conecta à perda de vagas nos EUA."
+        },
+        {
+         "local": "p3",
+         "trecho": "“As duas do BMP”",
+         "o_que_entendi": "Duas instituições do conglomerado BMP foram liquidadas.",
+         "o_que_precisei_adivinhar": "O texto não informa seus nomes ou natureza; a referência é compreensível pelo contexto, mas exige retomar a frase anterior."
+        },
+        {
+         "local": "p4",
+         "trecho": "“regras do fim da escala 6x1 para profissões com jornadas especiais”",
+         "o_que_entendi": "Foram publicadas regras para reduzir gradualmente horas de trabalho em algumas profissões, com início em 16/12.",
+         "o_que_precisei_adivinhar": "O texto não explica em que consiste exatamente o fim da escala 6x1, quais profissões estão incluídas nem como será a redução gradual."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Quais medidas o governo apresentará e por que a manutenção dos gastos mínimos dificulta conter despesas e estabilizar a dívida?",
+         "trecho_que_a_provocou": "“a manutenção das regras dos gastos mínimos de saúde e educação aumentou a dúvida sobre a capacidade do governo de conter despesas e estabilizar a dívida” e “O governo deve apresentar as medidas na segunda-feira”",
+         "por_que_importa_para_entender_a_resposta": "Esse é o principal motivo apresentado para a pressão no câmbio, mas o texto não mostra o mecanismo nem a condição para que as medidas reduzam essa dúvida."
+        },
+        {
+         "pergunta": "A que ajuste se refere a decepção que provocou a alta inicial dos juros futuros?",
+         "trecho_que_a_provocou": "“decepção com o ajuste”",
+         "por_que_importa_para_entender_a_resposta": "Sem identificar o ajuste, não é possível entender o que desencadeou a alta inicial nem como o dado de emprego dos EUA contribuiu para revertê-la."
+        },
+        {
+         "pergunta": "Como a liquidação das instituições pode se transformar em risco de crédito para quem depende das plataformas?",
+         "trecho_que_a_provocou": "“O risco para o crédito se concentra em quem depende dessas plataformas”",
+         "por_que_importa_para_entender_a_resposta": "O texto localiza quem pode estar exposto, mas não explica por qual caminho a liquidação afeta o crédito nem a dimensão do risco."
+        },
+        {
+         "pergunta": "Quais são as mudanças concretas nas jornadas e como a redução gradual pode pressionar custos e preços?",
+         "trecho_que_a_provocou": "“A redução gradual das horas pode pressionar custos das empresas e preços”",
+         "por_que_importa_para_entender_a_resposta": "A consequência é apontada sem mostrar o caminho, e faltam detalhes para saber quais empresas e jornadas serão afetadas."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Dólar sobe pela quinta sessão seguida",
+         "como_li": "O título anuncia a sequência de altas do dólar, mas, lido sozinho, não informa o fechamento a R$ 5,708, o avanço semanal de 3,5% nem os fatores e outros assuntos relatados no texto."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": false,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "alto",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p1 e p2",
+         "trecho": "“a manutenção das regras dos gastos mínimos de saúde e educação aumentou a dúvida” e “decepção com o ajuste”",
+         "problema": "Falta ligar a manutenção dos pisos à expectativa de um pacote com menor capacidade de conter despesas. A retomada como “decepção com o ajuste” também deixou o leitor frio entendendo que um ajuste já ocorrido havia decepcionado, embora as medidas ainda fossem esperadas.",
+         "efeito_para_a_leitora": "Ela identifica a preocupação fiscal, mas não consegue explicar seu mecanismo nem distinguir a reação às expectativas de uma avaliação de medidas já apresentadas.",
+         "evidencias": [
+          "c1: a resistência a alterar regras ou reduzir despesas foi interpretada pelo mercado como sinal de que um ajuste mais robusto continuava distante.",
+          "c2: manter os pisos aumentou as dúvidas sobre contenção das despesas; as medidas eram esperadas para 7/12.",
+          "c102: não havia informação sobre quanto da economia estimada dependeria dos pisos."
+         ],
+         "correcao_necessaria": "Explicar brevemente que preservar essas regras limita o espaço de corte nessas despesas, segundo a leitura dos investidores. Identificar no p2 a decepção como referente às expectativas sobre esse mesmo pacote, ainda esperado para segunda. Não é necessário detalhar medidas ou estimar a economia desconhecida."
+        },
+        {
+         "id": "",
+         "impacto": "alto",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p2",
+         "trecho": "“O resultado ajudou os juros futuros brasileiros [...] a devolver quase toda a alta inicial” e “o Fed ‘ainda vai subir os juros na quarta-feira’”",
+         "problema": "O texto informa o alívio, mas omite o elo entre emprego americano fraco e menor pressão por aumentos de juros. Também não identifica o Fed. O leitor frio não conseguiu conectar a previsão de Chermont ao movimento brasileiro.",
+         "efeito_para_a_leitora": "Ela sabe que houve alívio vindo dos EUA, mas não consegue explicar por quê nem como esse alívio pode coexistir com uma alta de juros ainda prevista.",
+         "evidencias": [
+          "c5: o BLS registrou perda de 6 mil vagas em novembro.",
+          "c1: o emprego americano fraco ajudou a reverter quase toda a pressão inicial nos juros futuros brasileiros.",
+          "c11: Chermont afirmou que o resultado reduz a pressão sobre o Fed e outros bancos centrais, embora ainda previsse alta na quarta-feira."
+         ],
+         "correcao_necessaria": "Identificar o Fed como banco central americano e explicitar que o emprego fraco reduz a pressão para elevar juros, ajudando a aliviar as taxas também aqui, sem eliminar a alta prevista por Chermont. Substituir parte da redação atual, sem alongar o texto."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p4",
+         "trecho": "“A redução gradual das horas pode pressionar custos das empresas e preços”",
+         "problema": "A consequência aparece sem o mecanismo. O leitor frio perguntou como trabalhar menos horas pode elevar custos; o material oferece uma condição concreta que permite explicar isso: no telemarketing, a redução ocorre sem perda de remuneração.",
+         "efeito_para_a_leitora": "Ela entende a possibilidade de pressão sobre preços, mas precisa adivinhar por que a redução da jornada encarece o trabalho.",
+         "evidencias": [
+          "c608: a jornada de telemarketing diminui gradualmente, “sem prejuízo da remuneração”.",
+          "c607: a redução das jornadas ocorre em etapas, a partir de 16/12."
+         ],
+         "correcao_necessaria": "Usar o telemarketing como exemplo breve: menos horas com a mesma remuneração elevam o custo por hora. A explicação pode substituir o detalhe sobre compensação coletiva; não é necessário listar profissões ou toda a transição."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "p3 e p4",
+         "trecho": "“sem evidência de encarecimento generalizado nessa notícia” e “mas ainda não representa mudança observada no emprego ou na inflação”",
+         "problema": "As duas ressalvas comentam o que a notícia não demonstra, em vez de afirmar diretamente o alcance sustentado. A delimitação já pode ser feita pelos clientes expostos e pela vigência futura e gradual das jornadas.",
+         "efeito_para_a_leitora": "A leitura perde espaço com negativas abstratas, em vez de localizar diretamente quem pode ser afetado e quando.",
+         "evidencias": [
+          "c601: as duas instituições do BMP representam 0,012% dos ativos do sistema.",
+          "c602: o BMP fornecia infraestrutura financeira a empresas como Casas Bahia.",
+          "c607 e c608: as mudanças de jornada começam em 16/12 e têm transição gradual."
+         ],
+         "correcao_necessaria": "Manter o risco de crédito delimitado a quem depende das plataformas e retirar a ressalva sobre encarecimento generalizado. Na jornada, afirmar a possibilidade de pressão de custos junto da transição futura, retirando a negativa sobre efeitos ainda não observados."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "p2 a p4",
+         "trecho": "“Foi um alívio vindo de fora, embora Ivo Chermont [...] ainda previsse que o Fed ‘ainda vai subir os juros na quarta-feira’.”",
+         "problema": "Depois da abertura, as frases ficam concentradas em extensões semelhantes, sem a frase curta de fechamento pedida pela voz. O diagnóstico de ritmo procede, embora a maioria das frases esteja abaixo de 25 palavras.",
+         "efeito_para_a_leitora": "Os fatos, mecanismos e limites recebem pouca diferenciação de ritmo na leitura pelo celular.",
+         "evidencias": [
+          "c1: o emprego americano trouxe alívio aos juros brasileiros.",
+          "c11: a previsão de alta do Fed permanece atribuída a Chermont."
+         ],
+         "correcao_necessaria": "Separar uma conclusão curta, como “O alívio veio de fora.”, da previsão atribuída a Chermont. Variar o ritmo sem acrescentar conteúdo nem retirar o mecanismo necessário."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2",
+       "R3",
+       "R4",
+       "R5"
+      ],
+      "pronta": false,
+      "concentrada": false
+     },
+     {
+      "sha": "b7a7790bbba7d322",
+      "artigo": {
+       "titulo": "Dólar sobe pela quinta sessão seguida",
+       "pergunta_semana": "",
+       "texto": "Investidores levaram o dólar comercial a R$ 5,708 ontem, na quinta alta seguida, ampliando a pressão no câmbio [c3]. A moeda acumulou avanço de 3,5% na semana [c3]. Segundo o Poder360, investidores entenderam que preservar as regras dos gastos mínimos de saúde e educação limita o espaço para conter despesas [c2]. O pacote ainda é esperado para segunda-feira, dia 7 [c2].\n\nO BLS, órgão de estatísticas do trabalho dos EUA, registrou perda de 6 mil vagas em novembro [c5]. Para Ivo Chermont, da Quantitas, isso reduz a pressão por altas de juros pelo Fed, o banco central americano [c11]. O dado ajudou os juros futuros brasileiros, taxas negociadas para prazos adiante, a devolver quase toda a alta inicial ligada às expectativas sobre o pacote [c1]. O alívio veio de fora [c1]. Mas Chermont prevê que o Fed “ainda vai subir os juros na quarta-feira” [c11].\n\nO Banco Central decretou ontem a liquidação de duas instituições do conglomerado BMP e da Conta Pronta [c601]. As duas do BMP somam 0,012% dos ativos do sistema financeiro [c601]. O risco para o crédito está nos clientes das plataformas do grupo, como Casas Bahia, identificada pela Broadcast [c602].\n\nO Ministério do Trabalho publicou na quinta-feira regras do fim da escala 6x1 para profissões com jornadas especiais [c607]. No telemarketing, menos horas com a mesma remuneração encarecem a hora trabalhada e podem pressionar preços [c608]. A transição começa em 16/12, e a compensação de horários depende de acordo ou convenção coletiva [c607, c608].",
+       "argumento": "A quinta alta seguida do dólar reforça a pressão cambial diante das dúvidas sobre o pacote fiscal ainda esperado, enquanto o emprego fraco nos EUA atenua a pressão sobre os juros.",
+       "porque": "Segundo o Poder360, investidores interpretaram a preservação das regras dos pisos de saúde e educação como uma limitação à capacidade de conter despesas e estabilizar a dívida.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "frequencia"
+        },
+        {
+         "item": 2,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 3,
+         "lente": "tamanho"
+        },
+        {
+         "item": 4,
+         "lente": "quem_decide"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (Broadcast, Poder360); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "o texto tem 232 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne quatro notícias. A principal é a alta do dólar: chegou a R$ 5,708 e subiu 3,5% na semana, enquanto investidores esperam o pacote de gastos. Também houve um dado de emprego nos EUA que aliviou os juros futuros brasileiros; a liquidação de instituições ligadas ao conglomerado BMP traz risco de crédito para clientes de plataformas do grupo; e as novas regras da escala 6x1 podem encarecer a hora de trabalho no telemarketing e pressionar preços. O dólar é o assunto que mais pesa, inclusive pelo título e pela atenção dada à pressão cambial.",
+        "por_que": "Segundo o texto, investidores interpretaram que preservar os gastos mínimos de saúde e educação limita o espaço para cortar despesas, o que pressionou o câmbio. Já a perda de vagas nos EUA reduziu, na avaliação citada, a pressão para o Fed elevar juros; isso ajudou os juros futuros brasileiros a devolver quase toda a alta inicial ligada às expectativas sobre o pacote. Nas outras notícias, a liquidação pode atingir clientes das plataformas do grupo, e a redução da jornada sem corte salarial aumenta o custo por hora no telemarketing.",
+        "consequencia": "O dólar acumulou alta de 3,5% na semana. O dado americano trouxe alívio aos juros futuros brasileiros, mas Chermont ainda prevê alta dos juros pelo Fed na quarta-feira. A liquidação pode expor a risco de crédito clientes de plataformas como Casas Bahia. A transição das regras da escala 6x1 começa em 16/12; no telemarketing, o custo maior por hora pode pressionar preços.",
+        "limite": "O texto não mostra quanto o pacote de gastos poderia reduzir despesas nem explica por que a preservação dos mínimos limita os cortes. Não informa o efeito da liquidação sobre os clientes ou o tamanho concreto do risco de crédito. A possível pressão de preços é apresentada sem estimativa. Também não esclarece a aparente tensão entre o dado de emprego aliviar as expectativas sobre juros e a previsão de Chermont de que o Fed ainda vai elevá-los."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "preservar as regras dos gastos mínimos de saúde e educação limita o espaço para conter despesas",
+         "o_que_entendi": "Investidores consideraram que manter esses pisos restringe a capacidade do governo de cortar gastos, e isso contribuiu para a pressão no câmbio.",
+         "o_que_precisei_adivinhar": "O texto não diz quais despesas poderiam ser cortadas nem como os pisos reduzem esse espaço."
+        },
+        {
+         "local": "p2",
+         "trecho": "isso reduz a pressão por altas de juros pelo Fed",
+         "o_que_entendi": "A perda de vagas pode diminuir a necessidade percebida de o Fed aumentar os juros.",
+         "o_que_precisei_adivinhar": "Não fica explicado por que a perda de empregos conduz a essa avaliação, nem como ela se concilia com a previsão de alta na quarta-feira."
+        },
+        {
+         "local": "p2",
+         "trecho": "Os juros futuros brasileiros [...] devolver quase toda a alta inicial ligada às expectativas sobre o pacote",
+         "o_que_entendi": "As taxas inicialmente subiram por causa das expectativas sobre o pacote e depois recuaram quase ao nível anterior, com ajuda do dado americano.",
+         "o_que_precisei_adivinhar": "A relação entre a perspectiva de juros nos EUA e a queda das taxas brasileiras é resumida, sem mostrar o mecanismo."
+        },
+        {
+         "local": "p3",
+         "trecho": "O risco para o crédito está nos clientes das plataformas do grupo",
+         "o_que_entendi": "O risco relevante da liquidação pode estar ligado aos clientes de plataformas associadas ao grupo, e não à pequena parcela de ativos atribuída às duas instituições do BMP.",
+         "o_que_precisei_adivinhar": "Não está claro que tipo de risco de crédito os clientes enfrentam ou por qual caminho a liquidação poderia afetá-los."
+        },
+        {
+         "local": "p4",
+         "trecho": "menos horas com a mesma remuneração encarecem a hora trabalhada e podem pressionar preços",
+         "o_que_entendi": "Com o mesmo pagamento por menos horas, o custo por hora trabalhada sobe; empresas podem repassar parte desse custo aos preços.",
+         "o_que_precisei_adivinhar": "O repasse aos preços é apenas uma possibilidade e o texto não indica em que condições ocorreria."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Que despesas o governo poderia cortar e de que modo preservar os mínimos de saúde e educação restringe esses cortes?",
+         "trecho_que_a_provocou": "“preservar as regras dos gastos mínimos de saúde e educação limita o espaço para conter despesas”",
+         "por_que_importa_para_entender_a_resposta": "Essa é a explicação apresentada para a pressão no câmbio, mas o caminho entre os pisos e a dificuldade de conter despesas fica incompleto."
+        },
+        {
+         "pergunta": "Como a perda de vagas reduz a pressão por altas de juros e como isso se relaciona com a previsão de que o Fed subirá os juros na quarta-feira?",
+         "trecho_que_a_provocou": "“isso reduz a pressão por altas de juros pelo Fed” e “ainda vai subir os juros na quarta-feira”",
+         "por_que_importa_para_entender_a_resposta": "Sem essa relação, não se sabe se a previsão de alta é compatível com o alívio mencionado ou se se refere a uma expectativa diferente."
+        },
+        {
+         "pergunta": "Por qual caminho o risco de crédito das plataformas do grupo pode atingir seus clientes após a liquidação?",
+         "trecho_que_a_provocou": "“O risco para o crédito está nos clientes das plataformas do grupo”",
+         "por_que_importa_para_entender_a_resposta": "O texto aponta quem estaria exposto, mas não explica o que pode acontecer com esses clientes."
+        },
+        {
+         "pergunta": "Em que condições o aumento do custo por hora no telemarketing levaria a preços mais altos?",
+         "trecho_que_a_provocou": "“podem pressionar preços”",
+         "por_que_importa_para_entender_a_resposta": "Essa consequência é apresentada como possibilidade, mas falta explicar o passo entre o custo maior e a alta de preços."
+        }
+       ],
+       "titulos_ambiguos": []
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O texto liga a preservação dos gastos mínimos ao menor espaço para conter despesas e identifica a reação como referente às expectativas sobre o pacote, ainda esperado para 7/12."
+        },
+        {
+         "id": "R2",
+         "prova": "Identifica o Fed como banco central americano e explicita a sequência entre emprego fraco, menor pressão por altas e alívio nas taxas brasileiras, preservando a previsão de Chermont."
+        },
+        {
+         "id": "R3",
+         "prova": "Explica o mecanismo: no telemarketing, menos horas com a mesma remuneração encarecem a hora trabalhada."
+        },
+        {
+         "id": "R4",
+         "prova": "Retira as duas ressalvas negativas e afirma o alcance pelos clientes das plataformas e pela transição a partir de 16/12."
+        },
+        {
+         "id": "R5",
+         "prova": "A frase curta “O alívio veio de fora” separa o movimento das taxas da previsão atribuída a Chermont."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "alto",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p1 e p2",
+      "trecho": "“a manutenção das regras dos gastos mínimos de saúde e educação aumentou a dúvida” e “decepção com o ajuste”",
+      "problema": "Falta ligar a manutenção dos pisos à expectativa de um pacote com menor capacidade de conter despesas. A retomada como “decepção com o ajuste” também deixou o leitor frio entendendo que um ajuste já ocorrido havia decepcionado, embora as medidas ainda fossem esperadas.",
+      "efeito_para_a_leitora": "Ela identifica a preocupação fiscal, mas não consegue explicar seu mecanismo nem distinguir a reação às expectativas de uma avaliação de medidas já apresentadas.",
+      "evidencias": [
+       "c1: a resistência a alterar regras ou reduzir despesas foi interpretada pelo mercado como sinal de que um ajuste mais robusto continuava distante.",
+       "c2: manter os pisos aumentou as dúvidas sobre contenção das despesas; as medidas eram esperadas para 7/12.",
+       "c102: não havia informação sobre quanto da economia estimada dependeria dos pisos."
+      ],
+      "correcao_necessaria": "Explicar brevemente que preservar essas regras limita o espaço de corte nessas despesas, segundo a leitura dos investidores. Identificar no p2 a decepção como referente às expectativas sobre esse mesmo pacote, ainda esperado para segunda. Não é necessário detalhar medidas ou estimar a economia desconhecida.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O texto liga a preservação dos gastos mínimos ao menor espaço para conter despesas e identifica a reação como referente às expectativas sobre o pacote, ainda esperado para 7/12."
+     },
+     {
+      "id": "R2",
+      "impacto": "alto",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p2",
+      "trecho": "“O resultado ajudou os juros futuros brasileiros [...] a devolver quase toda a alta inicial” e “o Fed ‘ainda vai subir os juros na quarta-feira’”",
+      "problema": "O texto informa o alívio, mas omite o elo entre emprego americano fraco e menor pressão por aumentos de juros. Também não identifica o Fed. O leitor frio não conseguiu conectar a previsão de Chermont ao movimento brasileiro.",
+      "efeito_para_a_leitora": "Ela sabe que houve alívio vindo dos EUA, mas não consegue explicar por quê nem como esse alívio pode coexistir com uma alta de juros ainda prevista.",
+      "evidencias": [
+       "c5: o BLS registrou perda de 6 mil vagas em novembro.",
+       "c1: o emprego americano fraco ajudou a reverter quase toda a pressão inicial nos juros futuros brasileiros.",
+       "c11: Chermont afirmou que o resultado reduz a pressão sobre o Fed e outros bancos centrais, embora ainda previsse alta na quarta-feira."
+      ],
+      "correcao_necessaria": "Identificar o Fed como banco central americano e explicitar que o emprego fraco reduz a pressão para elevar juros, ajudando a aliviar as taxas também aqui, sem eliminar a alta prevista por Chermont. Substituir parte da redação atual, sem alongar o texto.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "Identifica o Fed como banco central americano e explicita a sequência entre emprego fraco, menor pressão por altas e alívio nas taxas brasileiras, preservando a previsão de Chermont."
+     },
+     {
+      "id": "R3",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p4",
+      "trecho": "“A redução gradual das horas pode pressionar custos das empresas e preços”",
+      "problema": "A consequência aparece sem o mecanismo. O leitor frio perguntou como trabalhar menos horas pode elevar custos; o material oferece uma condição concreta que permite explicar isso: no telemarketing, a redução ocorre sem perda de remuneração.",
+      "efeito_para_a_leitora": "Ela entende a possibilidade de pressão sobre preços, mas precisa adivinhar por que a redução da jornada encarece o trabalho.",
+      "evidencias": [
+       "c608: a jornada de telemarketing diminui gradualmente, “sem prejuízo da remuneração”.",
+       "c607: a redução das jornadas ocorre em etapas, a partir de 16/12."
+      ],
+      "correcao_necessaria": "Usar o telemarketing como exemplo breve: menos horas com a mesma remuneração elevam o custo por hora. A explicação pode substituir o detalhe sobre compensação coletiva; não é necessário listar profissões ou toda a transição.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "Explica o mecanismo: no telemarketing, menos horas com a mesma remuneração encarecem a hora trabalhada."
+     },
+     {
+      "id": "R4",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "p3 e p4",
+      "trecho": "“sem evidência de encarecimento generalizado nessa notícia” e “mas ainda não representa mudança observada no emprego ou na inflação”",
+      "problema": "As duas ressalvas comentam o que a notícia não demonstra, em vez de afirmar diretamente o alcance sustentado. A delimitação já pode ser feita pelos clientes expostos e pela vigência futura e gradual das jornadas.",
+      "efeito_para_a_leitora": "A leitura perde espaço com negativas abstratas, em vez de localizar diretamente quem pode ser afetado e quando.",
+      "evidencias": [
+       "c601: as duas instituições do BMP representam 0,012% dos ativos do sistema.",
+       "c602: o BMP fornecia infraestrutura financeira a empresas como Casas Bahia.",
+       "c607 e c608: as mudanças de jornada começam em 16/12 e têm transição gradual."
+      ],
+      "correcao_necessaria": "Manter o risco de crédito delimitado a quem depende das plataformas e retirar a ressalva sobre encarecimento generalizado. Na jornada, afirmar a possibilidade de pressão de custos junto da transição futura, retirando a negativa sobre efeitos ainda não observados.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "Retira as duas ressalvas negativas e afirma o alcance pelos clientes das plataformas e pela transição a partir de 16/12."
+     },
+     {
+      "id": "R5",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "p2 a p4",
+      "trecho": "“Foi um alívio vindo de fora, embora Ivo Chermont [...] ainda previsse que o Fed ‘ainda vai subir os juros na quarta-feira’.”",
+      "problema": "Depois da abertura, as frases ficam concentradas em extensões semelhantes, sem a frase curta de fechamento pedida pela voz. O diagnóstico de ritmo procede, embora a maioria das frases esteja abaixo de 25 palavras.",
+      "efeito_para_a_leitora": "Os fatos, mecanismos e limites recebem pouca diferenciação de ritmo na leitura pelo celular.",
+      "evidencias": [
+       "c1: o emprego americano trouxe alívio aos juros brasileiros.",
+       "c11: a previsão de alta do Fed permanece atribuída a Chermont."
+      ],
+      "correcao_necessaria": "Separar uma conclusão curta, como “O alívio veio de fora.”, da previsão atribuída a Chermont. Variar o ritmo sem acrescentar conteúdo nem retirar o mecanismo necessário.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "A frase curta “O alívio veio de fora” separa o movimento das taxas da previsão atribuída a Chermont."
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "O que a sexta-feira mudou na pressão sobre o dólar e os juros?",
+     "resposta_central": "A dúvida sobre o ajuste acompanhou a quinta alta seguida do dólar, mas o emprego fraco nos EUA ajudou os juros futuros brasileiros a devolver quase toda a alta inicial.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "O que alimentou a desconfiança?",
+       "por_que_e_necessaria": "Identifica a novidade sem repetir a reação à escolha de Trabuco.",
+       "resposta_que_o_texto_da": "Investidores questionaram a capacidade de conter despesas diante do relato de manutenção das regras dos pisos de saúde e educação.",
+       "evidencias": [
+        "c2",
+        "c3"
+       ]
+      },
+      {
+       "pergunta": "Por que os juros não acompanharam integralmente essa piora?",
+       "por_que_e_necessaria": "Evita transformar a alta inicial dos juros futuros em resultado definitivo do dia.",
+       "resposta_que_o_texto_da": "O emprego americano fraco aliviou as taxas brasileiras, embora Ivo Chermont ainda previsse alta pelo Fed.",
+       "evidencias": [
+        "c1",
+        "c5",
+        "c11"
+       ]
+      },
+      {
+       "pergunta": "A liquidação do BMP indica aperto geral do crédito?",
+       "por_que_e_necessaria": "Dimensiona uma notícia bancária que pode parecer sistêmica.",
+       "resposta_que_o_texto_da": "As duas instituições representam 0,012% dos ativos do sistema; o risco descrito concentra-se nos usuários das plataformas.",
+       "evidencias": [
+        "c601",
+        "c602"
+       ]
+      },
+      {
+       "pergunta": "Quando as novas regras de jornada chegam às empresas?",
+       "por_que_e_necessaria": "Distingue publicação da regra e efeitos posteriores sobre custos.",
+       "resposta_que_o_texto_da": "A aplicação começa em 16/12, com redução gradual de horas e compensações dependentes de negociação coletiva.",
+       "evidencias": [
+        "c607",
+        "c608"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "A pressão inicial nos juros futuros foi quase toda revertida após o dado americano. A notícia não sustenta uma alta equivalente e persistente do custo de financiamento.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto a manutenção dos pisos retira da economia prometida?",
+       "motivo": "O material não permite quantificar essa parcela."
+      },
+      {
+       "pergunta": "O atraso do balanço da Nvidia já afetou o Brasil?",
+       "motivo": "Não há medida dessa transmissão; o emprego americano oferece evidência mais direta sobre os juros brasileiros."
+      },
+      {
+       "pergunta": "Quanto a renegociação rural aliviará os produtores?",
+       "motivo": "A sanção ainda era esperada e o custo estava em cálculo; a história do crédito fica concentrada na liquidação já decidida."
+      },
+      {
+       "pergunta": "Quanto a nova jornada elevará custos e preços?",
+       "motivo": "O material não traz estimativa para essas regras específicas."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "Explicitei a leitura de menor espaço para conter despesas e identifiquei a reação como referente às expectativas sobre o pacote ainda esperado para segunda-feira."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "Identifiquei o Fed e liguei o emprego fraco à menor pressão por altas, preservando a previsão de Chermont e o alívio observado nas taxas brasileiras."
+      },
+      {
+       "id": "R3",
+       "resposta": "corrigido",
+       "explicacao": "Usei o telemarketing para explicar que menos horas com remuneração preservada encarecem a hora trabalhada."
+      },
+      {
+       "id": "R4",
+       "resposta": "corrigido",
+       "explicacao": "Retirei as duas negativas abstratas. O alcance aparece nos clientes expostos ao BMP e na transição futura das jornadas."
+      },
+      {
+       "id": "R5",
+       "resposta": "corrigido",
+       "explicacao": "Separei a frase curta “O alívio veio de fora” da previsão atribuída a Chermont, sem ampliar o texto."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Valor Econômico (reportagem de Gabriel Caldeira)",
+     "afirmacao": "Em 4/12 os juros futuros revertiam quase toda a pressão causada pela decepção com as medidas do novo ajuste; a resistência do governo a mexer em saúde, educação e benefícios foi lida como ajuste robusto distante, e o payroll fraco aliviou.",
+     "numeros": [
+      "13,68% para 13,71%",
+      "14,31% para 14,33%",
+      "quase 30 pontos-base",
+      "144 mil em outubro",
+      "seis mil vagas"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/04/juros-futuros-disparam-novamente-pressionados-por-decepcao-com-ajuste-fiscal.ghtml",
+      "data": "2026-12-04",
+      "trecho": "A resistência do governo em alterar regras ou reduzir os investimentos nas áreas de saúde, educação e em benefícios sociais foi lida pelo mercado como uma sinalização de que um ajuste fiscal mais robusto ainda é um sonho distante."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Poder360 (jornal)",
+     "afirmacao": "O mercado ficou em dúvida sobre o pacote porque o governo decidiu manter as regras dos pisos de saúde e educação; as medidas são esperadas para segunda (7/12).",
+     "numeros": [
+      "7.dez"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-040-e-bolsa-cai-023-nesta-6a-feira/",
+      "data": "2026-12-04",
+      "trecho": "A decisão de manter as atuais regras dos pisos constitucionais de saúde e educação aumentou as dúvidas do mercado financeiro sobre a capacidade do governo de conter o crescimento das despesas públicas e estabilizar a dívida."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Agência Brasil (EBC)",
+     "afirmacao": "Dólar fechou a R$ 5,708 (cinco altas seguidas, +3,50% na semana); Ibovespa em 170.284,48 pontos, quarta queda seguida e -3,56% na semana; Brent a US$ 91,63.",
+     "numeros": [
+      "5,7084",
+      "3,50%",
+      "170.284,48",
+      "3,56%",
+      "91,63"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "data": "2026-12-04",
+      "trecho": "O dólar comercial fechou em alta de 0,39%, cotado em R$ 5,708, e completou cinco pregões consecutivos de valorização. Na semana, a moeda acumulou avanço de 3,50%."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "InfoMoney (jornal)",
+     "afirmacao": "Depois da reação à indicação de Trabuco, investidores cobram medidas concretas para estabilizar a dívida; um sócio de gestora disse que o 'Trabuco Day' ficou para trás.",
+     "numeros": [
+      "170.284,48",
+      "3,56%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/",
+      "data": "2026-12-04",
+      "trecho": "Após a reação positiva à indicação de Luiz Carlos Trabuco para o Ministério da Fazenda, investidores agora cobram medidas concretas para estabilizar a trajetória da dívida pública."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Bureau of Labor Statistics (EUA)",
+     "afirmacao": "Emprego americano em novembro: -6.000 vagas; desemprego em 4,0%.",
+     "numeros": [
+      "-6,000",
+      "4.0 percent"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "BLS",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "data": "2026-12-04",
+      "trecho": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O dólar de dezembro é o maior desde maio de 2025 e supera 97% dos meses da série desde 2002.",
+     "numeros": [
+      "5,6934",
+      "97%"
+     ],
+     "comando": ".venv/bin/python src/conta.py recorde dolar_ptax 2026-12",
+     "saida": "dolar_ptax em 2026-12: 5,6934. A série começa em 2002-01. É o maior valor desde 2025-05, quando foi 5,7087. Dos 299 meses antes de 2026-12, 290 tiveram valor menor (97%).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "dolar_ptax em 2026-12: 5,6934. A série começa em 2002-01.\nÉ o maior valor desde 2025-05, quando foi 5,7087.\nDos 299 meses antes de 2026-12, 290 tiveram valor menor (97%).\n"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O dólar de 4/12 (R$ 5,7084) está 13,3% acima do de 23/10, véspera do segundo turno (R$ 5,04, memória longa).",
+     "numeros": [
+      "13,3"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"(5.7084/5.04-1)*100\"",
+     "saida": "(5.7084/5.04-1)*100 = 13,2619 (com 3 casas: 13,262; com 2 casas: 13,26; com 1 casa: 13,3)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "(5.7084/5.04-1)*100 = 13,2619 (com 3 casas: 13,262; com 2 casas: 13,26; com 1 casa: 13,3)\n"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O dólar de 4/12 está 3,5% acima do de 27/11 (R$ 5,515), dia em que fechou em queda de 4% após Trabuco.",
+     "numeros": [
+      "3,5"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"(5.7084/5.515-1)*100\"",
+     "saida": "(5.7084/5.515-1)*100 = 3,5068 (com 3 casas: 3,507; com 2 casas: 3,51; com 1 casa: 3,5)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "(5.7084/5.515-1)*100 = 3,5068 (com 3 casas: 3,507; com 2 casas: 3,51; com 1 casa: 3,5)\n"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Pela conta do BC, a alta de 7,5% do dólar em 12 meses, se persistir, sobe o IPCA em cerca de 0,8 ponto.",
+     "numeros": [
+      "7,5%",
+      "0,8 ponto"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz dolar",
+     "saida": "O dólar foi de R$ 5,2952 em 4/12/2025 para R$ 5,6934 em 4/12/2026: alta de 7,5% em 12 meses. Pelas contas do Banco Central (repasse de 0,10 para o IPCA em quatro trimestres, Relatório de Política Monetária de março de 2026), cada 10% de alta do dólar sobe o IPCA em cerca de 1 ponto em um ano.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "O dólar foi de R$ 5,2952 em 4/12/2025 para R$ 5,6934 em 4/12/2026: alta de 7,5% em 12 meses.\nPelas contas do Banco Central (repasse de 0,10 para o IPCA em quatro trimestres, Relatório de Política Monetária de março de 2026), cada 10% de alta do dólar sobe o IPCA em cerca de 1 ponto em um ano. Uma alta de 7,5%, se não voltar, sobe o IPCA em cerca de 0,8 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 0,80 mais caros do que ficariam sem essa mudança do dólar.\nForça: média. É a estimativa do próprio Banco Central, uma média de muitos anos; o repasse muda com o momento da economia e com quanto a mudança do dólar parece durar. Pesa mais nos importados e no combustível.\n"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Focus de 27/11: IPCA 12m 5,42%; câmbio 2026 R$ 5,60; Selic 2027 13,00%; PIB 2027 0,90%.",
+     "numeros": [
+      "5,42",
+      "5,60",
+      "13,00",
+      "0,90"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus",
+     "saida": "2026-11-27: IPCA 12m: 5,42 / 2026-11-27: Câmbio 2026: 5,60 / 2026-11-27: Selic 2027: 13,00 / 2026-11-27: PIB Total 2027: 0,90",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-10-23: Câmbio 2026: 5,05\n2026-10-23: Câmbio 2027: 5,15\n2026-10-23: Câmbio 2028: 5,20\n2026-10-23: Câmbio 2029: 5,28\n2026-10-23: Câmbio 2030: 5,30\n2026-10-23: IPCA 2026: 5,19\n2026-10-23: IPCA 2027: 4,34\n2026-10-23: IPCA 2028: 3,75\n2026-10-23: IPCA 2029: 3,50\n2026-10-23: IPCA 2030: 3,50\n2026-10-23: IPCA 12m: 4,53\n2026-10-23: PIB Total 2026: 1,80\n2026-10-23: PIB Total 2027: 1,31\n2026-10-23: PIB Total 2028: 1,81\n2026-10-23: PIB Total 2029: 2,00\n2026-10-23: PIB Total 2030: 2,00\n2026-10-23: Selic 2026: 13,25\n2026-10-23: Selic 2027: 11,75\n2026-10-23: Selic 2028: 10,00\n2026-10-23: Selic 2029: 10,00\n2026-10-23: Selic 2030: 10,00\n2026-10-30: Câmbio 2026: 5,34\n2026-10-30: Câmbio 2027: 5,40\n2026-10-30: Câmbio 2028: 5,40\n2026-10-30: Câmbio 2029: 5,45\n2026-10-30: Câmbio 2030: 5,50\n2026-10-30: IPCA 2026: 5,22\n2026-10-30: IPCA 2027: 4,76\n2026-10-30: IPCA 2028: 4,00\n2026-10-30: IPCA 2029: 3,98\n2026-10-30: IPCA 2030: 3,81\n2026-10-30: IPCA 12m: 4,96\n2026-10-30: PIB Total 2026: 1,76\n2026-10-30: PIB Total 2027: 1,20\n2026-10-30: PIB Total 2028: 1,80\n2026-10-30: PIB Total 2029: 2,00\n2026-10-30: PIB Total 2030: 2,00\n2026-10-30: Selic 2026: 13,50\n2026-10-30: Selic 2027: 12,50\n2026-10-30: Selic 2028: 11,00\n2026-10-30: Selic 2029: 10,25\n2026-10-30: Selic 2030: 10,00\n2026-11-06: Câmbio 2026: 5,35\n2026-11-06: Câmbio 2027: 5,40\n2026-11-06: Câmbio 2028: 5,45\n2026-11-06: Câmbio 2029: 5,50\n2026-11-06: Câmbio 2030: 5,51\n2026-11-06: IPCA 2026: 5,22\n2026-11-06: IPCA 2027: 4,90\n2026-11-06: IPCA 2028: 4,00\n2026-11-06: IPCA 2029: 4,00\n2026-11-06: IPCA 2030: 3,94\n2026-11-06: IPCA 12m: 5,01\n2026-11-06: PIB Total 2026: 1,75\n2026-11-06: PIB Total 2027: 1,15\n2026-11-06: PIB Total 2028: 1,80\n2026-11-06: PIB Total 2029: 2,00\n2026-11-06: PIB Total 2030: 2,00\n2026-11-06: Selic 2026: 13,75\n2026-11-06: Selic 2027: 12,50\n2026-11-06: Selic 2028: 11,00\n2026-11-06: Selic 2029: 10,25\n2026-11-06: Selic 2030: 10,00\n2026-11-13: Câmbio 2026: 5,40\n2026-11-13: Câmbio 2027: 5,45\n2026-11-13: Câmbio 2028: 5,48\n2026-11-13: Câmbio 2029: 5,50\n2026-11-13: Câmbio 2030: 5,55\n2026-11-13: IPCA 2026: 5,11\n2026-11-13: IPCA 2027: 5,00\n2026-11-13: IPCA 2028: 4,00\n2026-11-13: IPCA 2029: 4,00\n2026-11-13: IPCA 2030: 3,94\n2026-11-13: IPCA 12m: 5,15\n2026-11-13: PIB Total 2026: 1,72\n2026-11-13: PIB Total 2027: 1,02\n2026-11-13: PIB Total 2028: 1,80\n2026-11-13: PIB Total 2029: 2,00\n2026-11-13: PIB Total 2030: 2,00\n2026-11-13: Selic 2026: 13,75\n2026-11-13: Selic 2027: 12,75\n2026-11-13: Selic 2028: 11,00\n2026-11-13: Selic 2029: 10,50\n2026-11-13: Selic 2030: 10,00\n2026-11-19: Câmbio 2026: 5,55\n2026-11-19: Câmbio 2027: 5,50\n2026-11-19: Câmbio 2028: 5,50\n2026-11-19: Câmbio 2029: 5,55\n2026-11-19: Câmbio 2030: 5,60\n2026-11-19: IPCA 2026: 5,15\n2026-11-19: IPCA 2027: 5,12\n2026-11-19: IPCA 2028: 4,00\n2026-11-19: IPCA 2029: 4,00\n2026-11-19: IPCA 2030: 3,95\n2026-11-19: IPCA 12m: 5,41\n2026-11-19: PIB Total 2026: 1,70\n2026-11-19: PIB Total 2027: 1,00\n2026-11-19: PIB Total 2028: 1,71\n2026-11-19: PIB Total 2029: 2,00\n2026-11-19: PIB Total 2030: 2,00\n2026-11-19: Selic 2026: 13,75\n2026-11-19: Selic 2027: 13,00\n2026-11-19: Selic 2028: 11,00\n2026-11-19: Selic 2029: 10,50\n2026-11-19: Selic 2030: 10,25\n2026-11-27: Câmbio 2026: 5,60\n2026-11-27: Câmbio 2027: 5,50\n2026-11-27: Câmbio 2028: 5,51\n2026-11-27: Câmbio 2029: 5,55\n2026-11-27: Câmbio 2030: 5,60\n2026-11-27: IPCA 2026: 5,17\n2026-11-27: IPCA 2027: 5,19\n2026-11-27: IPCA 2028: 4,00\n2026-11-27: IPCA 2029: 4,00\n2026-11-27: IPCA 2030: 3,92\n2026-11-27: IPCA 12m: 5,42\n2026-11-27: PIB Total 2026: 1,70\n2026-11-27: PIB Total 2027: 0,90\n2026-11-27: PIB Total 2028: 1,70\n2026-11-27: PIB Total 2029: 2,00\n2026-11-27: PIB Total 2030: 2,00\n2026-11-27: Selic 2026: 13,75\n2026-11-27: Selic 2027: 13,00\n2026-11-27: Selic 2028: 11,25\n2026-11-27: Selic 2029: 10,75\n2026-11-27: Selic 2030: 10,25\n"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "documento",
+     "dono": "Valor Econômico (fala de Ivo Chermont, Quantitas)",
+     "afirmacao": "O economista-chefe da Quantitas diz que o payroll reduz a pressão sobre o Fed, que 'ainda vai subir os juros na quarta-feira', e sobre outros bancos centrais.",
+     "numeros": [
+      "0,5 ponto percentual",
+      "0,25 ponto"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/04/juros-futuros-disparam-novamente-pressionados-por-decepcao-com-ajuste-fiscal.ghtml",
+      "data": "2026-12-04",
+      "trecho": "“O payroll foi muito ruim em todas as dimensões em que se olha, e reduz a pressão sobre o Fed, que ainda vai subir os juros na quarta-feira."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c101",
+     "tipo": "documento",
+     "dono": "Bureau of Labor Statistics (EUA)",
+     "afirmacao": "O BLS revisou o emprego de outubro de +165 mil para +144 mil e o de setembro de +60 mil para +3 mil. Somados, os dois meses ficaram 78 mil abaixo do divulgado antes.",
+     "numeros": [
+      "+165,000",
+      "+144,000",
+      "+60,000",
+      "+3,000",
+      "78,000"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "data": "2026-12-04",
+      "trecho": "The change in total nonfarm payroll employment for September was revised down by 57,000, from +60,000 to +3,000, and the change for October was revised down by 21,000, from +165,000 to +144,000. With these revisions, employment in September and October combined is 78,000 lower than previously reported."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c102",
+     "tipo": "documento",
+     "dono": "Governo federal (fontes do governo ouvidas pela InfoMoney)",
+     "afirmacao": "O pacote de ajuste negociado com senadores pode alcançar R$ 80 bilhões em 2027. Segundo a InfoMoney, o governo não informou quanto viria da mudança nos pisos de saúde e educação.",
+     "numeros": [
+      "R$ 80 bilhões",
+      "R$ 272,2 bilhões",
+      "R$ 141,2 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Marina Verenicz)",
+      "url": "https://www.infomoney.com.br/politica/petroleo-saude-e-educacao-como-lula-pretende-ajustar-ate-r-80-bi-em-2027/",
+      "data": "2026-11-11",
+      "trecho": "Por enquanto, os R$ 80 bilhões representam uma estimativa do alcance do conjunto de medidas em discussão. O governo ainda não informou quanto desse valor viria especificamente das mudanças nos pisos constitucionais."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil",
+     "afirmacao": "O Banco Central decretou em 4/12/2026 a liquidação extrajudicial de duas instituições do conglomerado BMP e da Conta Pronta. As duas do BMP somam 0,012% dos ativos do sistema financeiro e não têm captação com FGC (dado do Banco Central, relatado pelo g1).",
+     "numeros": [
+      "0,012%",
+      "0,00015%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1 (relato da decisão do Banco Central; a nota do Banco Central não foi aberta)",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/banco-central-liquida-bmp.ghtml",
+      "data": "2026-12-04",
+      "trecho": "Juntas, elas representam 0,012% dos ativos do Sistema Financeiro Nacional e não possuem FGC."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Estadão/Broadcast",
+     "afirmacao": "Segundo a Broadcast, o BMP era um dos principais players do mercado de BaaS e tinha clientes como Casas Bahia. A liquidação tem a ver com temores de infiltração do crime organizado, segundo o Estadão.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-de-duas-instituicoes-do-grupo-bmp-npr/",
+      "data": "2026-12-04",
+      "trecho": "As indicações que levaram às liquidações têm a ver com temores de infiltração do crime organizado no Sistema Financeiro Nacional (SFN). Conforme apurou a Broadcast , o BMP atuava como um dos principais players do mercado de BaaS no País, com clientes como Casas Bahia e Mercado Livre ."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Governo federal (Presidência, Casa Civil); informação apurada pelo Estadão/Broadcast",
+     "afirmacao": "O Estadão/Broadcast apurou que Lula deve sancionar com vetos parciais o projeto das dívidas rurais, com veto a seis trechos. O governo tem até segunda, 7/12, para decidir. É anúncio, sem ato formal.",
+     "numeros": [
+      "seis trechos",
+      "7"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/agronegocios/lula-vai-sancionar-com-veto-parcial-projeto-de-lei-das-dividas-rurais-em-gesto-ao-agro/",
+      "data": "2026-12-04",
+      "trecho": "O presidente Luiz Inácio Lula da Silva deve sancionar, com vetos parciais, o projeto de lei que prevê a renegociação das dívidas rurais , apurou o Estadão/Broadcast . A tendência é de veto a seis trechos do projeto, conforme parecer finalizado pelo governo nesta sexta-feira, 4."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Estadão/Broadcast",
+     "afirmacao": "Segundo o Estadão, mesmo com os vetos haverá impacto fiscal, que o Tesouro calcula. A MP renegociou R$ 28,04 bi de um potencial de R$ 100 bi.",
+     "numeros": [
+      "R$ 28,04 bilhões",
+      "R$ 100 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/agronegocios/lula-vai-sancionar-com-veto-parcial-projeto-de-lei-das-dividas-rurais-em-gesto-ao-agro/",
+      "data": "2026-12-04",
+      "trecho": "haverá impacto fiscal a partir da medida. O custo está sendo calculado pelo Tesouro e é referente ao valor subsidiado para equalização das taxas de juros."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A MP renegociou 28,04% do potencial de R$ 100 bi.",
+     "numeros": [
+      "28,04"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"28.04/100*100\"",
+     "saida": "28.04/100*100 = 28,0400 (com 3 casas: 28,040; com 2 casas: 28,04; com 1 casa: 28,0)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "28.04/100*100 = 28,0400 (com 3 casas: 28,040; com 2 casas: 28,04; com 1 casa: 28,0)\n"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A parte da renda das famílias que vai para parcelas e juros foi 29,0% em setembro, o maior valor desde 2005.",
+     "numeros": [
+      "29%",
+      "27,8%"
+     ],
+     "comando": "",
+     "saida": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "A Portaria nº 2.141 regulamenta a EC 141/2026 (fim da 6x1). A jornada cai de 44 para 42 horas em 16/12 e para 40 horas em dezembro de 2027, segundo o Valor.",
+     "numeros": [
+      "2.141",
+      "44",
+      "42",
+      "40"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor Econômico (a portaria no Diário Oficial não foi aberta)",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/04/ministrio-do-trabalho-publica-portaria-para-regulamentar-jornada-de-regimes-especiais-de-trabalho.ghtml",
+      "data": "2026-12-04",
+      "trecho": "nº 2.141, publicada ontem, explica como devem funcionar a jornada de trabalho e o repouso semanal remunerado para profissões com leis próprias ou para quem passa longos períodos viajando ou embarcado ."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c608",
+     "tipo": "documento",
+     "dono": "Ministério do Trabalho e Emprego",
+     "afirmacao": "Em telemarketing, a transição é de 36 horas semanais (16/12/2026 a 15/12/2027) e 34 horas (até 15/12/2028), com 30 horas a partir de 16/12/2028, por acordo coletivo.",
+     "numeros": [
+      "36 horas",
+      "34 horas",
+      "30 horas"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil (relato de nota do ministério)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+      "data": "2026-12-04",
+      "trecho": "A partir de 16 de dezembro de 2028, o tempo de trabalho em efetiva atividade de teleatendimento e telemarketing será de, no máximo, seis horas diárias e 30 horas semanais, incluídas as pausas, sem prejuízo da remuneração."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c609",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "O desemprego foi de 5,3% (até julho) para 5,1% (até outubro), o menor valor desde 2012.",
+     "numeros": [
+      "5,3%",
+      "5,1%"
+     ],
+     "comando": "",
+     "saida": "O desemprego foi de 5,3% no trimestre até julho para 5,1% no trimestre até outubro. O desemprego está no menor valor desde 2012, quando começa a série.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c610",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Os bancos (Focus) esperam inflação de 5,4% em 12 meses, acima do teto da meta de 4,5%.",
+     "numeros": [
+      "5,4%",
+      "4,5%"
+     ],
+     "comando": "",
+     "saida": "Os bancos (Focus) esperam que os preços subam 5,4% nos próximos 12 meses, contra 4,6% em agosto. A inflação esperada está no meio do que o Brasil viu desde 2001, mas está acima do teto da meta do Banco Central, de 4,5%.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: o jornal dentro da frase (Broadcast, Poder360); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+      "o texto tem 232 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "desconfianca_eleicao",
+     "lente": "frequencia"
+    },
+    {
+     "historia": "fed_juros_eua",
+     "lente": "quem_decide"
+    },
+    {
+     "historia": "credito_inadimplencia",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "fim_da_escala_6x1",
+     "lente": "quem_decide"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-11-30",
+     "titulo": "BB exige mais garantias enquanto governo amplia apoio ao crédito"
+    },
+    {
+     "data": "2026-11-29",
+     "titulo": "Alívio com Trabuco ainda deixa dólar e juro longo acima do pré-eleição"
+    },
+    {
+     "data": "2026-11-20",
+     "titulo": "Fim da 6x1 encarece a hora em dezembro; custo total segue incerto"
+    }
+   ],
+   "titulo": "Dólar sobe pela quinta sessão seguida",
+   "texto": "Investidores levaram o dólar comercial a R$ 5,708 ontem, na quinta alta seguida, ampliando a pressão no câmbio [c3]. A moeda acumulou avanço de 3,5% na semana [c3]. Segundo o Poder360, investidores entenderam que preservar as regras dos gastos mínimos de saúde e educação limita o espaço para conter despesas [c2]. O pacote ainda é esperado para segunda-feira, dia 7 [c2].\n\nO BLS, órgão de estatísticas do trabalho dos EUA, registrou perda de 6 mil vagas em novembro [c5]. Para Ivo Chermont, da Quantitas, isso reduz a pressão por altas de juros pelo Fed, o banco central americano [c11]. O dado ajudou os juros futuros brasileiros, taxas negociadas para prazos adiante, a devolver quase toda a alta inicial ligada às expectativas sobre o pacote [c1]. O alívio veio de fora [c1]. Mas Chermont prevê que o Fed “ainda vai subir os juros na quarta-feira” [c11].\n\nO Banco Central decretou ontem a liquidação de duas instituições do conglomerado BMP e da Conta Pronta [c601]. As duas do BMP somam 0,012% dos ativos do sistema financeiro [c601]. O risco para o crédito está nos clientes das plataformas do grupo, como Casas Bahia, identificada pela Broadcast [c602].\n\nO Ministério do Trabalho publicou na quinta-feira regras do fim da escala 6x1 para profissões com jornadas especiais [c607]. No telemarketing, menos horas com a mesma remuneração encarecem a hora trabalhada e podem pressionar preços [c608]. A transição começa em 16/12, e a compensação de horários depende de acordo ou convenção coletiva [c607, c608].",
+   "argumento": "A quinta alta seguida do dólar reforça a pressão cambial diante das dúvidas sobre o pacote fiscal ainda esperado, enquanto o emprego fraco nos EUA atenua a pressão sobre os juros.",
+   "porque": "Segundo o Poder360, investidores interpretaram a preservação das regras dos pisos de saúde e educação como uma limitação à capacidade de conter despesas e estabilizar a dívida.",
+   "pressao": "mercado",
+   "duracao_s": 857
+  },
+  "termina_em": "mercado",
+  "pergunta": "dolar-alto"
+ }
+}
