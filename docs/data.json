@@ -2,7 +2,7 @@
  "direcao": "subindo",
  "desde": "2026-06",
  "pergunta": "Para que lado anda o risco de recessão no Brasil: as pressões que costumam vir antes de uma recessão estão piorando ou melhorando?",
- "atualizado_em": "2026-12-05T04:00:05-03:00",
+ "atualizado_em": "2026-12-06T04:00:04-03:00",
  "soma": 3,
  "pioraram": 3,
  "melhoraram": 0,
@@ -101,13 +101,13 @@
      "persiste_dias": 3
     },
     "juro_longo": {
-     "agora": 7.54,
-     "dia": "2026-12-03",
+     "agora": 7.65,
+     "dia": "2026-12-04",
      "ref": "2026-12",
      "antes": 7.55,
      "dia_antes": "2026-09-30",
      "ref_antes": "2026-09",
-     "mudanca": -0.01,
+     "mudanca": 0.1,
      "corte": 0.4114,
      "lado": 0,
      "como": "pontos",
@@ -118,11 +118,11 @@
    },
    "folga": {
     "serie": "juro_real_longo",
-    "valor": 7.54,
+    "valor": 7.65,
     "ref": "2026-12",
     "desde": "2005",
     "meses": 258,
-    "pior_que_pct": 81,
+    "pior_que_pct": 86,
     "recorde_ruim": false,
     "recorde_bom": false
    }
@@ -165,7 +165,7 @@
    "medidas": {
     "juro": {
      "agora": 13.75,
-     "dia": "2026-12-05",
+     "dia": "2026-12-06",
      "ref": "2026-12",
      "antes": 13.75,
      "dia_antes": "2026-09-30",
@@ -296,19 +296,18 @@
   "o_que_e": "Crescimento do PIB nos 4 trimestres seguintes ao último divulgado que tem 1 chance em 10 de ser pior (conta dos 44 países)."
  },
  "pressao_noticias": {
-  "sentido": "piora",
+  "sentido": "igual",
   "fatores": {
    "contas": "igual",
-   "mercado": "piora",
-   "credito": "igual",
-   "atividade": "igual",
-   "externo": "igual"
+   "mercado": "igual",
+   "externo": "igual",
+   "credito": "igual"
   }
  },
  "post_do_dia": {
-  "tipo": "Fato do dia",
-  "titulo": "Dólar sobe pela quinta sessão seguida",
-  "url": "https://vaidarcrise.com.br/2026-12-05/",
+  "tipo": "Pergunta da semana",
+  "titulo": "Dólar e juro longo devolvem parte do alívio com Trabuco",
+  "url": "https://vaidarcrise.com.br/2026-12-06/",
   "escrito_por_llm": true
  }
 }
