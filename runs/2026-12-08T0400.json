@@ -1,0 +1,5515 @@
+{
+ "id": "2026-12-08T0400",
+ "gerado_em": "2026-12-08T04:00:01-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-08T04:00:22-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 1.7,
+     "numeroRespondentes": 114
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 0.7061,
+     "numeroRespondentes": 113
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 2.0,
+     "numeroRespondentes": 77
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 75
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 5.1822,
+     "numeroRespondentes": 143
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 5.316,
+     "numeroRespondentes": 142
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 4.0216,
+     "numeroRespondentes": 128
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 120
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 4.0,
+     "numeroRespondentes": 115
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 13.75,
+     "numeroRespondentes": 142
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 13.0,
+     "numeroRespondentes": 140
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 110
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 108
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 5.6,
+     "numeroRespondentes": 117
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 5.5,
+     "numeroRespondentes": 117
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 5.59,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 5.6,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 5.6,
+     "numeroRespondentes": 88
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-04",
+    "Mediana": 5.5246,
+    "numeroRespondentes": 133
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-08T07:00:01+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Poder360": 40,
+    "Gazeta do Povo": 13,
+    "Valor": 40,
+    "Estadão": 15,
+    "Folha": 40,
+    "InfoMoney": 40,
+    "g1": 15,
+    "Agência Brasil": 11
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 77
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 19
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 100
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 17
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 31
+    },
+    "GDELT": {
+     "http": 429,
+     "erro": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+    }
+   },
+   "n_itens": 214
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-07"
+  ],
+  "no_acervo": 376,
+  "na_cesta": 214,
+  "coletas_24h": 25
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "c3a5ecb7af4ee76a3a411dd8bb183589fd039c9c4602d56859ae4a8a2677028b",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.339543,
+   "turnos": 3,
+   "duracao_s": 69,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "df84f269-2a48-47b1-bc15-534220350d25"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n012",
+      "n081",
+      "n034",
+      "n086",
+      "n120",
+      "n078"
+     ],
+     "outras_ids": [
+      "n010",
+      "n024",
+      "n039",
+      "n022",
+      "n031",
+      "n058",
+      "n069",
+      "n105",
+      "n096",
+      "n119",
+      "n138",
+      "n070",
+      "n009",
+      "n050",
+      "n061",
+      "n062",
+      "n063",
+      "n073",
+      "n083",
+      "n102",
+      "n049",
+      "n044",
+      "n015",
+      "n002"
+     ],
+     "titulo_evento": "Governo apresenta PEC que limita alta real dos gastos a 1,8% ao ano",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.5,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "regra_fiscal",
+     "objetivo": "Reequilibrar as contas públicas e estabilizar a dívida, que o ministro da Fazenda diz chegar a 2030",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 2,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A PEC trava o crescimento dos gastos quando a dívida sobe e corta 30% das emendas, o que pode frear a dívida. O Congresso resiste ao corte das emendas, e economistas dizem que só isso não basta."
+    },
+    {
+     "noticia_ids": [
+      "n001",
+      "n036",
+      "n004",
+      "n052"
+     ],
+     "outras_ids": [
+      "n026",
+      "n059",
+      "n064"
+     ],
+     "titulo_evento": "Projeto eleva CSLL dos bancos a 25% e cria taxa de 5% sobre big techs",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.5,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "Aumentar a arrecadação dentro do pacote de ajuste das contas",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O governo estima R$ 5 bi extras dos bancos em 2027 e R$ 7 bi das big techs. A receita ajuda as contas, e os bancos podem repassar parte do custo ao crédito."
+    },
+    {
+     "noticia_ids": [
+      "n005",
+      "n067",
+      "n035",
+      "n095",
+      "n048"
+     ],
+     "outras_ids": [
+      "n101",
+      "n118",
+      "n071",
+      "n029",
+      "n023",
+      "n017",
+      "n003"
+     ],
+     "titulo_evento": "Governo vai cobrar IOF sobre novas aplicações em LCI e LCA por decreto",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "Reduzir o efeito desses papéis isentos sobre a gestão da dívida pública",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A alíquota de 5% atinge só aplicações novas e dispensa o Congresso. Setores imobiliário e do agronegócio dizem que o financiamento deles fica mais caro."
+    },
+    {
+     "noticia_ids": [
+      "n027",
+      "n028",
+      "n037",
+      "n060",
+      "n042"
+     ],
+     "outras_ids": [
+      "n113",
+      "n134",
+      "n129"
+     ],
+     "titulo_evento": "Bolsa cai 0,83% e dólar fecha a R$ 5,69 após o anúncio do pacote fiscal",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Bolsa recuou para 168.867 pontos com as ações de bancos pesando, e o dólar perdeu parte da queda do dia. Os investidores acharam o pacote menor do que esperavam."
+    },
+    {
+     "noticia_ids": [
+      "n159",
+      "n165",
+      "n175",
+      "n160"
+     ],
+     "outras_ids": [
+      "n187",
+      "n147",
+      "n144"
+     ],
+     "titulo_evento": "Focus: inflação de 2026 sobe a 5,18% e o PIB de 2027 recua de novo",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "juro_inflacao",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os bancos preveem preços subindo mais e a Selic em 13,75%, e a previsão de crescimento de 2027 cai pela oitava semana seguida. Juro alto por mais tempo pesa sobre o crédito."
+    },
+    {
+     "noticia_ids": [
+      "n115"
+     ],
+     "outras_ids": [
+      "n205"
+     ],
+     "titulo_evento": "XP volta a prever corte da Selic em junho de 2027, até 12,5% no fim do ano",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "juro_inflacao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A XP refez a conta com o dólar mais calmo e a queda do PIB e passou a ver a Selic em queda a partir do meio do ano que vem. Um corte alivia o crédito."
+    },
+    {
+     "noticia_ids": [
+      "n166",
+      "n191",
+      "n183"
+     ],
+     "outras_ids": [
+      "n157"
+     ],
+     "titulo_evento": "Economistas esperam alta dos juros dos EUA nesta semana, e Trump pede corte",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261207-03",
+     "porque": "Os economistas esperam alta de 0,25 ponto pelo banco central americano e outra depois. Juro maior lá fora atrai dinheiro para os EUA e pressiona o dólar e o juro daqui."
+    },
+    {
+     "noticia_ids": [
+      "n128",
+      "n170"
+     ],
+     "outras_ids": [
+      "n174",
+      "n051"
+     ],
+     "titulo_evento": "Nvidia recua mais de 7% e arrasta bolsas de tecnologia nos EUA e na Ásia",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A queda das ações de tecnologia nos EUA e na Ásia aumenta a aversão a risco no mundo, e o dinheiro tende a sair de países como o Brasil."
+    },
+    {
+     "noticia_ids": [
+      "n207"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Banco do Japão planeja elevar juros a 1,5% em 17 e 18 de dezembro",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "juros-do-japao",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261207-10",
+     "porque": "A alta de 0,25 ponto no Japão encarece o dinheiro emprestado no mundo e pode tirar capital de países emergentes como o Brasil."
+    },
+    {
+     "noticia_ids": [
+      "n038"
+     ],
+     "outras_ids": [
+      "n098"
+     ],
+     "titulo_evento": "Petróleo cai com sinais de negociação entre EUA e Irã",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O petróleo recuou depois de os EUA aliviarem algumas sanções, apesar de cinco ataques a navios-tanque perto dos Emirados. Petróleo menor alivia combustíveis e preços aqui."
+    },
+    {
+     "noticia_ids": [
+      "n206"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "MP que alterava o Desenrola e o Minha Casa, Minha Vida perde a validade",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "congresso",
+     "instrumento": "credito_publico",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Congresso deixou caducar a MP, que liberava até R$ 3,5 bi para fundos de crédito e habitação. Some esse reforço de dinheiro para quem está com dívida em atraso."
+    },
+    {
+     "noticia_ids": [
+      "n011",
+      "n137"
+     ],
+     "outras_ids": [
+      "n111"
+     ],
+     "titulo_evento": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261207-09",
+     "porque": "A entrada do ex-diretor da IFI na equipe de Trabuco levou os juros futuros a cair no dia. O mercado vê um time mais ligado à disciplina das contas."
+    },
+    {
+     "noticia_ids": [
+      "n213"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Presidência manda Conab priorizar compra de alimentos para estoques públicos",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "gasto",
+     "objetivo": "Reforçar os estoques diante do risco de alta de preços com o El Niño",
+     "fator": "juro",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "safra_2026_27",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Com estoques maiores, o governo tem como segurar o preço da comida se o El Niño estragar a safra. Alimento mais barato dá fôlego ao consumo."
+    },
+    {
+     "noticia_ids": [
+      "n114"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Estudo vê perda de 1,17% a 1,35% do PIB até 2030 com a crise climática",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "natureza",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "safra_2026_27",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O estudo soma o desgaste do capital das empresas, a perda de bens das famílias e a queda de produtividade no campo. O efeito se acumula ao longo dos anos."
+    },
+    {
+     "noticia_ids": [
+      "n085"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Investimento em infraestrutura deve passar de R$ 300 bi em 2026, recorde",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "investimento-em-infraestrutura",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A projeção é de nova alta da série iniciada em 2010. Obras de estradas, energia e saneamento sustentam a produção e o emprego mesmo com juro alto."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261208-01",
+  "ev-20261208-02",
+  "ev-20261208-03",
+  "ev-20261208-04",
+  "ev-20261208-05",
+  "ev-20261208-06",
+  "ev-20261208-07",
+  "ev-20261208-08",
+  "ev-20261208-09",
+  "ev-20261208-10",
+  "ev-20261208-11",
+  "ev-20261208-12"
+ ],
+ "eventos_descartados": [
+  {
+   "noticia_ids": [
+    "n166",
+    "n191",
+    "n183"
+   ],
+   "outras_ids": [
+    "n157"
+   ],
+   "titulo_evento": "Economistas esperam alta dos juros dos EUA nesta semana, e Trump pede corte",
+   "estagio": "previsao",
+   "chance_aprovacao": null,
+   "origem": "mundo",
+   "decisor": "fora",
+   "instrumento": "nenhum",
+   "objetivo": "",
+   "fator": "externo",
+   "direcao": 1,
+   "magnitude": 1,
+   "historia": "fed_juros_eua",
+   "tema_novo": "",
+   "marco": false,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261207-03",
+   "porque": "Os economistas esperam alta de 0,25 ponto pelo banco central americano e outra depois. Juro maior lá fora atrai dinheiro para os EUA e pressiona o dólar e o juro daqui.",
+   "motivo": "mesmo fato do evento ev-20261207-03",
+   "fontes": [
+    {
+     "veiculo": "Folha",
+     "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-duas-altas-consecutivas-de-juros-pelo-fed.shtml",
+     "publicado_em": "2026-12-07T11:30-03:00"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Dow Jones Futuro cai no início de semana marcada por decisão do Fed",
+     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/",
+     "publicado_em": "2026-12-07T08:29+00:00"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+     "url": "https://www.infomoney.com.br/mundo/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
+     "publicado_em": "2026-12-07T09:15+00:00"
+    }
+   ]
+  },
+  {
+   "noticia_ids": [
+    "n207"
+   ],
+   "outras_ids": [],
+   "titulo_evento": "Banco do Japão planeja elevar juros a 1,5% em 17 e 18 de dezembro",
+   "estagio": "previsao",
+   "chance_aprovacao": null,
+   "origem": "mundo",
+   "decisor": "fora",
+   "instrumento": "nenhum",
+   "objetivo": "",
+   "fator": "externo",
+   "direcao": 1,
+   "magnitude": 1,
+   "historia": "nova",
+   "tema_novo": "juros-do-japao",
+   "marco": false,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261207-10",
+   "porque": "A alta de 0,25 ponto no Japão encarece o dinheiro emprestado no mundo e pode tirar capital de países emergentes como o Brasil.",
+   "motivo": "mesmo fato do evento ev-20261207-10",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Banco do Japão planeja elevar juros a 1,5%",
+     "url": "https://www.poder360.com.br/poder-economia/banco-do-japao-planeja-elevar-juros-a-15/",
+     "publicado_em": "2026-12-07T06:27+00:00"
+    }
+   ]
+  },
+  {
+   "noticia_ids": [
+    "n011",
+    "n137"
+   ],
+   "outras_ids": [
+    "n111"
+   ],
+   "titulo_evento": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+   "estagio": "anuncio",
+   "chance_aprovacao": null,
+   "origem": "politica",
+   "decisor": "governo_federal",
+   "instrumento": "nenhum",
+   "objetivo": "",
+   "fator": "mercado",
+   "direcao": -1,
+   "magnitude": 1,
+   "historia": "desconfianca_eleicao",
+   "tema_novo": "",
+   "marco": false,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261207-09",
+   "porque": "A entrada do ex-diretor da IFI na equipe de Trabuco levou os juros futuros a cair no dia. O mercado vê um time mais ligado à disciplina das contas.",
+   "motivo": "mesmo fato do evento ev-20261207-09",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+     "url": "https://www.poder360.com.br/poder-economia/felipe-salto-entra-na-transicao-da-fazenda-e-e-cotado-para-secretaria/",
+     "publicado_em": "2026-12-07T23:16+00:00"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Economista Felipe Salto integrará equipe de transição de Trabuco na Fazenda",
+     "url": "https://www.estadao.com.br/economia/economista-felipe-salto-equipe-transicao-trabuco/",
+     "publicado_em": "2026-12-07T13:56+00:00"
+    }
+   ]
+  }
+ ],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.099285274025721,
+     "ref": "2026-09",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.21222045815891427
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-08",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -0.04999999999999982,
+     "ref": "2026-10",
+     "nivel": 4.63,
+     "antes": 4.68,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.0018750354545562322
+    }
+   ],
+   "ruim": -0.646262172739573,
+   "cenario_ruim": -1.936810347154383,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.8605488709830245,
+    "ref": "2026-09"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.7060999999999998,
+    "ref": "2026-12-04",
+    "ano": 1.7,
+    "ano_seguinte": 0.7061
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.794770129429551,
+    "ref": "2026-12-08",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5246,
+    "focus_data": "2026-12-04"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.22000000000000064,
+    "ref": "2026-12-04",
+    "nivel": 7.65,
+    "mediana": 7.43,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 10.639377207187884,
+    "ref": "2026-12-07",
+    "nivel": 5.6706
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.409999999999997,
+    "ref": "2026-10",
+    "nivel": 83.7
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": 4.955150476757897,
+    "ref": "2026-10",
+    "nivel": 224.9099476289
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.7,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 82.55,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.1500000000000057,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.7,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6706,
+       "dia": "2026-12-07",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.452025709818756,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.65,
+       "dia": "2026-12-04",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.10000000000000053,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.65,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 86,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5246,
+       "dia": "2026-12-04",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9252000000000002,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5246,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 72,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-08",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.794770129429551,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.77734,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 110.31795,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": -0.8605488709830356,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "contas": {
+    "saldo": -0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261208-01",
+     "ev-20261208-02"
+    ]
+   },
+   "credito": {
+    "saldo": 0.65,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261208-09",
+     "ev-20261208-03"
+    ]
+   },
+   "mercado": {
+    "saldo": 1.0,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20261208-04"
+    ]
+   },
+   "juro": {
+    "saldo": 0.25,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261208-05",
+     "ev-20261208-06",
+     "ev-20261208-10"
+    ]
+   },
+   "externo": {
+    "saldo": 0.0,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261208-07",
+     "ev-20261208-08"
+    ]
+   },
+   "atividade": {
+    "saldo": 0.0,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261208-11",
+     "ev-20261208-12"
+    ]
+   }
+  },
+  "saldo": 1.15,
+  "sentido": "igual",
+  "n": 12
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,1% em um ano (prévia do PIB, de julho a setembro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,9% no trimestre até setembro, contra os 3 meses anteriores. É a maior queda desde maio de 2021.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,7% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,6% em um ano até outubro (IPCA). Um ano antes, a alta era de 4,7%: os preços sobem no mesmo ritmo.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,7% ao ano acima da inflação para pegar dinheiro até 2035 (4/12). É 0,2 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,67 em 7/12, 10,6% mais caro que no começo de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,7% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 5,0% mais caros em 6 meses até outubro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-07T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "sigla que a leitora não conhece (PEC): escreva o nome por extenso, se ele explica: Governo apresenta PEC que limita alta real dos gastos a 1,8%",
+   "sigla que a leitora não conhece (CSLL): escreva o nome por extenso, se ele explica: Projeto eleva CSLL dos bancos a 25% e cria taxa de 5% sobre ",
+   "sigla que a leitora não conhece (IOF, LCA, LCI): escreva o nome por extenso, se ele explica: Governo vai cobrar IOF sobre novas aplicações em LCI e LCA p",
+   "sigla que a leitora não conhece (XP): escreva o nome por extenso, se ele explica: XP volta a prever corte da Selic em junho de 2027, até 12,5%",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Economistas esperam alta dos juros dos EUA nesta semana, e T",
+   "sigla que a leitora não conhece (MP): escreva o nome por extenso, se ele explica: MP que alterava o Desenrola e o Minha Casa, Minha Vida perde",
+   "palavra que o site trocou: diga o juro de 10 anos (o que o governo paga, acima da inflação, para pegar dinheiro emprestado por uns 10 anos) e, para a pressão, Desconfiança de quem investe: Felipe Salto entra na transição da Fazenda e é cotado para s"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261208-01",
+    "titulo": "Governo apresenta PEC que limita alta real dos gastos a 1,8% ao ano",
+    "estagio": "em_votacao",
+    "tamanho": 2,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A PEC trava o crescimento dos gastos quando a dívida sobe e corta 30% das emendas, o que pode frear a dívida. O Congresso resiste ao corte das emendas, e economistas dizem que só isso não basta.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 30,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "PEC limita crescimento real dos gastos a menos de 1,8% se dívida subir",
+      "url": "https://www.poder360.com.br/poder-economia/pec-limita-crescimento-real-dos-gastos-a-menos-de-18-se-divida-subir/",
+      "publicado_em": "2026-12-07T23:12+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Ajuste fiscal: governo propõe limitar expansão dos gastos a 1,8% acima da inflação",
+      "url": "https://www.infomoney.com.br/politica/ajuste-fiscal-governo-propoe-limitar-expansao-dos-gastos-a-18-acima-da-inflacao/",
+      "publicado_em": "2026-12-07T18:37+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+      "publicado_em": "2026-12-07T20:44+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Governo apresenta pacote de R$ 100 bilhões para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "publicado_em": "2026-12-07T18:24+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo Lula apresenta pacote para economizar até R$ 78 bi em 2027 e prevê alta de arrecadação de R$ 22 bi",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml",
+      "publicado_em": "2026-12-07T15:22-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Leia a íntegra da apresentação do ajuste fiscal do Lula 4",
+      "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-apresentacao-do-ajuste-fiscal-do-lula-4/",
+      "publicado_em": "2026-12-07T18:41+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261208-02",
+    "titulo": "Projeto eleva CSLL dos bancos a 25% e cria taxa de 5% sobre big techs",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O governo estima R$ 5 bi extras dos bancos em 2027 e R$ 7 bi das big techs. A receita ajuda as contas, e os bancos podem repassar parte do custo ao crédito.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo apresenta PL que taxa big techs e eleva tributo dos bancos",
+      "url": "https://www.poder360.com.br/poder-congresso/governo-apresenta-pl-que-taxa-big-techs-e-eleva-tributo-dos-bancos/",
+      "publicado_em": "2026-12-08T02:54+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Lula propõe elevar CSLL dos bancos de 20% para 25% com ajuste fiscal",
+      "url": "https://www.poder360.com.br/poder-economia/lula-propoe-elevar-csll-dos-bancos-de-20-para-25-com-ajuste-fiscal/",
+      "publicado_em": "2026-12-07T20:36+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Projeto de lei do ajuste fiscal estabelece alíquota de 5% da Cide sobre receita bruta de big techs",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/07/projeto-de-lei-do-ajuste-fiscal-estabelece-alquota-de-5-pontos-percentuais-da-cide-sobre-receita-bruta-de-big-techs.ghtml",
+      "publicado_em": "2026-12-08T01:45+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Lula quer taxar big techs e espera arrecadar R$ 7 bilhões",
+      "url": "https://www.poder360.com.br/poder-economia/lula-quer-taxar-big-techs-e-espera-arrecadar-r-7-bilhoes/",
+      "publicado_em": "2026-12-07T20:05+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261208-03",
+    "titulo": "Governo vai cobrar IOF sobre novas aplicações em LCI e LCA por decreto",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A alíquota de 5% atinge só aplicações novas e dispensa o Congresso. Setores imobiliário e do agronegócio dizem que o financiamento deles fica mais caro.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 12,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo quer cobrar IOF sobre novas aplicações em LCI e LCA",
+      "url": "https://www.poder360.com.br/poder-economia/governo-quer-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca/",
+      "publicado_em": "2026-12-08T01:32+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Governo confirma IOF sobre títulos isentos de Imposto de Renda, como LCI e LCA",
+      "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+      "publicado_em": "2026-12-07T19:18+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Durigan confirma cobrança de IOF para todos os títulos incentivados, como LCI e LCA",
+      "url": "https://www.estadao.com.br/economia/durigan-confirma-cobranca-de-iof-para-todos-os-titulos-incentivados-como-lci-e-lca/",
+      "publicado_em": "2026-12-07T20:42+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+      "publicado_em": "2026-12-07T17:49-03:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Governo Lula tenta novamente taxar LCI e LCA no novo pacote de ajuste fiscal",
+      "url": "https://www.gazetadopovo.com.br/economia/governo-lula-tenta-novamente-taxar-lci-lca-novo-pacote-ajuste-fiscal/",
+      "publicado_em": "2026-12-07T20:10+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261208-04",
+    "titulo": "Bolsa cai 0,83% e dólar fecha a R$ 5,69 após o anúncio do pacote fiscal",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A Bolsa recuou para 168.867 pontos com as ações de bancos pesando, e o dólar perdeu parte da queda do dia. Os investidores acharam o pacote menor do que esperavam.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 8,
+    "jornais": [
+     "Agência Brasil",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Bolsa cai 0,83% após anúncio de PEC de ajuste fiscal",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "publicado_em": "2026-12-07T21:34+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Ibovespa cede 0,8% após decepção com novo pacote fiscal; bancos caem com CSLL",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/07/ibovespa-cede-08percent-apos-decepcao-com-novo-pacote-fiscal-bancos-caem-com-csll.ghtml",
+      "publicado_em": "2026-12-07T21:34+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Dólar reduz queda e fecha em R$ 5,69 após anúncio de PEC",
+      "url": "https://www.poder360.com.br/poder-economia/dolar-reduz-queda-e-fecha-em-r-569-apos-anuncio-de-pec/",
+      "publicado_em": "2026-12-07T20:33+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+      "publicado_em": "2026-12-07T19:34-03:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Dólar desacelera queda após anúncio de novo ajuste fiscal de Lula; Bolsa cai",
+      "url": "https://www.gazetadopovo.com.br/economia/dolar-desacelera-queda-apos-anuncio-de-novo-ajuste-fiscal-de-lula/",
+      "publicado_em": "2026-12-07T20:23+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261208-05",
+    "titulo": "Focus: inflação de 2026 sobe a 5,18% e o PIB de 2027 recua de novo",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Os bancos preveem preços subindo mais e a Selic em 13,75%, e a previsão de crescimento de 2027 cai pela oitava semana seguida. Juro alto por mais tempo pesa sobre o crédito.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Mercado eleva projeção de inflação para 5,18% em 2026",
+      "url": "https://www.poder360.com.br/poder-economia/mercado-eleva-projecao-de-inflacao-para-518-em-2026/",
+      "publicado_em": "2026-12-07T11:45+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
+      "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/",
+      "publicado_em": "2026-12-07T11:34+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+      "publicado_em": "2026-12-07T10:08-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Analistas do mercado financeiro elevam estimativa de inflação em 2027 e projetam alta menor do PIB",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/analistas-do-mercado-financeiro-elevam-estimativa-de-inflacao-em-2027-e-projetam-alta-menor-do-pib.ghtml",
+      "publicado_em": "2026-12-07T11:40+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261208-06",
+    "titulo": "XP volta a prever corte da Selic em junho de 2027, até 12,5% no fim do ano",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A XP refez a conta com o dólar mais calmo e a queda do PIB e passou a ver a Selic em queda a partir do meio do ano que vem. Um corte alivia o crédito.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "InfoMoney",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB",
+      "url": "https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/",
+      "publicado_em": "2026-12-07T15:34+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": null,
+    "titulo": "Economistas esperam alta dos juros dos EUA nesta semana, e Trump pede corte",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Os economistas esperam alta de 0,25 ponto pelo banco central americano e outra depois. Juro maior lá fora atrai dinheiro para os EUA e pressiona o dólar e o juro daqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "g1"
+    ],
+    "descartado": "mesmo fato do evento ev-20261207-03",
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-duas-altas-consecutivas-de-juros-pelo-fed.shtml",
+      "publicado_em": "2026-12-07T11:30-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Dow Jones Futuro cai no início de semana marcada por decisão do Fed",
+      "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/",
+      "publicado_em": "2026-12-07T08:29+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+      "url": "https://www.infomoney.com.br/mundo/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
+      "publicado_em": "2026-12-07T09:15+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261208-07",
+    "titulo": "Nvidia recua mais de 7% e arrasta bolsas de tecnologia nos EUA e na Ásia",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A queda das ações de tecnologia nos EUA e na Ásia aumenta a aversão a risco no mundo, e o dinheiro tende a sair de países como o Brasil.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Nasdaq e S&P 500 caem com peso de ‘techs’; Nvidia recua mais de 7%",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/07/nasdaq-e-sandp-500-caem-com-peso-de-techs-nvidia-recua-mais-de-7percent.ghtml",
+      "publicado_em": "2026-12-07T14:53+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Bolsas da Ásia fecham em baixa com preocupações sobre Nvidia e decisões de juros no radar",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/07/bolsas-da-asia-fecham-em-baixa-com-preocupacoes-sobre-nvidia-e-decisoes-de-juros-no-radar.ghtml",
+      "publicado_em": "2026-12-07T11:09+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": null,
+    "titulo": "Banco do Japão planeja elevar juros a 1,5% em 17 e 18 de dezembro",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "A alta de 0,25 ponto no Japão encarece o dinheiro emprestado no mundo e pode tirar capital de países emergentes como o Brasil.",
+    "historia": "nova",
+    "tema_novo": "juros-do-japao",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": "mesmo fato do evento ev-20261207-10",
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Banco do Japão planeja elevar juros a 1,5%",
+      "url": "https://www.poder360.com.br/poder-economia/banco-do-japao-planeja-elevar-juros-a-15/",
+      "publicado_em": "2026-12-07T06:27+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20261208-08",
+    "titulo": "Petróleo cai com sinais de negociação entre EUA e Irã",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O petróleo recuou depois de os EUA aliviarem algumas sanções, apesar de cinco ataques a navios-tanque perto dos Emirados. Petróleo menor alivia combustíveis e preços aqui.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Petróleo cai com sinais de negociações EUA-Irã após alívio de algumas sanções",
+      "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-07122026/",
+      "publicado_em": "2026-12-07T20:33+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E11",
+    "ordem": 11,
+    "evento": "ev-20261208-09",
+    "titulo": "MP que alterava o Desenrola e o Minha Casa, Minha Vida perde a validade",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O Congresso deixou caducar a MP, que liberava até R$ 3,5 bi para fundos de crédito e habitação. Some esse reforço de dinheiro para quem está com dívida em atraso.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "MP que alterava Desenrola e Minha Casa, Minha Vida perde validade",
+      "url": "https://www.poder360.com.br/poder-congresso/mp-que-alterava-desenrola-e-minha-casa-minha-vida-perde-validade/",
+      "publicado_em": "2026-12-07T07:49+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E12",
+    "ordem": 12,
+    "evento": null,
+    "titulo": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "politica",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A entrada do ex-diretor da IFI na equipe de Trabuco levou os juros futuros a cair no dia. O mercado vê um time mais ligado à disciplina das contas.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "Poder360"
+    ],
+    "descartado": "mesmo fato do evento ev-20261207-09",
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+      "url": "https://www.poder360.com.br/poder-economia/felipe-salto-entra-na-transicao-da-fazenda-e-e-cotado-para-secretaria/",
+      "publicado_em": "2026-12-07T23:16+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Economista Felipe Salto integrará equipe de transição de Trabuco na Fazenda",
+      "url": "https://www.estadao.com.br/economia/economista-felipe-salto-equipe-transicao-trabuco/",
+      "publicado_em": "2026-12-07T13:56+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E13",
+    "ordem": 13,
+    "evento": "ev-20261208-10",
+    "titulo": "Presidência manda Conab priorizar compra de alimentos para estoques públicos",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "politica",
+    "assunto": "Juro e inflação",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Com estoques maiores, o governo tem como segurar o preço da comida se o El Niño estragar a safra. Alimento mais barato dá fôlego ao consumo.",
+    "historia": "safra_2026_27",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
+      "publicado_em": "2026-12-07T04:00-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E14",
+    "ordem": 14,
+    "evento": "ev-20261208-11",
+    "titulo": "Estudo vê perda de 1,17% a 1,35% do PIB até 2030 com a crise climática",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "natureza",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O estudo soma o desgaste do capital das empresas, a perda de bens das famílias e a queda de produtividade no campo. O efeito se acumula ao longo dos anos.",
+    "historia": "safra_2026_27",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "País pode perder entre 1,17% e 1,35% do PIB até 20230 com crise climática",
+      "url": "https://www.infomoney.com.br/mercados/pais-pode-perder-entre-117-e-135-do-pib-ate-20230-com-crise-climatica/",
+      "publicado_em": "2026-12-07T15:42+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E15",
+    "ordem": 15,
+    "evento": "ev-20261208-12",
+    "titulo": "Investimento em infraestrutura deve passar de R$ 300 bi em 2026, recorde",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A projeção é de nova alta da série iniciada em 2010. Obras de estradas, energia e saneamento sustentam a produção e o emprego mesmo com juro alto.",
+    "historia": "nova",
+    "tema_novo": "investimento-em-infraestrutura",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Investimentos em infraestrutura alcançam novo recorde e vão a R$ 300 bilhões em 2026",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/investimentos-em-infraestrutura-alcancam-novo-recorde-e-vao-a-r-300-bilhoes-em-2026.shtml",
+      "publicado_em": "2026-12-07T18:29-03:00"
+     }
+    ]
+   }
+  ],
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 3.2,
+    "candidatos": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "jornais": 8,
+    "fato_grande": false
+   },
+   {
+    "id": "juro_inflacao",
+    "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+    "pressao": "juro",
+    "pressoes": [
+     "juro",
+     "inflacao",
+     "parcelas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E5",
+     "E6"
+    ],
+    "jornais": 8,
+    "fato_grande": false
+   },
+   {
+    "id": "safra_2026_27",
+    "titulo": "Safra 2026/27 e El Niño: o clima corta o PIB?",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "renda",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E13",
+     "E14"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E4"
+    ],
+    "jornais": 5,
+    "fato_grande": false
+   },
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E8"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E10"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E11"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "investimento-em-infraestrutura",
+    "titulo": "Investimento em infraestrutura deve passar de R$ 300 bi em 2026, recorde",
+    "candidatos": [
+     "E15"
+    ],
+    "dias": 1
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "contas_governo",
+   "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+   "pontos": 3.2,
+   "motivo": "a história que mais andou",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": "juro_inflacao",
+   "novidade": []
+  },
+  "final": "E1",
+  "mesma_historia": [
+   "E2",
+   "E3"
+  ],
+  "segunda_historia": [
+   "E5",
+   "E6"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Governo propõe reinvestir parte da economia do ajuste",
+  "paragrafos": [
+   "O governo apresentou ontem um pacote que estima em R$ 100,4 bilhões para 2027, mas propôs reinvestir parte da economia. Fazenda e Planejamento preveem R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras em 2027. Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. A apresentação também destina parte a compromissos do novo mandato em 2027, sem esclarecer como isso se encaixa nas duas metades. Os valores não permitem determinar a redução líquida do déficit. Ainda são propostas. O futuro ministro Trabuco disse que as medidas “não devem ser recebidas como uma bala de prata”.",
+   "Investidores derrubaram o Ibovespa em 0,83% após o anúncio, com o aumento proposto do imposto sobre o lucro dos bancos também pesando nas ações. O dólar perdeu parte da queda e fechou perto de R$ 5,70, ainda longe dos R$ 5,18 do fim de setembro.",
+   "Os analistas do Focus projetam inflação acima do teto da meta em 2027. A XP voltou a prever cortes da Selic a partir de junho de 2027, condicionados à continuidade da trégua no câmbio e nas expectativas de inflação. É uma possibilidade de alívio adiante, enquanto o Copom mantém o juro alto.",
+   "A Casa Civil mandou a Conab priorizar compras de milho e arroz até 31 de dezembro, revelou ontem a Folha. A Conab já adquiriu 230 mil toneladas de milho para reforçar os estoques públicos diante do risco do El Niño. A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "O governo apresentou ontem um pacote que estima em R$ 100,4 bilhões para 2027, mas propôs reinvestir parte da economia. Fazenda e Planejamento preveem R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras em 2027. Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. A apresentação também destina parte a compromissos do novo mandato em 2027, sem esclarecer como isso se encaixa nas duas metades. Os valores não permitem determinar a redução líquida do déficit. Ainda são propostas. O futuro ministro Trabuco disse que as medidas “não devem ser recebidas como uma bala de prata”.",
+     "Investidores derrubaram o Ibovespa em 0,83% após o anúncio, com o aumento proposto do imposto sobre o lucro dos bancos também pesando nas ações. O dólar perdeu parte da queda e fechou perto de R$ 5,70, ainda longe dos R$ 5,18 do fim de setembro.",
+     "Os analistas do Focus projetam inflação acima do teto da meta em 2027. A XP voltou a prever cortes da Selic a partir de junho de 2027, condicionados à continuidade da trégua no câmbio e nas expectativas de inflação. É uma possibilidade de alívio adiante, enquanto o Copom mantém o juro alto.",
+     "A Casa Civil mandou a Conab priorizar compras de milho e arroz até 31 de dezembro, revelou ontem a Folha. A Conab já adquiriu 230 mil toneladas de milho para reforçar os estoques públicos diante do risco do El Niño. A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-08T04:02:10-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "9dd2724d38f54be45398f9ab0126a50aa0d1d8ea75823bf0887a8e76523c66cb",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 1.522778,
+     "turnos": 22,
+     "duracao_s": 200,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "1e789013-e0e7-474c-9da9-35e02daabe69"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "8683de58114e08bd754a4a79f6b8c79ad6c7127df2b7eeb68197126321cdad4c",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.9258687000000001,
+     "turnos": 13,
+     "duracao_s": 110,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "7d6580b5-a086-40bf-85e3-ca3c155fa45d"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "be03f70116dda508bc3fea47faa0290d371dd7deba86d72d79f365fb10bc03a0",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.2114902,
+     "turnos": 8,
+     "duracao_s": 41,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "e731fda3-f5a7-40ae-a149-3acfa5fee431"
+    }
+   ],
+   "offline": false,
+   "historia": "contas_governo",
+   "segunda": "juro_inflacao",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "contas_governo",
+     "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+     "pontos": 3.2,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "juro_inflacao",
+     "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "safra_2026_27",
+     "titulo": "Safra 2026/27 e El Niño: o clima corta o PIB?",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "desconfianca_eleicao",
+     "titulo": "Desconfiança de quem investe depois da eleição",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Decisão tomada: a Casa Civil mandou a Conab priorizar compras de milho e arroz para os estoques públicos, com conclusão prevista até 31 de dezembro. A Conab já comprou 230 mil toneladas de milho (nota da Casa Civil e da Conab à Folha). Em separado, o estudo do CICEF e da WRI Brasil estima perda de 1,17% a 1,35% do PIB em 2030 pela crise climática. É previsão, e não dado. A notícia diz 'até 2030', mas o estudo fala da perda em 2030.",
+      "pressao": "Inflação esperada (a compra de estoque); Ritmo da economia (o estudo)",
+      "efeito": "A compra de estoques mexe na inflação esperada só por reduzir o risco de alta de alimentos. A Folha mostra que o risco existe: alimentos e bebidas subiram 1,04% em outubro, contra 0,14% do IPCA geral. Os Focus esperam 5,5% em 12 meses, acima do teto de 4,5%, e uma compra desse tamanho não muda isso sozinha. O estudo vira cerca de 0,29 a 0,34 ponto de PIB por ano, se o efeito for diluído em 4 anos. Isso é pouco perto da alta de 0,7% que os bancos esperam para 2027 e do erro médio de 1,5 ponto da previsão. A perda é lenta, acumulada, e não mexe na medida do ritmo da economia agora. O estudo também aponta piora fiscal de 0,22 a 0,27 ponto do PIB, sem contar as despesas emergenciais.",
+      "quem_decide_e_quando": "A Casa Civil e a Conab decidem as compras, com prazo até 31/12/2026. O clima decide o resto: o El Niño atinge a safra no fim de 2026 e início de 2027. Não há data marcada para o estudo.",
+      "o_que_mudaria": "O sinal seria o preço de alimentos continuar subindo (tomate, cebola, arroz e carnes já subiram em outubro) ou perdas de safra de milho e arroz que o estoque não cubra. A conclusão pesaria mais se o IPCA de alimentos seguir alto e o Focus de 12 meses subir além de 5,5%. Pesaria menos se as compras chegarem a tempo e os preços cederem. Não achei o volume de arroz comprado.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605",
+       "c606",
+       "c607"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Dado: o Ibovespa fechou em queda de 0,83%, aos 168.866,78 pontos, depois de chegar a mais de 172 mil durante a sessão. O dólar terminou perto de R$ 5,70, depois de reduzir a queda (Poder360). Pelo anúncio, o governo estima R$ 100,4 bi de efeito em 2027 (R$ 78,4 bi de despesas e R$ 22 bi de receitas) e R$ 390,9 bi até 2030. É proposta: o pacote vira PEC, projeto de lei e decreto, e ainda não foi votado. Os bancos caíram com a CSLL de 20% para 25%. O futuro ministro Trabuco disse que o pacote 'não deve ser recebido como bala de prata'.",
+      "pressao": "Desconfiança de quem investe",
+      "efeito": "A reação do mercado foi fraca: o Ibovespa devolveu a alta do dia e o dólar reduziu a queda. Mas a queda da Bolsa é em boa parte da CSLL dos bancos (IFNC -1,63%), e não só de dúvida fiscal. O dólar a R$ 5,67 está 10,6% acima do começo de setembro, e o juro de 10 anos, em 7,7%, está acima do normal dos últimos 3 anos. O dia de ontem mexeu pouco nesses níveis: o dólar de R$ 5,69 mal difere dos R$ 5,67 do site. Para o juro e a dívida, o pacote só pesa se for aprovado e cumprido. O gatilho limita o aumento real das despesas a 1,8% ao ano só quando a dívida (83,7% do PIB) estiver subindo.",
+      "quem_decide_e_quando": "O Congresso decide. A PEC deve começar pelo Senado, e o governo diz trabalhar para aprovar as propostas ainda nesta semana. Pela Folha, o Centrão resiste à tributação de LCI e LCA e quer incluir o Judiciário. Não achei data de votação marcada.",
+      "o_que_mudaria": "O sinal seria a votação da PEC sem o gatilho ou sem a CSLL e a tributação de LCI/LCA, o que tiraria receita, ou o juro de 10 anos subir acima de 7,7%. Aprovação perto do texto enviado e juro de 10 anos em queda aliviariam a leitura.",
+      "vezes": "",
+      "caderno": [
+       "c608",
+       "c609",
+       "c610",
+       "c611"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "1. Quem decidiu, com que poder e quem pode desfazer?",
+      "resposta": "O Executivo (Fazenda e Planejamento, com Trabuco, que só assume em janeiro) apresentou em 7/12 uma PEC, um projeto de lei e um decreto. A PEC precisa de três quintos em dois turnos na Câmara e no Senado, e quem aprova ou barra é o Congresso. O decreto do IOF sobre LCI/LCA o presidente edita sozinho e vale só para aplicações novas. Não achei o número da PEC nem o texto no Senado ou na Câmara (o comando `ato` não devolveu nada).",
+      "caderno": [
+       "c1",
+       "c3",
+       "c9",
+       "c10",
+       "c16"
+      ]
+     },
+     {
+      "pergunta": "2. Qual objetivo o decisor escreveu, e em que documento?",
+      "resposta": "Não abri o documento oficial (apresentação ou exposição de motivos), só o relato de jornal. Pelo relato, Durigan diz que as medidas, com as metas, estabilizam a dívida em 2030; o g1 conta que a meta é ir de déficit de cerca de 0,5% do PIB este ano a superávit de 1,5% em 2030. O decreto do IOF tem outro objetivo, dito por Moretti: regulatório, para a gestão da dívida, não arrecadatório. O texto precisa do documento oficial, que falta.",
+      "caderno": [
+       "c1",
+       "c17",
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "3. Qual é o tamanho?",
+      "resposta": "Pelo governo: R$ 100,4 bi em 2027 (R$ 78,4 bi de despesa contida e R$ 22 bi de receita) e R$ 390,9 bi até 2030. Itens: emendas e fundos −30% (R$ 17,7 bi), CSLL dos bancos (R$ 5 bi), LCI/LCA (R$ 4 bi). Os gatilhos levariam o gasto real a cerca de 1,5% ao ano, contra o teto atual de 2,5% e os 1,8% da PEC. Todas são estimativas do governo; não achei conta da IFI, do TCU ou das consultorias para este pacote. A dívida está em 83,70% do PIB, a maior desde 2021. O TCU já via em 3/12 risco de R$ 13,1 bi abaixo do piso da meta de 2027.",
+      "caderno": [
+       "c2",
+       "c25",
+       "c8",
+       "c4",
+       "c13",
+       "c12",
+       "c3",
+       "c14",
+       "c23",
+       "c29"
+      ]
+     },
+     {
+      "pergunta": "4. Em que pressão do site e em que porta da leitora ela mexe?",
+      "resposta": "Contas do governo e Desconfiança de quem investe, e por via indireta Juro e Dívidas das famílias. No dia, a Bolsa fechou em −0,83% e o dólar perto de R$ 5,70 (R$ 5,67 contra R$ 5,18 no fim de setembro; juro de 10 anos 7,7% contra 7,5%). Para a leitora, o IOF sobre LCI/LCA pode encarecer crédito imobiliário e rural: é o que diz a fundadora da Zera, citada pelo InfoMoney; o governo diz que é medida regulatória.",
+      "caderno": [
+       "c7",
+       "c26",
+       "c9",
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "5. Por que caminho a decisão chega ao objetivo, e o que diz a biblioteca?",
+      "resposta": "O caminho é um gatilho: se a dívida do ano anterior subiu, o gasto real fica limitado a 1,8% e emendas, fundos e custeio caem 30%; se quem empresta acredita, o juro longo cai. A biblioteca diz, com força forte, que ter regra pouco melhora as contas por si só (Heinemann et al., 2018). Com força média, diz que regra rígida empurra o ajuste para o investimento público (Ardanaz et al., 2021), o estudo que discorda de quem quer regra dura. A biblioteca não tem estudo que mostre que regras brasileiras baixaram o juro. A ata do Copom reforça o canal: política fiscal que reduz o prêmio de risco ajuda a inflação a convergir.",
+      "caderno": [
+       "c3",
+       "c27",
+       "c28",
+       "c21"
+      ]
+     },
+     {
+      "pergunta": "6. O que aconteceu das outras vezes, desde 2002?",
+      "resposta": "Não há caso igual (gatilho de dívida em PEC). Pelo juro longo acima de 7% (corte da biblioteca), foram 4 episódios encerrados desde 2005: em 2 a Selic terminou igual e em 2 mais baixa, nunca mais alta; houve recessão no episódio ou em até 12 meses depois em 3 dos 4. O episódio de agora, aberto desde 2024-11 (Selic de 11,25% a 13,75%), fica fora da conta. Repetir o passado seria a Selic não subir e o juro longo voltar abaixo de 7%; hoje ele está em 7,7%, no nível dos outros episódios. É conta de juro, não de regra fiscal.",
+      "caderno": [
+       "c24",
+       "c26"
+      ]
+     },
+     {
+      "pergunta": "7. Dá certo se, dá errado se.",
+      "resposta": "Pela biblioteca, vai ao objetivo se o resultado fica na margem da LDO sem desconto novo, a despesa respeita o limite e a dívida bruta para de subir, e se o juro de 10 anos cai depois da aprovação. Afasta-se se a meta só fecha com exceção no mesmo ano, se o investimento cai para fechar a conta ou se a regra muda antes de um ciclo. Sinais já visíveis: a resistência do Legislativo a mais impostos (g1), os 60% de votos que a PEC exige e o risco de R$ 13,1 bi apontado pelo TCU. Ainda não dá para dizer o lado mais provável: não há caso parecido.",
+      "caderno": [
+       "c15",
+       "c16",
+       "c29",
+       "c27"
+      ]
+     },
+     {
+      "pergunta": "8. Quem ganha, quem paga e quando; objeção de cada lado; espelho.",
+      "resposta": "Pagam parlamentares (emendas −30%), bancos (CSLL de 20% para 25%), big techs, produtores rurais de renda alta e quem investe em LCI/LCA. Quem acha pouco: Trabuco disse que o pacote não é solução definitiva. Quem teme o custo: o IOF encarece o crédito do agro e do imobiliário, na leitura da Zera. Espelho: em 2025 a MP 1.303 tentou IR de 5% sobre os mesmos títulos e perdeu a validade sem votação na Câmara; o critério (o objetivo escrito por quem decide) vale para qualquer governo.",
+      "caderno": [
+       "c6",
+       "c11",
+       "c9",
+       "c4"
+      ]
+     },
+     {
+      "pergunta": "O que a XP e o Focus preveem para o juro?",
+      "resposta": "A XP (7/12) volta a ver corte da Selic a partir de junho de 2027, com cinco cortes de 0,25 ponto e Selic de 12,50% em dezembro, e PIB de 0,3% em 2027; a retomada depende de câmbio e expectativas calmos. O Focus de 4/12 tem Selic de 13,00% no fim de 2027, IPCA de 5,32% e PIB de 0,71%. É previsão, não fato; o Copom decide em 9/12.",
+      "caderno": [
+       "c18",
+       "c19",
+       "c20",
+       "c22"
+      ]
+     },
+     {
+      "pergunta": "O que o Copom já escreveu sobre a política fiscal?",
+      "resposta": "A ata de 10/11 diz que o esmorecimento do esforço fiscal e as incertezas sobre a dívida podem elevar o juro neutro, e que política fiscal que reduz o prêmio de risco favorece a convergência da inflação. O ajuste entra na pergunta do juro por esse caminho.",
+      "caderno": [
+       "c21"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Quanto rende cada medida do pacote de 7/12 (gatilho de 1,8%, emendas, CSLL, big techs, IR agro, títulos incentivados, precatórios etc.)",
+      "resposta": "A apresentação do governo (Fazenda/Planejamento, 7/12, publicada na íntegra pelo Poder360) traz um quadro com o valor de cada medida em 2027 e de 2027 a 2030. Regra de 1,8%: R$ 17,3 bi; emendas: R$ 17,2 bi; fundos partidário e eleitoral: R$ 0,5 bi; custeio: R$ 4,1 bi; gestão de benefícios: R$ 16,0 bi; precatórios: R$ 15,0 bi; Fundeb: R$ 7,5 bi; concessão judicial: R$ 5,9 bi. Despesa total: R$ 78,4 bi (R$ 297,8 bi até 2030). Receita: IR agro R$ 6,0 bi, Cide big techs R$ 7,0 bi, CSLL bancos R$ 5,0 bi, títulos R$ 4,0 bi, total R$ 22,0 bi (R$ 93,1 bi). Com a LC 239, o total é R$ 161,2 bi (R$ 645,9 bi). Todas as estimativas são do governo.",
+      "caderno": [
+       "c101",
+       "c102",
+       "c103",
+       "c104",
+       "c105",
+       "c106",
+       "c107",
+       "c8"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Documento oficial do pacote (apresentação, número e texto da PEC, exposição de motivos)",
+      "resposta": "Achei a apresentação oficial do governo, mas hospedada pelo Poder360, não no gov.br. Ela diz que metade da economia de despesa vai para o resultado primário e metade para um fundo de investimento, até a dívida estabilizar. Pela Agência Brasil (7/12), a PEC deve ser de autoria do senador Jaques Wagner, com provável relatoria de Camilo Santana. Não achei o número da PEC, o texto protocolado nem a exposição de motivos.",
+      "caderno": [
+       "c101",
+       "c109",
+       "c110"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Comunicado da 282ª reunião do Copom (não lido)",
+      "resposta": "Em 4/11, o Copom manteve a Selic em 13,75% e disse acompanhar como a política fiscal doméstica afeta a política monetária e os ativos, com postura de cautela.",
+      "caderno": [
+       "c111"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Trocar c1, c9, c11 e c7 pela página do dono (fala de Durigan sobre 2030, decreto do IOF, MP 1.303, fechamento da B3) (procurado em: Não houve tempo para estas trocas: não abri notícia da Fazenda, Diário Oficial ou página da B3. As linhas continuam como relato de jornal.)",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 3,
+     "nao_achou": 1,
+     "muda_o_argumento": "A pesquisa só tinha o valor de três medidas (emendas mais fundos R$ 17,7 bi, CSLL R$ 5 bi e títulos R$ 4 bi). A apresentação do governo dá o valor de todas: só o gatilho de 1,8% vale R$ 17,3 bi, e outros R$ 44,4 bi vêm de fraudes, precatórios, Fundeb e concessão judicial, que não dependem do gatilho. Os R$ 390,9 bi são a soma de R$ 297,8 bi de despesa com R$ 93,1 bi de receita. Até a dívida estabilizar, metade da economia de despesa vai para um fundo de investimento, e não para o resultado primário."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "bed50537efcc4405352b3fdb8ba1127584d0468d4c2688efdcb7793ea7370749",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 107,
+      "tokens_entrada": 51474,
+      "tokens_saida": 3587,
+      "tokens_raciocinio": 2070
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "83c629e75a546b29ad7ea0978d9f85d79d8c14733984561dcd817b22261f646e",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 26,
+      "tokens_entrada": 7055,
+      "tokens_saida": 1237,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "ebcedd2a323660cfb22c9b3c05050f5e0448470cbd514ef2178d185672e35601",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 85,
+      "tokens_entrada": 53823,
+      "tokens_saida": 2918,
+      "tokens_raciocinio": 2070
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "b386b398e964dab67bd1d2e969749be768d0edc85d104f352ea12de95af4873f",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 42,
+      "tokens_entrada": 52834,
+      "tokens_saida": 1857,
+      "tokens_raciocinio": 400
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "8e533c0e0d62bb120b5bf2492db475339753a1d87a60cac9dd10d5922189ca24",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 28,
+      "tokens_entrada": 7062,
+      "tokens_saida": 1366,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "e061b56446cb90c0ee0b315294e9ab6f6442c3fa71e20a04667c3510f056fd94",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 16,
+      "tokens_entrada": 55035,
+      "tokens_saida": 477,
+      "tokens_raciocinio": 264
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "1abc9c55951a79f2",
+      "artigo": {
+       "titulo": "Governo propõe reinvestir parte da economia do ajuste",
+       "pergunta_semana": "",
+       "texto": "O governo apresentou ontem um pacote que estima em R$ 100,4 bilhões para 2027, mas propôs reinvestir parte da economia [c2, c109]. O anúncio não representa uma redução do déficit desse tamanho [c101, c109]. Fazenda e Planejamento preveem R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras em 2027 [c101]. Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento [c109]. Em 2027, parte iria para compromissos do novo mandato [c109]. Ainda são propostas [c609]. O futuro ministro Trabuco disse que as medidas “não devem ser recebidas como uma bala de prata” [c610].\n\nInvestidores derrubaram o Ibovespa em 0,83% após o anúncio, com o aumento proposto do imposto sobre o lucro dos bancos também pesando nas ações [c608, c106]. O dólar perdeu parte da queda e fechou perto de R$ 5,70, ainda longe dos R$ 5,18 do fim de setembro [c608, c26].\n\nOs analistas do Focus projetam inflação de 5,32% em 2027, acima do teto de 4,5% [c22, c607]. A XP voltou a prever cortes da Selic a partir de junho de 2027, condicionados à continuidade da trégua no câmbio e nas expectativas de inflação [c18, c20]. É uma possibilidade de alívio adiante, enquanto o Copom mantém a taxa em 13,75% [c18, c20, c111].\n\nA Casa Civil mandou a Conab priorizar compras de milho e arroz até 31 de dezembro, revelou ontem a Folha [c601]. A Conab já adquiriu 230 mil toneladas de milho para reforçar os estoques públicos diante do risco do El Niño [c601]. A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra [c601].",
+       "argumento": "O pacote anunciado combina contenção de despesas e novas receitas, mas sua destinação impede tratar o valor total como redução do déficit.",
+       "porque": "Segundo o ministro Dario Durigan, o governo apresentou as medidas para, em conjunto com as metas fiscais, estabilizar a dívida pública em 2030.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "tamanho"
+        },
+        {
+         "item": 4,
+         "lente": "tamanho"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 3,
+         "lente": "quem_decide"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (a Folha); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "voz: 1.1 número por frase, e a voz pede perto de um a cada duas; fica o número que carrega o argumento, e o resto vai por comparação (\"o maior desde 2005\")",
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 259 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O pacote prevê R$ 100,4 bilhões em contenção de despesas e receitas extras em 2027, mas isso não equivale a reduzir o déficit nesse valor. Da economia de despesas, metade iria para melhorar o saldo antes dos juros e metade para um fundo de investimento; parte dos recursos em 2027 serviria a compromissos do novo mandato. O anúncio pressionou a bolsa, enquanto inflação acima da meta e juros ainda altos mantêm incerto o alívio econômico. Separadamente, o governo quer reforçar estoques de milho e arroz para limitar o impacto de eventuais perdas de safra nos preços dos alimentos. O principal é que o pacote ainda é uma proposta, e seu efeito fiscal líquido é menor que o valor anunciado.",
+        "por_que": "Os R$ 100,4 bilhões somam R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras. A regra proposta destinaria só metade da economia de despesas à melhora do saldo antes dos juros; a outra metade iria a investimentos. A pressão sobre a bolsa foi atribuída também ao aumento proposto do imposto sobre o lucro dos bancos. Para alimentos, estoques públicos podem amortecer perdas de safra, se forem suficientes.",
+        "consequencia": "Se implementada, a proposta combinaria melhora parcial do saldo antes dos juros com recursos para investimento e compromissos do novo mandato. No curto prazo, o anúncio coincidiu com queda do Ibovespa e redução menor do dólar. A eventual queda futura da Selic depende da continuidade da trégua no câmbio e nas expectativas de inflação. Estoques de grãos podem ajudar a proteger consumidores de altas se houver perdas de safra.",
+        "limite": "As medidas ainda são propostas, e o texto não informa quanto do pacote efetivamente será aprovado ou implementado. Também não quantifica o efeito líquido sobre o déficit nem esclarece o volume necessário de estoques para cobrir perdas de safra. A previsão de cortes da Selic é condicional, não uma decisão do Copom."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. Em 2027, parte iria para compromissos do novo mandato.",
+         "o_que_entendi": "A regra de dividir a economia em duas metades valeria até a estabilização da dívida, e em 2027 parte dos recursos teria uso ligado a compromissos do novo mandato.",
+         "o_que_precisei_adivinhar": "Não fica claro se os compromissos do novo mandato seriam pagos com a metade destinada ao fundo, se são uma destinação adicional ou como se conciliam com a divisão anterior."
+        },
+        {
+         "local": "p2",
+         "trecho": "O dólar perdeu parte da queda e fechou perto de R$ 5,70, ainda longe dos R$ 5,18 do fim de setembro.",
+         "o_que_entendi": "A moeda chegou a cair durante o dia, mas recuperou parte do valor antes do fechamento; mesmo assim, ficou acima da cotação do fim de setembro.",
+         "o_que_precisei_adivinhar": "O texto não identifica a cotação de referência da queda intradiária nem a relação temporal exata entre o movimento do dólar e o anúncio."
+        },
+        {
+         "local": "p3",
+         "trecho": "A XP voltou a prever cortes da Selic a partir de junho de 2027, condicionados à continuidade da trégua no câmbio e nas expectativas de inflação.",
+         "o_que_entendi": "A XP considera possível iniciar cortes em junho de 2027 se o câmbio e as expectativas de inflação continuarem em calmaria.",
+         "o_que_precisei_adivinhar": "“Trégua” não especifica que comportamento do câmbio ou das expectativas seria suficiente para manter a previsão."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Como a destinação de parte dos recursos a compromissos do novo mandato se encaixa na divisão da economia entre melhora do saldo antes dos juros e fundo de investimento?",
+         "trecho_que_a_provocou": "“metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. Em 2027, parte iria para compromissos do novo mandato.”",
+         "por_que_importa_para_entender_a_resposta": "Sem essa relação, não dá para saber como os recursos seriam repartidos nem quanto efetivamente contribuiria para melhorar o saldo."
+        },
+        {
+         "pergunta": "Qual seria a redução líquida do déficit em 2027 depois da contenção, das receitas extras e das destinações previstas?",
+         "trecho_que_a_provocou": "“O anúncio não representa uma redução do déficit desse tamanho.”",
+         "por_que_importa_para_entender_a_resposta": "A ressalva corrige a leitura dos R$ 100,4 bilhões, mas sem um valor ou cálculo não permite entender o efeito fiscal esperado."
+        },
+        {
+         "pergunta": "Que patamar ou comportamento do câmbio e das expectativas de inflação a XP considera necessário para iniciar os cortes da Selic?",
+         "trecho_que_a_provocou": "“condicionados à continuidade da trégua no câmbio e nas expectativas de inflação.”",
+         "por_que_importa_para_entender_a_resposta": "Essa condição determina quando a previsão de cortes poderia se concretizar, mas “trégua” não a define."
+        },
+        {
+         "pergunta": "Qual volume de estoques seria suficiente para cobrir eventuais perdas de safra?",
+         "trecho_que_a_provocou": "“A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra.”",
+         "por_que_importa_para_entender_a_resposta": "O texto apresenta a cobertura dos estoques como condição para a proteção, mas não permite saber se as compras realizadas ou priorizadas a atenderiam."
+        }
+       ],
+       "titulos_ambiguos": []
+      },
+      "parecer": {
+       "pode_publicar": false,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "alto",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Primeiro parágrafo",
+         "trecho": "Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. Em 2027, parte iria para compromissos do novo mandato.",
+         "problema": "A destinação aos compromissos do mandato aparece sem esclarecer sua relação com as duas metades. Essa dúvida atinge o mecanismo da resposta principal: quanto da economia proposta melhoraria as contas. O material também não esclarece essa relação, mas o artigo não reconhece o limite.",
+         "efeito_para_a_leitora": "O leitor frio precisou adivinhar se os compromissos sairiam do fundo ou constituiriam uma destinação adicional. Entendeu que os R$ 100,4 bilhões não equivalem à redução do déficit, mas não conseguiu explicar como as destinações se conciliam.",
+         "evidencias": [
+          "c109 apresenta a divisão em metades e menciona compromissos de 2027, sem esclarecer de qual parcela sairiam.",
+          "c101 discrimina contenção de despesas e receitas, mas não fornece o efeito líquido depois dessas destinações.",
+          "O leitor frio identifica expressamente essa ambiguidade em dificuldades e perguntas que ficaram."
+         ],
+         "correcao_necessaria": "Preservar a explicação das duas metades e explicitar, junto da menção aos compromissos, que a apresentação não esclarece como essa destinação se encaixa na divisão. Delimitar que os valores apresentados não permitem determinar a melhora líquida das contas, sem inventar uma conta ou tratar os compromissos como gasto adicional comprovado."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Conjunto do texto, especialmente terceiro parágrafo",
+         "trecho": "Os analistas do Focus projetam inflação de 5,32% em 2027, acima do teto de 4,5% [...] enquanto o Copom mantém a taxa em 13,75%.",
+         "problema": "A concentração de números apontada pelo código inclui valores dispensáveis à atualização. A soma do pacote precisa dos valores que a compõem; já o terceiro parágrafo acumula percentuais e datas quando o argumento depende principalmente das comparações e condições.",
+         "efeito_para_a_leitora": "A densidade numérica dificulta distinguir os valores que explicam o pacote daqueles que apenas retomam o contexto dos juros.",
+         "evidencias": [
+          "A conferência do código registra 1,1 número por frase.",
+          "c22 permite resumir a previsão de inflação de 2027 pela comparação com o teto.",
+          "c111 sustenta a manutenção da Selic; o nível de 13,75% já aparece nos textos recentes.",
+          "c18 e c20 sustentam a novidade relevante: a XP voltou a prever cortes condicionais a partir de junho."
+         ],
+         "correcao_necessaria": "Preservar os números que decompõem o pacote e a comparação cambial. No terceiro parágrafo, apresentar a inflação prevista como acima do teto, sem acumular os dois percentuais, e retomar a Selic pela manutenção do juro alto, sem repetir seu nível."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": "A linha c109 não esclarece como os compromissos de 2027 se encaixam na divisão da economia de despesas. O material sustenta que o valor bruto anunciado não equivale à melhora das contas, mas não determina seu efeito líquido após as destinações."
+      },
+      "bloqueios": [
+       "R1",
+       "R2"
+      ],
+      "pronta": false,
+      "concentrada": false
+     },
+     {
+      "sha": "359fe2ba644d5a4b",
+      "artigo": {
+       "titulo": "Governo propõe reinvestir parte da economia do ajuste",
+       "pergunta_semana": "",
+       "texto": "O governo apresentou ontem um pacote que estima em R$ 100,4 bilhões para 2027, mas propôs reinvestir parte da economia [c2, c109]. Fazenda e Planejamento preveem R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras em 2027 [c101]. Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento [c109]. A apresentação também destina parte a compromissos do novo mandato em 2027, sem esclarecer como isso se encaixa nas duas metades [c109]. Os valores não permitem determinar a redução líquida do déficit [c101, c109]. Ainda são propostas [c609]. O futuro ministro Trabuco disse que as medidas “não devem ser recebidas como uma bala de prata” [c610].\n\nInvestidores derrubaram o Ibovespa em 0,83% após o anúncio, com o aumento proposto do imposto sobre o lucro dos bancos também pesando nas ações [c608, c106]. O dólar perdeu parte da queda e fechou perto de R$ 5,70, ainda longe dos R$ 5,18 do fim de setembro [c608, c26].\n\nOs analistas do Focus projetam inflação acima do teto da meta em 2027 [c22, c607]. A XP voltou a prever cortes da Selic a partir de junho de 2027, condicionados à continuidade da trégua no câmbio e nas expectativas de inflação [c18, c20]. É uma possibilidade de alívio adiante, enquanto o Copom mantém o juro alto [c18, c20, c111].\n\nA Casa Civil mandou a Conab priorizar compras de milho e arroz até 31 de dezembro, revelou ontem a Folha [c601]. A Conab já adquiriu 230 mil toneladas de milho para reforçar os estoques públicos diante do risco do El Niño [c601]. A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra [c601].",
+       "argumento": "O pacote anunciado não equivale à redução do déficit, pois parte da economia seria reinvestida e a apresentação não permite determinar a melhora líquida das contas.",
+       "porque": "Segundo a Fazenda, as medidas, junto com as metas fiscais, permitiriam estabilizar a dívida pública em 2030.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "tamanho"
+        },
+        {
+         "item": 4,
+         "lente": "tamanho"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 3,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (a Folha); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 268 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O governo estima um pacote de R$ 100,4 bilhões para 2027: R$ 78,4 bilhões em contenção de despesas e R$ 22 bilhões em receitas extras. Propõe dividir pela metade a economia de despesas: uma parte melhora o saldo antes dos juros e outra vai para um fundo de investimento, enquanto também menciona compromissos do novo mandato sem explicar como entram nessa divisão. O texto ainda destaca a reação negativa do mercado, a possibilidade condicionada de cortes de juros em 2027 e a compra de grãos para reforçar estoques contra o risco de alta dos alimentos. O pacote é uma proposta, não uma redução líquida do déficit já determinada. Entre os assuntos, o pacote fiscal pesa mais, pois é a notícia principal e seus efeitos sobre o déficit permanecem incertos.",
+        "por_que": "A lógica apresentada é conter gastos e obter receitas adicionais para gerar economia. Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros e metade para investimento. A reação dos investidores indica preocupação, inclusive com o aumento proposto do imposto sobre o lucro dos bancos. Já o possível corte da Selic depende de a trégua no câmbio e nas expectativas de inflação continuar; e a proteção dos alimentos depende de os estoques cobrirem eventuais perdas de safra.",
+        "consequencia": "O tamanho da redução líquida do déficit não pode ser concluído a partir dos valores apresentados, e ainda não se sabe como os compromissos do novo mandato se encaixam na divisão da economia. No curto prazo, o anúncio foi acompanhado por queda do Ibovespa e recuperação parcial do dólar. Para 2027, há apenas a possibilidade de cortes da Selic sob certas condições. As compras de milho e arroz buscam reforçar estoques, mas a proteção contra alta dos alimentos depende de sua suficiência diante de perdas de safra.",
+        "limite": "O pacote ainda é uma proposta; o texto não informa como os compromissos do novo mandato se encaixam nas duas metades nem permite calcular a redução líquida do déficit. A projeção de cortes da Selic é condicional, e não há informação suficiente para saber se os estoques de grãos cobrirão eventuais perdas de safra."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. A apresentação também destina parte a compromissos do novo mandato em 2027, sem esclarecer como isso se encaixa nas duas metades.",
+         "o_que_entendi": "A economia de despesas seria dividida entre melhorar o saldo antes dos juros e financiar um fundo, mas há também uma destinação para compromissos do mandato cuja relação com essa divisão não é explicada.",
+         "o_que_precisei_adivinhar": "Não dá para saber se os compromissos saem de uma das metades, se são uma terceira destinação ou se se referem a outra parte do pacote."
+        },
+        {
+         "local": "p1",
+         "trecho": "O governo apresentou ontem um pacote que estima em R$ 100,4 bilhões para 2027",
+         "o_que_entendi": "O valor de R$ 100,4 bilhões é a estimativa total do pacote para 2027.",
+         "o_que_precisei_adivinhar": "O texto não esclarece se 'pacote' designa o conjunto de contenção e receitas extras ou também inclui as destinações mencionadas depois."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Como os compromissos do novo mandato se encaixam na divisão da economia de despesas entre saldo antes dos juros e fundo de investimento?",
+         "trecho_que_a_provocou": "A apresentação também destina parte a compromissos do novo mandato em 2027, sem esclarecer como isso se encaixa nas duas metades.",
+         "por_que_importa_para_entender_a_resposta": "Sem essa relação, não é possível entender a destinação integral da economia nem avaliar o que efetivamente melhora o saldo antes dos juros."
+        },
+        {
+         "pergunta": "Qual é a redução líquida do déficit esperada com o pacote?",
+         "trecho_que_a_provocou": "Os valores não permitem determinar a redução líquida do déficit.",
+         "por_que_importa_para_entender_a_resposta": "Esse resultado é central para saber o efeito fiscal do pacote, mas o texto diz que os valores apresentados não bastam para calculá-lo."
+        },
+        {
+         "pergunta": "Que medida concreta do pacote corresponde aos R$ 22 bilhões de receitas extras?",
+         "trecho_que_a_provocou": "Fazenda e Planejamento preveem R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras em 2027.",
+         "por_que_importa_para_entender_a_resposta": "Sem a composição das receitas, não dá para entender de onde viria essa parcela; o aumento do imposto sobre bancos é citado depois como proposta, mas o texto não esclarece sua relação com os R$ 22 bilhões."
+        },
+        {
+         "pergunta": "O que fez os investidores reagirem ao anúncio e qual foi o peso relativo do aumento proposto do imposto sobre bancos?",
+         "trecho_que_a_provocou": "Investidores derrubaram o Ibovespa em 0,83% após o anúncio, com o aumento proposto do imposto sobre o lucro dos bancos também pesando nas ações.",
+         "por_que_importa_para_entender_a_resposta": "O texto associa a queda ao anúncio e ao imposto, mas não separa a contribuição de cada fator; isso limita a compreensão da reação do mercado."
+        },
+        {
+         "pergunta": "O que precisa acontecer para os estoques de milho e arroz protegerem contra alta dos alimentos?",
+         "trecho_que_a_provocou": "A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra.",
+         "por_que_importa_para_entender_a_resposta": "A condição é indicada, mas o texto não informa o tamanho dos estoques de arroz nem se os estoques existentes bastariam diante de perdas de safra."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Governo propõe reinvestir parte da economia do ajuste",
+         "como_li": "Entendi que parte da economia obtida com o ajuste de despesas seria destinada novamente a investimentos. Lido sozinho, o título não deixa claro que outra parte iria para melhorar o saldo antes dos juros, nem que há compromissos do mandato com encaixe não esclarecido."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O primeiro parágrafo preserva a divisão em metades, explicita que a apresentação não esclarece o encaixe dos compromissos do mandato e reconhece que os valores não permitem determinar a redução líquida do déficit."
+        },
+        {
+         "id": "R2",
+         "prova": "O terceiro parágrafo apresenta a inflação prevista pela comparação com o teto e retoma a manutenção do juro alto sem repetir percentuais. Preserva a data e as condições da previsão da XP."
+        }
+       ],
+       "pendencia_da_analise": "O material não esclarece como os compromissos de 2027 se encaixam nas duas metades da economia de despesas. O artigo reconhece esse limite e não conclui um valor líquido de redução do déficit."
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "alto",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Primeiro parágrafo",
+      "trecho": "Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento. Em 2027, parte iria para compromissos do novo mandato.",
+      "problema": "A destinação aos compromissos do mandato aparece sem esclarecer sua relação com as duas metades. Essa dúvida atinge o mecanismo da resposta principal: quanto da economia proposta melhoraria as contas. O material também não esclarece essa relação, mas o artigo não reconhece o limite.",
+      "efeito_para_a_leitora": "O leitor frio precisou adivinhar se os compromissos sairiam do fundo ou constituiriam uma destinação adicional. Entendeu que os R$ 100,4 bilhões não equivalem à redução do déficit, mas não conseguiu explicar como as destinações se conciliam.",
+      "evidencias": [
+       "c109 apresenta a divisão em metades e menciona compromissos de 2027, sem esclarecer de qual parcela sairiam.",
+       "c101 discrimina contenção de despesas e receitas, mas não fornece o efeito líquido depois dessas destinações.",
+       "O leitor frio identifica expressamente essa ambiguidade em dificuldades e perguntas que ficaram."
+      ],
+      "correcao_necessaria": "Preservar a explicação das duas metades e explicitar, junto da menção aos compromissos, que a apresentação não esclarece como essa destinação se encaixa na divisão. Delimitar que os valores apresentados não permitem determinar a melhora líquida das contas, sem inventar uma conta ou tratar os compromissos como gasto adicional comprovado.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O primeiro parágrafo preserva a divisão em metades, explicita que a apresentação não esclarece o encaixe dos compromissos do mandato e reconhece que os valores não permitem determinar a redução líquida do déficit."
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Conjunto do texto, especialmente terceiro parágrafo",
+      "trecho": "Os analistas do Focus projetam inflação de 5,32% em 2027, acima do teto de 4,5% [...] enquanto o Copom mantém a taxa em 13,75%.",
+      "problema": "A concentração de números apontada pelo código inclui valores dispensáveis à atualização. A soma do pacote precisa dos valores que a compõem; já o terceiro parágrafo acumula percentuais e datas quando o argumento depende principalmente das comparações e condições.",
+      "efeito_para_a_leitora": "A densidade numérica dificulta distinguir os valores que explicam o pacote daqueles que apenas retomam o contexto dos juros.",
+      "evidencias": [
+       "A conferência do código registra 1,1 número por frase.",
+       "c22 permite resumir a previsão de inflação de 2027 pela comparação com o teto.",
+       "c111 sustenta a manutenção da Selic; o nível de 13,75% já aparece nos textos recentes.",
+       "c18 e c20 sustentam a novidade relevante: a XP voltou a prever cortes condicionais a partir de junho."
+      ],
+      "correcao_necessaria": "Preservar os números que decompõem o pacote e a comparação cambial. No terceiro parágrafo, apresentar a inflação prevista como acima do teto, sem acumular os dois percentuais, e retomar a Selic pela manutenção do juro alto, sem repetir seu nível.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O terceiro parágrafo apresenta a inflação prevista pela comparação com o teto e retoma a manutenção do juro alto sem repetir percentuais. Preserva a data e as condições da previsão da XP."
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "Os R$ 100,4 bilhões anunciados pelo governo representam uma melhora desse tamanho nas contas?",
+     "resposta_central": "Não. O governo soma contenção de despesas e receitas extras, mas propõe destinar parte da economia a investimentos e a compromissos do novo mandato.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "O que está dentro do valor anunciado e quanto fica para melhorar as contas?",
+       "por_que_e_necessaria": "Impede confundir o tamanho bruto do pacote com redução do déficit.",
+       "resposta_que_o_texto_da": "O governo estima R$ 78,4 bilhões em contenção de despesas e R$ 22 bilhões em receitas. Até a dívida estabilizar, metade da economia de despesas iria para o resultado antes dos juros e metade para um fundo de investimento, com destinação adicional prevista para compromissos de 2027.",
+       "evidencias": [
+        "c101",
+        "c109",
+        "c610"
+       ]
+      },
+      {
+       "pergunta": "O anúncio trouxe alívio à desconfiança de quem investe?",
+       "por_que_e_necessaria": "A reação da Bolsa não deve ser atribuída apenas à avaliação fiscal, nem a oscilação diária do dólar confundida com reversão da pressão.",
+       "resposta_que_o_texto_da": "A Bolsa caiu, também pressionada pelo imposto proposto para bancos. O dólar perdeu parte da queda e continuou distante do nível de setembro.",
+       "evidencias": [
+        "c106",
+        "c608",
+        "c26"
+       ]
+      },
+      {
+       "pergunta": "As novas previsões já apontam crédito mais barato?",
+       "por_que_e_necessaria": "Distingue a previsão condicional da XP de uma decisão sobre os juros.",
+       "resposta_que_o_texto_da": "O Focus mantém inflação projetada acima do teto em 2027. A XP prevê cortes a partir de junho, condicionados à continuidade da trégua no câmbio e nas expectativas.",
+       "evidencias": [
+        "c22",
+        "c607",
+        "c18",
+        "c20",
+        "c111"
+       ]
+      },
+      {
+       "pergunta": "A compra de alimentos pode aliviar a pressão dos preços?",
+       "por_que_e_necessaria": "Mostra a finalidade da medida e a condição necessária para que os estoques protejam contra perdas de safra.",
+       "resposta_que_o_texto_da": "A Casa Civil priorizou compras até dezembro, e a Conab já comprou milho. A proteção depende de os estoques cobrirem eventuais perdas.",
+       "evidencias": [
+        "c601",
+        "apanhado do item 3"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "Os valores são estimativas de propostas, e parte da economia tem outra destinação. Não se pode apresentar o total anunciado como redução líquida do déficit nem calcular essa redução sem resolver as destinações previstas para 2027.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto rende cada tributo e como funcionaria o IOF sobre títulos incentivados?",
+       "motivo": "O detalhamento desviaria da diferença central entre o valor anunciado e a melhora das contas; a cobrança por decreto ainda era anúncio."
+      },
+      {
+       "pergunta": "Qual será a perda de PIB provocada pela crise climática em 2030?",
+       "motivo": "É uma projeção de outro horizonte e não dimensiona o efeito imediato das compras de alimentos."
+      },
+      {
+       "pergunta": "O pacote estabilizará a dívida em 2030?",
+       "motivo": "Essa é a previsão do ministro, não um resultado demonstrado. Avaliá-la exigiria uma explicação além do avanço noticiado neste dia comum."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "Preservei a divisão em metades e explicitei que a apresentação não esclarece como os compromissos de 2027 se encaixam nela. O texto delimita que não é possível determinar a redução líquida do déficit, sem presumir gasto adicional, conforme c101 e c109."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "Retirei os percentuais de inflação e da Selic do terceiro parágrafo. Mantive a comparação com o teto, a manutenção do juro alto e a previsão condicional da XP, preservando os números do pacote e a comparação cambial."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda (ministro Dario Durigan)",
+     "afirmacao": "Segundo o ministro da Fazenda, as medidas e as metas fiscais permitirão estabilizar a dívida pública em 2030.",
+     "numeros": [
+      "2030"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "De acordo com o ministro da Fazenda, Dario Durigan, as medidas apresentadas pelo governo nesta semana, junto com as metas fiscais fixadas, permitirão a estabilização da dívida pública em 2030."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento",
+     "afirmacao": "O governo estima que o pacote some R$ 100,4 bi em 2027, dos quais R$ 78,4 bi em despesas contidas e R$ 22 bi em receita.",
+     "numeros": [
+      "R$ 78,4 bilhões",
+      "R$ 22 bilhões",
+      "R$ 100,4 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "Desse modo, as medidas do pacote totalizam R$ 100,4 bilhões em 2027."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento",
+     "afirmacao": "O gatilho limita a alta real do gasto a menos de 1,8% se a dívida subir; seria acionado pela dívida de 2024 para 2025 (76,3% para 78,6% do PIB); o governo estima que o conjunto dos gatilhos leve o gasto a cerca de 1,5% ao ano.",
+     "numeros": [
+      "1,8%",
+      "76,3%",
+      "78,6%",
+      "1,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/governo-espera-economizar-r-78-bi-em-2027-com-pec/",
+      "data": "2026-12-07",
+      "trecho": "A regra será acionada com base na evolução da dívida entre 2024 e 2025. O indicador passou de 76,3% para 78,6% do PIB (Produto Interno Bruto) no período."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento",
+     "afirmacao": "O corte de 30% nas emendas e nos fundos eleitoral e partidário economizaria R$ 17,7 bi em 2027, pela estimativa do governo.",
+     "numeros": [
+      "30%",
+      "R$ 17,7 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/governo-espera-economizar-r-78-bi-em-2027-com-pec/",
+      "data": "2026-12-07",
+      "trecho": "A economia estimada com a medida é de R$ 17,7 bilhões em 2027."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "documento",
+     "dono": "Luiz Carlos Trabuco (futuro ministro da Fazenda)",
+     "afirmacao": "Trabuco disse que o pacote não deve ser tratado como solução definitiva.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "data": "2026-12-07",
+      "trecho": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou que o pacote não deve ser interpretado como uma solução definitiva para o equilíbrio fiscal."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "documento",
+     "dono": "B3 (Ibovespa)",
+     "afirmacao": "Depois do anúncio, o Ibovespa fechou em queda de 0,83% e o dólar perto de R$ 5,70.",
+     "numeros": [
+      "0,83%",
+      "168.866,78",
+      "R$ 5,70"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "data": "2026-12-07",
+      "trecho": "fechou em queda de 0,83%, aos 168.866,78 pontos, depois do anúncio da 2ª etapa do pacote fiscal do governo."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento",
+     "afirmacao": "A economia estimada é de R$ 78,4 bi em 2027 e R$ 297,8 bi até 2030 na despesa, e a receita de R$ 22 bi em 2027 e R$ 93,1 bi até 2030 (os R$ 390,9 bi são a soma das duas).",
+     "numeros": [
+      "78,4",
+      "297,8",
+      "22",
+      "93,1"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+      "data": "2026-12-07",
+      "trecho": "Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, o pacote tem propostas como: o corte de 30% nas emendas parlamentares e nos fundos Partidário e Eleitoral"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     },
+     "fonte_anterior": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "data": "2026-12-07",
+      "trecho": "Até 2030, o efeito acumulado deve chegar a R$ 390,9 bilhões.",
+      "afirmacao": "O governo estima efeito acumulado de R$ 390,9 bi até 2030.",
+      "numeros": [
+       "R$ 390,9 bilhões"
+      ]
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda (ministro Dario Durigan)",
+     "afirmacao": "O ministro da Fazenda disse que o decreto terá IOF equivalente a 5% do IR sobre títulos isentos; vale para o fluxo de aplicações novas, não para o estoque.",
+     "numeros": [
+      "5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+      "data": "2026-12-07",
+      "trecho": "“Vamos preparar esse decreto, levar para o presidente dentro do processo de transição com o ministro Trabuco, para que se tenha o IOF que equivalha a 5% do Imposto de Renda nos títulos isentos”, afirmou o ministro da Fazenda Dario Durigan."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "documento",
+     "dono": "Ministério do Planejamento (ministro Bruno Moretti)",
+     "afirmacao": "Moretti disse que a cobrança de IOF sobre títulos incentivados não é arrecadatória, mas regulatória.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+      "data": "2026-12-07",
+      "trecho": "O ministro do Planejamento, Bruno Moretti, ressaltou que não se trata de uma medida arrecadatória. “É uma medida regulatória tendo em vista os impactos”, afirmou."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "documento",
+     "dono": "Presidência da República (MP 1.303/2025)",
+     "afirmacao": "Em 2025 a MP 1.303 previa IR de 5% sobre novas emissões desses títulos e perdeu a validade sem votação na Câmara.",
+     "numeros": [
+      "5%",
+      "1.303"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+      "data": "2026-12-07",
+      "trecho": "Em junho de 2025, a Medida Provisória 1.303 previa IR de 5% sobre novas emissões de LCI, LCA, CRI, CRA e debêntures incentivadas a partir de 2026, mas o texto perdeu a validade sem ser votado pela Câmara, em outubro de 2025."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c12",
+     "tipo": "documento",
+     "dono": "Ministério do Planejamento (ministro Bruno Moretti)",
+     "afirmacao": "O decreto do IOF e o projeto de lei somam R$ 22 bi por ano de receita.",
+     "numeros": [
+      "R$ 22 bilhões por ano"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+      "data": "2026-12-07",
+      "trecho": "O decreto e o projeto de lei que acompanha o pacote somam R$ 22 bilhões por ano."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c13",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento",
+     "afirmacao": "A tributação de títulos incentivados deve render R$ 4 bi em 2027, pela estimativa relatada pelo g1.",
+     "numeros": [
+      "R$ 4 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "Outra medida contempla a tributação dos chamados títulos incentivados, como LCI e LCA, para arrecadar R$ 4 bilhões em 2027."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c14",
+     "tipo": "documento",
+     "dono": "Lei Complementar 200/2023 (arcabouço), como relata o g1",
+     "afirmacao": "Pela regra atual o gasto não pode subir mais de 2,5% ao ano acima da inflação.",
+     "numeros": [
+      "2,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "Pelas regras atuais, os gastos não podem subir mais do que 2,5% ao ano — acima da inflação."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c15",
+     "tipo": "documento",
+     "dono": "g1 (avaliação do jornal)",
+     "afirmacao": "O g1 diz que o Legislativo tem se mostrado resistente a novos aumentos de impostos.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "Diante da carga tributária em nível recorde, o Legislativo tem se mostrado resistente a aprovar novos aumentos de impostos."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c16",
+     "tipo": "documento",
+     "dono": "Constituição Federal (como relata o g1)",
+     "afirmacao": "A PEC precisa de três quintos em dois turnos nas duas Casas.",
+     "numeros": [
+      "60%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "Para alterar a Constituição, uma PEC precisa ser aprovada em dois turnos de votação na Câmara e no Senado, com apoio de três quintos dos parlamentares de cada Casa, o equivalente a 60% dos votos."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c17",
+     "tipo": "documento",
+     "dono": "Equipe econômica do governo Lula",
+     "afirmacao": "A meta do governo é levar o resultado de cerca de −0,5% do PIB este ano a superávit de 1,5% em 2030.",
+     "numeros": [
+      "0,5%",
+      "1,5%",
+      "2030"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "data": "2026-12-07",
+      "trecho": "A meta é levar o resultado fiscal de um déficit de cerca de 0,5% do PIB neste ano para um superávit de 1,5% do PIB em 2030."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c18",
+     "tipo": "documento",
+     "dono": "XP Investimentos",
+     "afirmacao": "A XP prevê cinco cortes de 0,25 ponto na Selic no segundo semestre de 2027, para 12,50% em dezembro.",
+     "numeros": [
+      "12,50%",
+      "0,25"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/",
+      "data": "2026-12-07",
+      "trecho": "No cenário-base atualizado da corretora, o Copom iniciará um ciclo gradual de afrouxamento a partir de junho do ano que vem, com cinco cortes de 0,25 ponto percentual ao longo do segundo semestre de 2027 , levando a taxa básica a 12,50% em dezembro."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c19",
+     "tipo": "documento",
+     "dono": "XP Investimentos",
+     "afirmacao": "A XP estima PIB de 0,3% em 2027 e 1,5% em 2028.",
+     "numeros": [
+      "0,3%",
+      "1,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/",
+      "data": "2026-12-07",
+      "trecho": "a XP estima que o PIB avançará apenas 0,3% em 2027 e 1,5% em 2028"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c20",
+     "tipo": "documento",
+     "dono": "XP Investimentos",
+     "afirmacao": "Segundo a XP, o corte em junho depende de trégua no câmbio e nas expectativas.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/",
+      "data": "2026-12-07",
+      "trecho": "A retomada dos cortes em junho , ressalta a XP, depende diretamente da continuidade da trégua no câmbio e nas expectativas ."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c21",
+     "tipo": "documento",
+     "dono": "Banco Central (Copom)",
+     "afirmacao": "A ata do Copom diz que política fiscal que reduz o prêmio de risco favorece a convergência da inflação à meta.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas_detalhes?nro_reuniao=282",
+      "data": "2026-11-10",
+      "trecho": "Uma política fiscal que atue de forma contracíclica e contribua para a redução do prêmio de risco favorece a convergência da inflação à meta."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c22",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O Focus de 4/12 prevê Selic de 13,00% no fim de 2027, IPCA de 5,32% e PIB de 0,71% em 2027.",
+     "numeros": [
+      "13,00",
+      "5,32",
+      "0,71"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-11-16",
+     "saida": "2026-12-04: IPCA 2027: 5,32 | 2026-12-04: PIB Total 2027: 0,71 | 2026-12-04: Selic 2027: 13,00",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-11-19: Câmbio 2026: 5,55\n2026-11-19: Câmbio 2027: 5,50\n2026-11-19: Câmbio 2028: 5,50\n2026-11-19: Câmbio 2029: 5,55\n2026-11-19: Câmbio 2030: 5,60\n2026-11-19: IPCA 2026: 5,15\n2026-11-19: IPCA 2027: 5,12\n2026-11-19: IPCA 2028: 4,00\n2026-11-19: IPCA 2029: 4,00\n2026-11-19: IPCA 2030: 3,95\n2026-11-19: IPCA 12m: 5,41\n2026-11-19: PIB Total 2026: 1,70\n2026-11-19: PIB Total 2027: 1,00\n2026-11-19: PIB Total 2028: 1,71\n2026-11-19: PIB Total 2029: 2,00\n2026-11-19: PIB Total 2030: 2,00\n2026-11-19: Selic 2026: 13,75\n2026-11-19: Selic 2027: 13,00\n2026-11-19: Selic 2028: 11,00\n2026-11-19: Selic 2029: 10,50\n2026-11-19: Selic 2030: 10,25\n2026-11-27: Câmbio 2026: 5,60\n2026-11-27: Câmbio 2027: 5,50\n2026-11-27: Câmbio 2028: 5,51\n2026-11-27: Câmbio 2029: 5,55\n2026-11-27: Câmbio 2030: 5,60\n2026-11-27: IPCA 2026: 5,17\n2026-11-27: IPCA 2027: 5,19\n2026-11-27: IPCA 2028: 4,00\n2026-11-27: IPCA 2029: 4,00\n2026-11-27: IPCA 2030: 3,92\n2026-11-27: IPCA 12m: 5,42\n2026-11-27: PIB Total 2026: 1,70\n2026-11-27: PIB Total 2027: 0,90\n2026-11-27: PIB Total 2028: 1,70\n2026-11-27: PIB Total 2029: 2,00\n2026-11-27: PIB Total 2030: 2,00\n2026-11-27: Selic 2026: 13,75\n2026-11-27: Selic 2027: 13,00\n2026-11-27: Selic 2028: 11,25\n2026-11-27: Selic 2029: 10,75\n2026-11-27: Selic 2030: 10,25\n2026-12-04: Câmbio 2026: 5,60\n2026-12-04: Câmbio 2027: 5,50\n2026-12-04: Câmbio 2028: 5,59\n2026-12-04: Câmbio 2029: 5,60\n2026-12-04: Câmbio 2030: 5,60\n2026-12-04: IPCA 2026: 5,18\n2026-12-04: IPCA 2027: 5,32\n2026-12-04: IPCA 2028: 4,02\n2026-12-04: IPCA 2029: 4,00\n2026-12-04: IPCA 2030: 4,00\n2026-12-04: IPCA 12m: 5,52\n2026-12-04: PIB Total 2026: 1,70\n2026-12-04: PIB Total 2027: 0,71\n2026-12-04: PIB Total 2028: 1,60\n2026-12-04: PIB Total 2029: 2,00\n2026-12-04: PIB Total 2030: 2,00\n2026-12-04: Selic 2026: 13,75\n2026-12-04: Selic 2027: 13,00\n2026-12-04: Selic 2028: 11,00\n2026-12-04: Selic 2029: 10,50\n2026-12-04: Selic 2030: 10,00\n"
+     }
+    },
+    {
+     "id": "c23",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A dívida bruta está em 83,70% do PIB, o maior valor desde março de 2021.",
+     "numeros": [
+      "83,70",
+      "85,10"
+     ],
+     "comando": ".venv/bin/python src/conta.py recorde divida_bruta 2026-10",
+     "saida": "divida_bruta em 2026-10: 83,70. A série começa em 2006-12. É o maior valor desde 2021-03, quando foi 85,10.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "divida_bruta em 2026-10: 83,70. A série começa em 2006-12.\nÉ o maior valor desde 2021-03, quando foi 85,10.\nDos 238 meses antes de 2026-10, 230 tiveram valor menor (97%).\n"
+     }
+    },
+    {
+     "id": "c24",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Com juro de 10 anos acima de 7% além da inflação, 4 episódios encerrados: Selic igual em 2 e mais baixa em 2.",
+     "numeros": [
+      "2 das 4"
+     ],
+     "comando": ".venv/bin/python src/conta.py episodios \"juro_real_longo>7\"",
+     "saida": "Por frequência, do começo ao fim de cada vez encerrada: em 2 das 4 vezes, a Selic ficou igual; em 2, mais baixa. As vezes encerradas duraram de 1 a 21 meses. O episódio aberto começou em 2024-11: até agora, a Selic foi de 11,25% para 13,75%.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Episódios em que juro_real_longo > 7,00 (meses seguidos; até 2 meses fora da condição no meio não quebram o episódio). Conte por episódio, e não por mês: um episódio longo não vale mais que um curto. O episódio que ainda não terminou fica fora da conta.\n\nde 2005-07 a 2007-03 (21 meses): juro_real_longo de 8,79 a 7,40 (o maior: 9,95); Selic de 19,75% no começo a 12,75% no fim.\n  no começo, 2005-07: selic_meta 19,75; ipca_12m 6,57; focus_ipca_12m 4,99; juro_real 14,06; juro_real_longo 8,79; dolar_ptax 2,3905; ibcbr 77,16; primario_12m -4,02; ibcbr_12m 2,5%\n  12 meses depois do fim, 2008-03: selic_meta 11,25; ipca_12m 4,73; focus_ipca_12m 4,35; juro_real 6,61; juro_real_longo 7,81; dolar_ptax 1,7491; ibcbr 88,34; divida_bruta 57,09; primario_12m -3,63; ibcbr_12m 5,7%\n  recessão começando no episódio ou nos 12 meses seguintes: nenhuma\n\nde 2007-08 a 2009-04 (21 meses): juro_real_longo de 7,32 a 7,42 (o maior: 10,18); Selic de 11,50% no começo a 10,25% no fim.\n  no começo, 2007-08: selic_meta 11,50; ipca_12m 4,18; focus_ipca_12m 3,74; juro_real 7,48; juro_real_longo 7,32; dolar_ptax 1,9620; ibcbr 86,74; divida_bruta 58,46; primario_12m -3,24; ibcbr_12m 6,5%\n  12 meses depois do fim, 2010-04: selic_meta 9,50; ipca_12m 5,26; focus_ipca_12m 4,72; juro_real 4,56; juro_real_longo 6,25; dolar_ptax 1,7306; ibcbr 96,00; divida_bruta 56,05; primario_12m -2,09; ibcbr_12m 11,1%\n  recessão começando no episódio ou nos 12 meses seguintes: 4T2008\n\nde 2014-01 a 2014-01 (1 meses): juro_real_longo de 7,08 a 7,08 (o maior: 7,08); Selic de 10,50% no começo a 10,50% no fim.\n  no começo, 2014-01: selic_meta 10,50; ipca_12m 5,59; focus_ipca_12m 6,00; juro_real 4,25; juro_real_longo 7,08; dolar_ptax 2,4263; ibcbr 103,68; desocupacao 6,50; divida_bruta 52,63; primario_12m -1,51; ibcbr_12m 2,3%\n  12 meses depois do fim, 2015-01: selic_meta 12,25; ipca_12m 7,14; focus_ipca_12m 6,61; juro_real 5,29; juro_real_longo 5,87; dolar_ptax 2,6623; ibcbr 101,30; desocupacao 6,90; divida_bruta 57,16; primario_12m 0,54; ibcbr_12m -2,3%\n  recessão começando no episódio ou nos 12 meses seguintes: 2T2014\n\nde 2015-08 a 2016-02 (7 meses): juro_real_longo de 7,31 a 7,21 (o maior: 7,50); Selic de 14,25% no começo a 14,25% no fim.\n  no começo, 2015-08: selic_meta 14,25; ipca_12m 9,53; focus_ipca_12m 5,65; juro_real 8,14; juro_real_longo 7,31; dolar_ptax 3,6467; ibcbr 96,86; desocupacao 8,80; divida_bruta 62,97; primario_12m 0,74; ibcbr_12m -5,0%\n  12 meses depois do fim, 2017-02: selic_meta 12,25; ipca_12m 4,76; focus_ipca_12m 4,55; juro_real 7,36; juro_real_longo 5,38; dolar_ptax 3,0993; ibcbr 94,53; desocupacao 13,30; divida_bruta 70,39; primario_12m 2,33; ibcbr_12m -0,2%\n  recessão começando no episódio ou nos 12 meses seguintes: 3T2016\n\nde 2024-11 até agora, ainda aberto (26 meses com dado): juro_real_longo de 7,24 a 7,65 (o maior: 8,27); Selic de 11,25% no começo a 13,75% no último mês com dado. Fica fora da conta, porque ainda não terminou.\n  no começo, 2024-11: selic_meta 11,25; ipca_12m 4,87; focus_ipca_12m 4,41; juro_real 6,55; juro_real_longo 7,24; dolar_ptax 6,0535; ibcbr 108,06; desocupacao 6,10; divida_bruta 77,50; primario_12m 1,64; ibcbr_12m 4,3%\n  12 meses depois do fim, 2027-12: sem dado\n  recessão começando no episódio ou nos 12 meses seguintes: nenhuma\n\n5 episódio(s): 4 encerrado(s) e 1 ainda aberto(s). Do começo ao fim de cada episódio encerrado, a Selic subiu em 0, caiu em 2 e ficou igual em 2.\nPor frequência, do começo ao fim de cada vez encerrada: em 2 das 4 vezes, a Selic ficou igual; em 2, mais baixa.\nAs vezes encerradas duraram de 1 a 21 meses.\nO episódio aberto começou em 2024-11: até agora, a Selic foi de 11,25% para 13,75%.\nOutros cortes, para saber quanto a conta depende do corte: com juro_real_longo > 6,50, em 1 das 6 vezes, a Selic terminou mais alta; em 4, ficou igual; em 1, mais baixa; com juro_real_longo > 7,50, em 2 das 3 vezes, a Selic terminou mais alta; em 1, mais baixa. O texto usa o corte da biblioteca (EVIDENCIA.md), escrito antes, e não o que deixa a conta mais limpa.\n"
+     }
+    },
+    {
+     "id": "c25",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "78,4 + 22 = 100,4.",
+     "numeros": [
+      "100,4"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"78.4+22\"",
+     "saida": "78.4+22 = 100,4000 (com 3 casas: 100,400; com 2 casas: 100,40; com 1 casa: 100,4)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "78.4+22 = 100,4000 (com 3 casas: 100,400; com 2 casas: 100,40; com 1 casa: 100,4)\n"
+     }
+    },
+    {
+     "id": "c26",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Dólar e juro de 10 anos subiram desde o fim de setembro.",
+     "numeros": [
+      "R$ 5,18",
+      "R$ 5,67",
+      "7,5%",
+      "7,7%"
+     ],
+     "comando": "",
+     "saida": "O dólar foi de R$ 5,18 para R$ 5,67, do fim de setembro a 7/12, e o juro de 10 anos foi de 7,5% para 7,7% ao ano, do fim de setembro a 4/12.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c27",
+     "tipo": "biblioteca",
+     "dono": "",
+     "afirmacao": "Regra rígida faz o ajuste cair sobre o investimento público (força média).",
+     "numeros": [
+      "75 países",
+      "10%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ardanaz, Cavallo, Izquierdo e Puig, 2021, Journal of International Money and Finance",
+      "url": "https://publications.iadb.org/en/growth-friendly-fiscal-rules-safeguarding-public-investment-budget-cuts-through-fiscal-rule-0",
+      "data": "",
+      "trecho": "em 75 países, de 1990 a 2018, um ajuste de 2% do PIB ou mais veio com investimento público 10% menor, em média, onde não havia regra ou a regra era rígida, e o efeito some com regra flexível"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "via": "biblioteca"
+     }
+    },
+    {
+     "id": "c28",
+     "tipo": "biblioteca",
+     "dono": "",
+     "afirmacao": "Ter regra fiscal por si só melhora pouco as contas (força forte).",
+     "numeros": [
+      "30 estudos"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Heinemann, Moessinger e Yeter, 2018, European Journal of Political Economy",
+      "url": "https://econpapers.repec.org/RePEc:eee:poleco:v:51:y:2018:i:c:p:69-92",
+      "data": "",
+      "trecho": "Ter regra, por si só, melhora pouco as contas: numa meta-análise de 30 estudos, o efeito das regras encolhe muito quando se leva em conta que os países já disciplinados são os que adotam regras, e há viés de publicação"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "via": "biblioteca"
+     }
+    },
+    {
+     "id": "c29",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "O TCU vê risco de o Orçamento de 2027 ficar R$ 13,1 bi abaixo do piso da meta, porque os R$ 42 bi do Imposto Seletivo podem não vir.",
+     "numeros": [
+      "R$ 13,1 bi",
+      "R$ 42 bi"
+     ],
+     "comando": "",
+     "saida": "2026-12-03: TCU vê risco de o Orçamento de 2027 ficar R$ 13,1 bi abaixo do piso da meta, pois os R$ 42 bi do Imposto Seletivo podem não vir.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "nao_confere",
+      "por_que": "número que não está nos dados do site nem num fato da memória com fonte"
+     }
+    },
+    {
+     "id": "c101",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "Na apresentação do governo, as medidas de despesa da PEC somam R$ 78,4 bi em 2027 e R$ 297,8 bi de 2027 a 2030; as de receita (projeto de lei e decreto), R$ 22,0 bi e R$ 93,1 bi; somado o ajuste de novembro (LC 239/2026), o total geral é de R$ 161,2 bi em 2027 e R$ 645,9 bi até 2030.",
+     "numeros": [
+      "78,4",
+      "297,8",
+      "22,0",
+      "93,1",
+      "161,2",
+      "645,9"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Total PEC 78,4 297,8 Total infraconstitucional 82,8 348,1 Gatilhos de Benefícios tributários receita Compensação cruzada (Seguridade) Compensação cruzada (LC 239) Total geral 161,2 645,9"
+     },
+     "troca": "c2",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c102",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "O corte de 30% das emendas rende R$ 17,2 bi em 2027 (R$ 74,2 bi até 2030) e o de 30% dos fundos partidário e eleitoral, R$ 0,5 bi (R$ 5,3 bi), acionados se a dívida/PIB crescer no ano anterior.",
+     "numeros": [
+      "30%",
+      "17,2",
+      "74,2",
+      "0,5",
+      "5,3"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Redução de 30% das emendas individuais, de bancada e de Emendas comissão 17,2 74,2 Fundos Partidário e Eleitoral Redução de 30% dos Fundos Partidário e Eleitoral 0,5 5,3"
+     },
+     "troca": "c4",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c103",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "Limitar o crescimento real do gasto abaixo de 1,8% rende R$ 17,3 bi em 2027 e R$ 75,5 bi até 2030; o ajuste da regra de 1,8% com a LC 239/2026 soma R$ 12,3 bi; os gatilhos são acionados se a dívida/PIB crescer no ano anterior.",
+     "numeros": [
+      "1,8%",
+      "17,3",
+      "75,5",
+      "12,3"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "REGRA DE CRESCIMENTO 2027 2027-2030 Limitar crescimento real abaixo de 1,8% 17,3 75,5"
+     },
+     "troca": "c3",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c104",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "A tributação de títulos incentivados, por decreto, rende R$ 4,0 bi em 2027 e R$ 16,9 bi até 2030, pela estimativa do governo.",
+     "numeros": [
+      "4,0",
+      "16,9"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Decreto Títulos incentivados Tributação de títulos incentivados 4,0 16,9 Total infraconstitucional 22,0 93,1"
+     },
+     "troca": "c13",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c105",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "As quatro medidas de receita (projeto de lei e decreto) somam R$ 22,0 bi em 2027 e R$ 93,1 bi de 2027 a 2030.",
+     "numeros": [
+      "22,0",
+      "93,1"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Total infraconstitucional 22,0 93,1 Receita R$ bi"
+     },
+     "troca": "c12",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c106",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "Pelo projeto de lei: IR da alta renda sobre a renda agrícola rende R$ 6,0 bi em 2027 (R$ 25,4 bi até 2030); a Cide das big techs, R$ 7,0 bi (R$ 29,6 bi); a CSLL dos bancos de 20% para 25%, R$ 5,0 bi (R$ 21,2 bi).",
+     "numeros": [
+      "6,0",
+      "25,4",
+      "7,0",
+      "29,6",
+      "5,0",
+      "21,2"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Projeto de lei IRPF Renda Agrícola Inclui a renda agrícola de pessoa física no IR da alta renda 6,0 25,4 CIDE Big Techs Contribuição de grandes plataformas de serviços digitais 7,0 29,6 CSLL de Bancos Alíquota de 20% para 25% 5,0 21,2"
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c107",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "Outras medidas de despesa da PEC, em 2027: programa de gestão de benefícios (fraudes) R$ 16,0 bi; precatórios R$ 15,0 bi; Fundeb (PNAE e PNAT) R$ 7,5 bi; concessão judicial de benefícios R$ 5,9 bi; corte de 30% do custeio R$ 4,1 bi.",
+     "numeros": [
+      "16,0",
+      "15,0",
+      "7,5",
+      "5,9",
+      "4,1"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Outras Programa de gestão de benefícios 16,0 67,7 Redução de compensação medidas de cruzada 18,0 76,2 despesa Concessão judicial de benefícios 5,9 24,8 Projeto de lei IRPF Renda Agrícola 6,0 25,4 PNAE e PNAT no Fundeb 7,5 32,3 CIDE Big Techs 7,0 29,6 Precatórios 15,0 63,5"
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c109",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda e Ministério do Planejamento (apresentação do plano de ajuste)",
+     "afirmacao": "Até a dívida estabilizar, metade da economia de despesa vai para o resultado primário e metade para um fundo de investimento de natureza privada, só para despesas de capital.",
+     "numeros": [
+      "metade",
+      "20% do PIB"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (íntegra da apresentação do governo)",
+      "url": "https://static.poder360.com.br/uploads/2026/12/plano-ajuste-fiscal-lula.pdf",
+      "data": "2026-12-07",
+      "trecho": "Até a dívida estabilizar, metade da economia de despesa vai para o resultado primário e metade para o Fundo de Investimento; em 2027, parte vai para os compromissos Lula 4"
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c110",
+     "tipo": "documento",
+     "dono": "Governo federal (equipe econômica)",
+     "afirmacao": "A PEC deve ser encaminhada por iniciativa do senador Jaques Wagner, com provável relatoria de Camilo Santana; o relatório preliminar do Orçamento prevê R$ 57,5 bi para emendas em 2027, alta de 15%.",
+     "numeros": [
+      "R$ 57,5 bilhões",
+      "15%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+      "data": "2026-12-07",
+      "trecho": "A expectativa do governo é encaminhar parte das medidas por meio de uma PEC, de autoria do senador Jaques Wagner (PT-BA), com provável relatoria do senador Camilo Santana (PT-CE)."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c111",
+     "tipo": "documento",
+     "dono": "Banco Central (Copom)",
+     "afirmacao": "No comunicado de 4/11, o Copom manteve a Selic em 13,75% e disse acompanhar como a política fiscal doméstica afeta a política monetária e os ativos financeiros.",
+     "numeros": [
+      "13,75%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados_detalhes?nro_reuniao=282",
+      "data": "2026-11-04",
+      "trecho": "O Comitê segue acompanhando como os desenvolvimentos da política fiscal doméstica impactam a política monetária e os ativos financeiros, reforçando a postura de cautela em cenário de maior incerteza."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Casa Civil da Presidência da República e Conab",
+     "afirmacao": "A Casa Civil mandou a Conab priorizar compras de alimentos para estoques públicos, com conclusão até 31 de dezembro, segundo a Folha; a Casa Civil e a Conab confirmaram em nota que a Conab já adquiriu 230 mil toneladas de milho.",
+     "numeros": [
+      "31 de dezembro",
+      "230 mil toneladas"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (André Borges)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
+      "data": "2026-12-07",
+      "trecho": "a ordem foi repassada na semana passada pela Casa Civil como medida de alta prioridade e previsão de conclusão até 31 de dezembro. O foco é na compra de milho e arroz."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Casa Civil da Presidência da República e Conab",
+     "afirmacao": "Em julho o governo anunciou pacote de R$ 1,335 bi contra o El Niño, com cerca de R$ 850 milhões para a Conab recompor estoques.",
+     "numeros": [
+      "R$ 1,335 bilhão",
+      "R$ 850 milhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (André Borges)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
+      "data": "2026-12-07",
+      "trecho": "Em julho, o governo federal anunciou um pacote de R$ 1,335 bilhão para o enfrentamento dos efeitos do El Niño. Desse total, cerca de R$ 850 milhões foram destinados à Conab para a recomposição dos estoques públicos"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "IBGE (IPCA de outubro)",
+     "afirmacao": "Em outubro, alimentos e bebidas subiram 1,04% no IPCA, contra 0,14% do índice geral (dado do IBGE, citado pela Folha).",
+     "numeros": [
+      "1,04%",
+      "0,14%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (André Borges)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
+      "data": "2026-12-07",
+      "trecho": "mostram uma alta de 1,04% no preço do grupo de alimentos e bebidas em outubro, enquanto o índice geral teve variação de 0,14%."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Centro Internacional Celso Furtado de Políticas para o Desenvolvimento (CICEF) e World Resources Institute Brasil",
+     "afirmacao": "O estudo do CICEF e da WRI Brasil estima perda de PIB entre 1,17% e 1,35% em 2030 com a crise climática, e piora do primário de 0,22 a 0,27 ponto do PIB, sem contar despesas emergenciais. Com adaptação, a perda fica em 0,67% a 0,84%. Link é do InfoMoney, não do estudo.",
+     "numeros": [
+      "1,17%",
+      "1,35%",
+      "0,22",
+      "0,27",
+      "0,67%",
+      "0,84%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Roberto de Lira)",
+      "url": "https://www.infomoney.com.br/mercados/pais-pode-perder-entre-117-e-135-do-pib-ate-20230-com-crise-climatica/",
+      "data": "2026-12-07",
+      "trecho": "A estimativa de impacto dos danos climáticos é de uma perda de PIB entre 1,17% e 1,35% em 2030. O cálculo é de estudo do Centro Internacional Celso Furtado de Políticas para o Desenvolvimento (CICEF) e da World Resources Institute Brasil"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Perda máxima do estudo diluída em 4 anos (2026 a 2030): cerca de 0,34 ponto de PIB por ano.",
+     "numeros": [
+      "0,3375"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"1.35/4\"",
+     "saida": "1.35/4 = 0,3375 (com 3 casas: 0,338; com 2 casas: 0,34; com 1 casa: 0,3)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "1.35/4 = 0,3375 (com 3 casas: 0,338; com 2 casas: 0,34; com 1 casa: 0,3)\n"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Perda mínima do estudo diluída em 4 anos: cerca de 0,29 ponto de PIB por ano.",
+     "numeros": [
+      "0,2925"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"1.17/4\"",
+     "saida": "1.17/4 = 0,2925 (com 3 casas: 0,292; com 2 casas: 0,29; com 1 casa: 0,3)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "1.17/4 = 0,2925 (com 3 casas: 0,292; com 2 casas: 0,29; com 1 casa: 0,3)\n"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Os bancos (Focus) esperam alta de 0,7% do PIB em 2027, com erro médio de 1,5 ponto; a inflação esperada é de 5,5% em 12 meses, acima do teto de 4,5%.",
+     "numeros": [
+      "0,7%",
+      "1,5 ponto",
+      "5,5%",
+      "4,5%"
+     ],
+     "comando": "",
+     "saida": "Os bancos (Focus) esperam 0,7% de janeiro de 2027 a dezembro de 2027. A previsão é dos bancos (Focus), que erram, em média, 1,5 ponto. / Os bancos (Focus) esperam que os preços subam 5,5% nos próximos 12 meses, contra 4,6% em setembro ... está acima do teto da meta do Banco Central, de 4,5%.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c608",
+     "tipo": "documento",
+     "dono": "B3 (Ibovespa)",
+     "afirmacao": "O Ibovespa fechou em queda de 0,83%, aos 168.866,78 pontos, depois de superar 172 mil durante o pregão; o dólar terminou perto de R$ 5,70, depois de reduzir a queda. O IFNC caiu 1,63%.",
+     "numeros": [
+      "0,83%",
+      "168.866,78",
+      "172 mil",
+      "R$ 5,70",
+      "1,63%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (Camila Nascimento)",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "data": "2026-12-07",
+      "trecho": "fechou em queda de 0,83%, aos 168.866,78 pontos, depois do anúncio da 2ª etapa do pacote fiscal do governo. Durante a sessão, o índice chegou a superar os 172 mil pontos. O dólar terminou perto dos R$ 5,70 , depois de reduzir a queda."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c609",
+     "tipo": "documento",
+     "dono": "Governo federal (Planejamento e Fazenda)",
+     "afirmacao": "O governo estima que o pacote tenha efeito de R$ 100,4 bi em 2027 e R$ 390,9 bi até 2030; o gatilho limita a alta real das despesas a 1,8% ao ano quando a dívida/PIB estiver subindo. Vai em PEC, projeto de lei e decreto (proposta, não votada). O Poder360 relata, e o documento do governo não foi aberto.",
+     "numeros": [
+      "R$ 100,4 bilhões",
+      "R$ 78,4 bilhões",
+      "R$ 22 bilhões",
+      "R$ 390,9 bilhões",
+      "1,8%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (Camila Nascimento)",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "data": "2026-12-07",
+      "trecho": "O governo estima que o novo pacote fiscal terá impacto positivo de R$ 100,4 bilhões em 2027, sendo R$ 78,4 bilhões em economia de despesas e R$ 22 bilhões em aumento de receitas. Até 2030, o efeito acumulado deve chegar a R$ 390,9 bilhões."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c610",
+     "tipo": "documento",
+     "dono": "Luiz Carlos Trabuco (futuro ministro da Fazenda)",
+     "afirmacao": "Trabuco disse que o pacote não é solução definitiva.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (Camila Nascimento)",
+      "url": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "data": "2026-12-07",
+      "trecho": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou que o pacote não deve ser interpretado como uma solução definitiva para o equilíbrio fiscal. “As medidas anunciadas hoje, relatadas pelo Bruno Moretti [ministro do Planejamento] , não devem ser recebidas como uma bala de prata. Isso não existe”, declarou."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c611",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "O dólar estava a R$ 5,67 em 7/12, 10,6% acima do começo de setembro, e o juro de 10 anos em 7,7%, 0,2 ponto acima do normal dos últimos 3 anos; a dívida do governo está em 83,7% do PIB.",
+     "numeros": [
+      "R$ 5,67",
+      "10,6%",
+      "7,7%",
+      "0,2 ponto",
+      "83,7%"
+     ],
+     "comando": "",
+     "saida": "O governo paga 7,7% ao ano acima da inflação para pegar dinheiro até 2035 (4/12). É 0,2 ponto acima do normal dos últimos 3 anos. Dólar a R$ 5,67 em 7/12, 10,6% mais caro que no começo de setembro.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: o jornal dentro da frase (a Folha); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+      "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+      "o texto tem 268 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "contas_governo",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "desconfianca_eleicao",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "juro_inflacao",
+     "lente": "o_que_mudaria"
+    },
+    {
+     "historia": "safra_2026_27",
+     "lente": "o_que_mudaria"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-07",
+     "titulo": "Lula fecha proposta de freio ao crescimento dos gastos"
+    },
+    {
+     "data": "2026-12-06",
+     "titulo": "Dólar e juro longo devolvem parte do alívio com Trabuco"
+    },
+    {
+     "data": "2026-11-27",
+     "titulo": "Prévia sugere alívio além dos combustíveis, sem garantir juro menor"
+    }
+   ],
+   "titulo": "Governo propõe reinvestir parte da economia do ajuste",
+   "texto": "O governo apresentou ontem um pacote que estima em R$ 100,4 bilhões para 2027, mas propôs reinvestir parte da economia [c2, c109]. Fazenda e Planejamento preveem R$ 78,4 bilhões de contenção de despesas e R$ 22 bilhões de receitas extras em 2027 [c101]. Até a dívida estabilizar, metade da economia de despesas iria para melhorar o saldo antes dos juros, e metade para um fundo de investimento [c109]. A apresentação também destina parte a compromissos do novo mandato em 2027, sem esclarecer como isso se encaixa nas duas metades [c109]. Os valores não permitem determinar a redução líquida do déficit [c101, c109]. Ainda são propostas [c609]. O futuro ministro Trabuco disse que as medidas “não devem ser recebidas como uma bala de prata” [c610].\n\nInvestidores derrubaram o Ibovespa em 0,83% após o anúncio, com o aumento proposto do imposto sobre o lucro dos bancos também pesando nas ações [c608, c106]. O dólar perdeu parte da queda e fechou perto de R$ 5,70, ainda longe dos R$ 5,18 do fim de setembro [c608, c26].\n\nOs analistas do Focus projetam inflação acima do teto da meta em 2027 [c22, c607]. A XP voltou a prever cortes da Selic a partir de junho de 2027, condicionados à continuidade da trégua no câmbio e nas expectativas de inflação [c18, c20]. É uma possibilidade de alívio adiante, enquanto o Copom mantém o juro alto [c18, c20, c111].\n\nA Casa Civil mandou a Conab priorizar compras de milho e arroz até 31 de dezembro, revelou ontem a Folha [c601]. A Conab já adquiriu 230 mil toneladas de milho para reforçar os estoques públicos diante do risco do El Niño [c601]. A proteção contra a alta dos alimentos depende de os estoques cobrirem eventuais perdas de safra [c601].",
+   "argumento": "O pacote anunciado não equivale à redução do déficit, pois parte da economia seria reinvestida e a apresentação não permite determinar a melhora líquida das contas.",
+   "porque": "Segundo a Fazenda, as medidas, junto com as metas fiscais, permitiriam estabilizar a dívida pública em 2030.",
+   "pressao": "contas",
+   "duracao_s": 616
+  },
+  "termina_em": "contas",
+  "pergunta": "divida-do-governo"
+ }
+}
