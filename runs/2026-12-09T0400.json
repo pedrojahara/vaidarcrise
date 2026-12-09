@@ -1,0 +1,4632 @@
+{
+ "id": "2026-12-09T0400",
+ "gerado_em": "2026-12-09T04:00:06-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-09T04:00:28-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 1.7,
+     "numeroRespondentes": 114
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 0.7061,
+     "numeroRespondentes": 113
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 2.0,
+     "numeroRespondentes": 77
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 75
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 5.1822,
+     "numeroRespondentes": 143
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 5.316,
+     "numeroRespondentes": 142
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 4.0216,
+     "numeroRespondentes": 128
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 120
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 4.0,
+     "numeroRespondentes": 115
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 13.75,
+     "numeroRespondentes": 142
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 13.0,
+     "numeroRespondentes": 140
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 110
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 108
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 5.6,
+     "numeroRespondentes": 117
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 5.5,
+     "numeroRespondentes": 117
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 5.59,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 5.6,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 5.6,
+     "numeroRespondentes": 88
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-04",
+    "Mediana": 5.5246,
+    "numeroRespondentes": 133
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-09T07:00:06+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Valor": 40,
+    "Poder360": 40,
+    "Estadão": 26,
+    "InfoMoney": 40,
+    "Gazeta do Povo": 12,
+    "Folha": 40,
+    "Agência Brasil": 7,
+    "g1": 19
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 74
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 19
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 100
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 33,
+     "na_janela": 21
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 31
+    },
+    "GDELT": {
+     "http": 429,
+     "erro": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+    }
+   },
+   "n_itens": 224
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-08"
+  ],
+  "no_acervo": 400,
+  "na_cesta": 224,
+  "coletas_24h": 24
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "a915f6e79dc1d8224066394751335273c1c1e197d403344513be8a479f38b379",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.235168,
+   "turnos": 2,
+   "duracao_s": 39,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "3ac359f3-2c7b-4012-9e95-a3cca296a772"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n012",
+      "n055",
+      "n014",
+      "n024",
+      "n003",
+      "n025"
+     ],
+     "outras_ids": [
+      "n035",
+      "n043",
+      "n046",
+      "n051",
+      "n057",
+      "n072",
+      "n073",
+      "n093",
+      "n045"
+     ],
+     "titulo_evento": "Câmara aprova urgência do projeto do ajuste que taxa bancos e big techs",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.7,
+     "origem": "politica",
+     "decisor": "congresso",
+     "instrumento": "imposto",
+     "objetivo": "Aumentar a receita e equilibrar as contas públicas",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 2,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Câmara aprovou por 318 votos a 153 a urgência do projeto que eleva a CSLL dos bancos a 25% e cria taxa de 5% sobre big techs. A votação no plenário está marcada para quarta, e mais receita melhora as contas do governo."
+    },
+    {
+     "noticia_ids": [
+      "n074",
+      "n032",
+      "n002",
+      "n033",
+      "n021",
+      "n152"
+     ],
+     "outras_ids": [
+      "n031",
+      "n063",
+      "n111",
+      "n136",
+      "n070"
+     ],
+     "titulo_evento": "Congresso e governo negociam PEC do ajuste e reduzem corte de emendas a R$ 11 bi",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.6,
+     "origem": "politica",
+     "decisor": "congresso",
+     "instrumento": "regra_fiscal",
+     "objetivo": "Limitar a alta real dos gastos a 1,8% ao ano e cortar emendas",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 2,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Câmara e Senado aceitam cortar emendas, mas o acordo reduz o corte de R$ 17 bi para R$ 11 bi. A PEC deve ir ao Senado esta semana, e o teto de 1,8% para os gastos só vale se o texto passar."
+    },
+    {
+     "noticia_ids": [
+      "n048",
+      "n049",
+      "n047",
+      "n135",
+      "n108",
+      "n026"
+     ],
+     "outras_ids": [
+      "n187",
+      "n158",
+      "n199",
+      "n215",
+      "n198",
+      "n208",
+      "n162",
+      "n156",
+      "n172"
+     ],
+     "titulo_evento": "Dólar fecha a R$ 5,72 e Bolsa cai com dúvida sobre o pacote fiscal",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Investidores acham o pacote insuficiente e pedem juro maior para financiar o governo. O dólar chegou a passar de R$ 5,80 no dia, e o Ibovespa caiu pelo sexto pregão seguido, o que encarece o crédito."
+    },
+    {
+     "noticia_ids": [
+      "n197",
+      "n209",
+      "n218",
+      "n149",
+      "n022"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Mercado espera Copom mantendo a Selic em 13,75% nesta quarta",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "juro_inflacao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Economistas preveem Selic parada, com a volta dos cortes ligada às contas do governo. Com a inflação acima da meta, o crédito segue caro para famílias e empresas."
+    },
+    {
+     "noticia_ids": [
+      "n148",
+      "n090",
+      "n139",
+      "n126"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Vendas do varejo sobem só 0,1% em outubro, e sete de oito atividades caem",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O IBGE mostra o terceiro mês seguido de vendas perto de zero, com só os supermercados avançando. O consumo fraco no fim do ano reforça a perda de ritmo que o PIB do terceiro trimestre já indicou."
+    },
+    {
+     "noticia_ids": [
+      "n164",
+      "n175",
+      "n211",
+      "n190"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Lula sanciona renegociação das dívidas rurais com vetos",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "credito_publico",
+     "objetivo": "Permitir que produtores com perda de safra ou renda renegociem dívidas",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O presidente sancionou a lei com três vetos, entre eles o das dívidas comuns em CCB. Produtores e cooperativas ganham novas linhas para renegociar, o que alivia o atraso nas dívidas do campo."
+    },
+    {
+     "noticia_ids": [
+      "n082",
+      "n053",
+      "n036",
+      "n064",
+      "n078"
+     ],
+     "outras_ids": [
+      "n100",
+      "n142"
+     ],
+     "titulo_evento": "Governo do DF envia à Câmara Legislativa projetos para federalizar ou vender o BRB",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.5,
+     "origem": "politica",
+     "decisor": "estados_municipios",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "crise_do_brb",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O governo do Distrito Federal pede autorização para passar o controle do banco a outro ente público ou a uma instituição estatal. Sem solução, a conta do resgate pode chegar à União e às contas públicas."
+    },
+    {
+     "noticia_ids": [
+      "n165",
+      "n180",
+      "n137",
+      "n155",
+      "n212"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Tesouro anuncia primeira emissão de títulos na China, de 5 bi de yuans",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "divida_publica",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Tesouro vai captar cerca de R$ 4,2 bi em títulos de 3 e 5 anos no mercado chinês, com oferta até 10 de dezembro. A nova fonte de dinheiro diversifica quem financia a dívida do governo, mas o valor é pequeno."
+    },
+    {
+     "noticia_ids": [
+      "n188"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Lula sanciona lei que libera até R$ 13,5 bi para empresas atingidas pelo tarifaço",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "credito_publico",
+     "objetivo": "Apoiar empresas brasileiras afetadas pelo tarifaço dos EUA",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "tarifas_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O crédito do Plano Brasil Soberano 3 dá fôlego de caixa a exportadoras que perderam vendas para os EUA com as tarifas americanas, o que ajuda a segurar produção e empregos."
+    },
+    {
+     "noticia_ids": [
+      "n013"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Ministro espera reverter recomendação de sobretaxa dos EUA a açúcar e Embraer",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "tarifas_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Um ministro brasileiro diz esperar que os EUA recuem da sobretaxa a produtos como açúcar e aviões da Embraer. Se não recuarem, as exportações desses setores perdem mercado."
+    },
+    {
+     "noticia_ids": [
+      "n029",
+      "n034",
+      "n140"
+     ],
+     "outras_ids": [
+      "n196",
+      "n203"
+     ],
+     "titulo_evento": "Bolsas de Nova York sobem na véspera da decisão do Fed, que deve elevar juros",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O banco central dos Estados Unidos deve subir os juros nesta quarta, e juro maior lá fora atrai dinheiro para os EUA e pressiona o dólar e o juro aqui."
+    },
+    {
+     "noticia_ids": [
+      "n170"
+     ],
+     "outras_ids": [
+      "n081"
+     ],
+     "titulo_evento": "IPC-S sobe 0,66% na primeira quadrissemana de dezembro e soma 4,74% em 12 meses",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "juro_inflacao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Fundação Getulio Vargas mostra preços ainda subindo em ritmo forte no fim do ano. Isso dificulta cortes da Selic e mantém o crédito caro."
+    },
+    {
+     "noticia_ids": [
+      "n122",
+      "n058",
+      "n151"
+     ],
+     "outras_ids": [
+      "n210"
+     ],
+     "titulo_evento": "União Europeia adia para quarta decisão sobre frango e mel do Brasil",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "exportacao-de-frango",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O comitê técnico europeu empurrou de novo a decisão sobre voltar a aceitar frango e mel brasileiros. Enquanto isso, as exportações desses produtos seguem travadas."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261209-01",
+  "ev-20261209-02",
+  "ev-20261209-03",
+  "ev-20261209-04",
+  "ev-20261209-05",
+  "ev-20261209-06",
+  "ev-20261209-07",
+  "ev-20261209-08",
+  "ev-20261209-09",
+  "ev-20261209-10",
+  "ev-20261209-11",
+  "ev-20261209-12",
+  "ev-20261209-13"
+ ],
+ "eventos_descartados": [],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.099285274025721,
+     "ref": "2026-09",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.21222045815891427
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-09",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -0.04999999999999982,
+     "ref": "2026-10",
+     "nivel": 4.63,
+     "antes": 4.68,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.0018750354545562322
+    }
+   ],
+   "ruim": -0.646262172739573,
+   "cenario_ruim": -1.936810347154383,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.8605488709830245,
+    "ref": "2026-09"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.7060999999999998,
+    "ref": "2026-12-04",
+    "ano": 1.7,
+    "ano_seguinte": 0.7061
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.794770129429551,
+    "ref": "2026-12-09",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5246,
+    "focus_data": "2026-12-04"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.20999999999999996,
+    "ref": "2026-12-07",
+    "nivel": 7.64,
+    "mediana": 7.43,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 13.508730533270397,
+    "ref": "2026-12-08",
+    "nivel": 5.7726
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.409999999999997,
+    "ref": "2026-10",
+    "nivel": 83.7
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": 4.955150476757897,
+    "ref": "2026-10",
+    "nivel": 224.9099476289
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.7,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 82.55,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.1500000000000057,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.7,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.7726,
+       "dia": "2026-12-08",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 11.42079561466154,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.64,
+       "dia": "2026-12-07",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.08999999999999986,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.64,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 86,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5246,
+       "dia": "2026-12-04",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9252000000000002,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5246,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 72,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-09",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.794770129429551,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.77734,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 110.31795,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": -0.8605488709830356,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "contas": {
+    "saldo": -2.0,
+    "sentido": "melhora",
+    "eventos": [
+     "ev-20261209-01",
+     "ev-20261209-02"
+    ]
+   },
+   "mercado": {
+    "saldo": 0.7,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261209-03",
+     "ev-20261209-08"
+    ]
+   },
+   "juro": {
+    "saldo": 0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261209-04",
+     "ev-20261209-12"
+    ]
+   },
+   "atividade": {
+    "saldo": 1.0,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20261209-05"
+    ]
+   },
+   "credito": {
+    "saldo": -0.25,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261209-06",
+     "ev-20261209-07",
+     "ev-20261209-09"
+    ]
+   },
+   "externo": {
+    "saldo": 0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261209-13",
+     "ev-20261209-10",
+     "ev-20261209-11"
+    ]
+   }
+  },
+  "saldo": 0.95,
+  "sentido": "igual",
+  "n": 13
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,1% em um ano (prévia do PIB, de julho a setembro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,9% no trimestre até setembro, contra os 3 meses anteriores. É a maior queda desde maio de 2021.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,7% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,6% em um ano até outubro (IPCA). Um ano antes, a alta era de 4,7%: os preços sobem no mesmo ritmo.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,6% ao ano acima da inflação para pegar dinheiro até 2035 (7/12). É 0,2 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,77 em 8/12, 13,5% mais caro que no começo de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,7% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 5,0% mais caros em 6 meses até outubro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-08T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "sigla que a leitora não conhece (PEC): escreva o nome por extenso, se ele explica: Congresso e governo negociam PEC do ajuste e reduzem corte d",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Lula sanciona renegociação das dívidas rurais com vetos",
+   "título com 82 caracteres: Governo do DF envia à Câmara Legislativa projetos para feder",
+   "sigla que a leitora não conhece (BRB, DF): escreva o nome por extenso, se ele explica: Governo do DF envia à Câmara Legislativa projetos para feder",
+   "título com 81 caracteres: Lula sanciona lei que libera até R$ 13,5 bi para empresas at",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Lula sanciona lei que libera até R$ 13,5 bi para empresas at",
+   "sigla que a leitora não conhece (IPC): escreva o nome por extenso, se ele explica: IPC-S sobe 0,66% na primeira quadrissemana de dezembro e som"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261209-01",
+    "titulo": "Câmara aprova urgência do projeto do ajuste que taxa bancos e big techs",
+    "estagio": "em_votacao",
+    "tamanho": 2,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A Câmara aprovou por 318 votos a 153 a urgência do projeto que eleva a CSLL dos bancos a 25% e cria taxa de 5% sobre big techs. A votação no plenário está marcada para quarta, e mais receita melhora as contas do governo.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 15,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153",
+      "url": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
+      "publicado_em": "2026-12-08T23:39+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Câmara aprova urgência, e projeto de lei de ajuste fiscal do governo Lula fica pronto para votação",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml",
+      "publicado_em": "2026-12-08T19:57-03:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Câmara aprova urgência de projeto de ajuste fiscal que taxa big techs e bancos",
+      "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-urgencia-de-projeto-de-ajuste-fiscal-que-taxa-big-techs-e-bancos/",
+      "publicado_em": "2026-12-08T23:38+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Câmara aprova urgência de PL do pacote fiscal",
+      "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-urgencia-de-pl-do-pacote-fiscal-nesta-3a-feira/",
+      "publicado_em": "2026-12-08T22:50+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Saiba como cada deputado votou na urgência do PL do ajuste fiscal",
+      "url": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-na-urgencia-do-pl-do-ajuste-fiscal/",
+      "publicado_em": "2026-12-09T01:52+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Ajuste fiscal: Câmara acelera projeto que taxa big techs e eleva tributação de bancos e agro",
+      "url": "https://www.estadao.com.br/economia/camara-acelera-projeto-de-ajuste-que-taxa-big-techs-e-eleva-tributacao-de-bancos-e-agro/",
+      "publicado_em": "2026-12-08T22:44+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261209-02",
+    "titulo": "Congresso e governo negociam PEC do ajuste e reduzem corte de emendas a R$ 11 bi",
+    "estagio": "em_votacao",
+    "tamanho": 2,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Câmara e Senado aceitam cortar emendas, mas o acordo reduz o corte de R$ 17 bi para R$ 11 bi. A PEC deve ir ao Senado esta semana, e o teto de 1,8% para os gastos só vale se o texto passar.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 11,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Congresso fecha acordo com governo para reduzir corte em emendas de R$ 17 bi para R$ 11 bi",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-fecha-acordo-com-governo-para-reduzir-corte-em-emendas-de-r-17-bi-para-r-11-bi.shtml",
+      "publicado_em": "2026-12-08T18:52-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Relator na Câmara diz que cortará cerca de R$ 11 bi na PEC",
+      "url": "https://www.poder360.com.br/poder-congresso/relator-na-camara-diz-que-cortara-cerca-de-r-11-bi-na-pec/",
+      "publicado_em": "2026-12-08T21:56+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo estuda cortar só emendas de bancada na PEC do ajuste fiscal",
+      "url": "https://www.poder360.com.br/poder-congresso/governo-estuda-cortar-so-emendas-de-bancada-na-pec-do-ajuste-fiscal/",
+      "publicado_em": "2026-12-09T02:25+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Parlamentares querem reduzir corte de emendas de 30% para 20% em novo pacote de ajuste fiscal",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/08/parlamentares-querem-reduzir-corte-de-emendas-de-30percent-pra-20percent-em-novo-pacote-de-ajuste-fiscal.ghtml",
+      "publicado_em": "2026-12-08T21:49+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Congresso deve desidratar pacote de ajuste fiscal do governo Lula com corte menor em emendas",
+      "url": "https://www.estadao.com.br/economia/congresso-deve-desidratar-pacote-de-ajuste-fiscal-com-corte-menor-em-emendas/",
+      "publicado_em": "2026-12-08T23:00+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo Lula propôs trava mais dura para gastos após cobrança do Congresso por sacrifício maior",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-propos-trava-mais-dura-para-gastos-apos-cobranca-do-congresso-por-sacrificio-maior.shtml",
+      "publicado_em": "2026-12-08T12:14-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261209-03",
+    "titulo": "Dólar fecha a R$ 5,72 e Bolsa cai com dúvida sobre o pacote fiscal",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Investidores acham o pacote insuficiente e pedem juro maior para financiar o governo. O dólar chegou a passar de R$ 5,80 no dia, e o Ibovespa caiu pelo sexto pregão seguido, o que encarece o crédito.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 15,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+      "publicado_em": "2026-12-08T20:29-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Mercado reage mal a pacote de Lula: Bolsa cai e dólar vai a R$ 5,72",
+      "url": "https://www.poder360.com.br/poder-economia/mercado-reage-mal-a-pacote-de-lula-bolsa-cai-e-dolar-vai-a-r-572/",
+      "publicado_em": "2026-12-08T20:29+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Taxas dos DIs fecham em alta com desconfiança do mercado sobre pacote fiscal",
+      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/",
+      "publicado_em": "2026-12-08T20:33+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Ibovespa recua mais de 1% diante de incertezas sobre o ajuste fiscal",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/08/ibovespa-recua-mais-de-1percent-diante-de-incertezas-sobre-o-ajuste-fiscal.ghtml",
+      "publicado_em": "2026-12-08T13:35+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Ativos locais seguem em tom negativo com desconfiança em torno de pacote fiscal",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/08/ativos-locais-seguem-em-tom-negativo-com-desconfianca-em-torno-de-pacote-fiscal.ghtml",
+      "publicado_em": "2026-12-08T15:53+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Mercado vê pacote insuficiente e teme continuidade com Trabuco",
+      "url": "https://www.estadao.com.br/economia/fernando-dantas/mercado-ve-pacote-insuficiente-e-teme-continuidade-com-trabuco/",
+      "publicado_em": "2026-12-08T22:42+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261209-04",
+    "titulo": "Mercado espera Copom mantendo a Selic em 13,75% nesta quarta",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Economistas preveem Selic parada, com a volta dos cortes ligada às contas do governo. Com a inflação acima da meta, o crédito segue caro para famílias e empresas.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal",
+      "url": "https://www.estadao.com.br/economia/reuniao-copom-selic-manutencao-questao-fiscal/",
+      "publicado_em": "2026-12-08T08:30+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?",
+      "url": "https://www.infomoney.com.br/economia/super-quarta-com-fed-subindo-juros-e-pib-em-queda-o-que-esperar-do-recado-do-copom/",
+      "publicado_em": "2026-12-08T08:00+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Sob 'efeito Trabuco', BC deve encerrar 2026 com Selic parada em 13,75% ao ano",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml",
+      "publicado_em": "2026-12-08T04:15-03:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "BC decide futuro da taxa de juros sob pressão da inflação e da piora das contas públicas",
+      "url": "https://www.gazetadopovo.com.br/economia/bc-futuro-juros-sob-pressao-inflacao-piora-contas-publicas/",
+      "publicado_em": "2026-12-08T12:18+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Indefinição da política fiscal do governo Lula 4 põe o Copom na retranca sobre a taxa de juro",
+      "url": "https://www.estadao.com.br/economia/fabio-alves/indefinicao-da-politica-fiscal-do-governo-lula-4-poe-o-copom-na-retranca-sobre-a-taxa-de-juro/",
+      "publicado_em": "2026-12-08T23:00+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261209-05",
+    "titulo": "Vendas do varejo sobem só 0,1% em outubro, e sete de oito atividades caem",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O IBGE mostra o terceiro mês seguido de vendas perto de zero, com só os supermercados avançando. O consumo fraco no fim do ano reforça a perda de ritmo que o PIB do terceiro trimestre já indicou.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Estadão",
+     "Gazeta do Povo",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Vendas no varejo ficam praticamente estáveis em outubro, apura IBGE",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/vendas-no-varejo-ficam-praticamente-estaveis-em-outubro-apura-ibge.ghtml",
+      "publicado_em": "2026-12-08T12:18+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Comércio fica quase estagnado em outubro e apenas supermercados avançam",
+      "url": "https://www.gazetadopovo.com.br/economia/comercio-quase-estagnado-outubro-apenas-supermercados-avancam/",
+      "publicado_em": "2026-12-08T17:45+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Supermercados sustentam alta de 0,1% do comércio varejista em outubro",
+      "url": "https://www.estadao.com.br/economia/ibge-supermercados-sustentam-alta-comercio-varejista-outubro-2026/",
+      "publicado_em": "2026-12-08T13:06+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Padrão de consumo se inverte para produtos básicos em outubro, aponta IBGE",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/padrao-de-consumo-se-inverte-para-produtos-basicos-em-outubro-aponta-ibge.ghtml",
+      "publicado_em": "2026-12-08T14:19+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261209-06",
+    "titulo": "Lula sanciona renegociação das dívidas rurais com vetos",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O presidente sancionou a lei com três vetos, entre eles o das dívidas comuns em CCB. Produtores e cooperativas ganham novas linhas para renegociar, o que alivia o atraso nas dívidas do campo.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Lula sanciona lei de renegociação de dívidas rurais com vetos",
+      "url": "https://www.estadao.com.br/economia/agronegocios/lula-sanciona-lei-renegociacao-dividas-rurais-vetos/",
+      "publicado_em": "2026-12-08T11:35+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Lula sanciona renegociação do agro com veto a dívida comum",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/lula-sanciona-renegociacao-do-agro-com-veto-a-divida-comum.shtml",
+      "publicado_em": "2026-12-08T10:50-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Lula sanciona, com 3 vetos, renegociação de dívidas rurais",
+      "url": "https://www.poder360.com.br/poder-governo/lula-sanciona-com-3-vetos-renegociacao-de-dividas-rurais/",
+      "publicado_em": "2026-12-08T07:48+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Governo amplia renegociação de dívida rural; entenda",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+      "publicado_em": "2026-12-08T09:11-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261209-07",
+    "titulo": "Governo do DF envia à Câmara Legislativa projetos para federalizar ou vender o BRB",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O governo do Distrito Federal pede autorização para passar o controle do banco a outro ente público ou a uma instituição estatal. Sem solução, a conta do resgate pode chegar à União e às contas públicas.",
+    "historia": "crise_do_brb",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Governo do DF propõe federalização ou privatização do BRB",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
+      "publicado_em": "2026-12-08T18:15-03:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Projeto de lei para vender BRB preserva natureza estatal do controle do banco",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/08/projeto-de-lei-para-vender-brb-preserva-natureza-estatal-do-controle-do-banco.ghtml",
+      "publicado_em": "2026-12-08T20:04+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo do DF pede aval para federalizar ou privatizar o BRB",
+      "url": "https://www.poder360.com.br/poder-economia/governo-do-df-pede-aval-para-federalizar-ou-privatizar-o-brb/",
+      "publicado_em": "2026-12-08T21:02+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Governo do Distrito Federal envia projeto para autorizar federalização ou privatização do BRB",
+      "url": "https://www.estadao.com.br/economia/governo-do-distrito-federal-envia-projeto-para-autorizar-federalizacao-ou-privatizacao-do-brb/",
+      "publicado_em": "2026-12-08T19:24+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Crise do BRB: governo do DF pedirá aval da Câmara Legislativa para federalizar ou privatizar o banco",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
+      "publicado_em": "2026-12-08T18:29+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261209-08",
+    "titulo": "Tesouro anuncia primeira emissão de títulos na China, de 5 bi de yuans",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "politica",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O Tesouro vai captar cerca de R$ 4,2 bi em títulos de 3 e 5 anos no mercado chinês, com oferta até 10 de dezembro. A nova fonte de dinheiro diversifica quem financia a dívida do governo, mas o valor é pequeno.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Poder360",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "'Panda Bonds': Brasil anuncia primeira emissão de títulos da dívida pública na China; entenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml",
+      "publicado_em": "2026-12-08T11:34+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+      "publicado_em": "2026-12-08T10:30-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Brasil estreia em panda bonds com emissão de 5 bi de yuans",
+      "url": "https://www.poder360.com.br/poder-china/brasil-estreia-em-panda-bonds-com-emissao-de-5-bi-de-yuans/",
+      "publicado_em": "2026-12-08T13:24+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Brasil anuncia emissão no mercado chinês com títulos de 3 a 5 anos",
+      "url": "https://www.estadao.com.br/economia/brasil-anuncia-emissao-mercado-chines-titulos/",
+      "publicado_em": "2026-12-08T12:05+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tesouro-do-brasil-vai-emitir-ate-r-42-bi-em-titulos-de-divida-na-china.shtml",
+      "publicado_em": "2026-12-08T06:36-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20261209-09",
+    "titulo": "Lula sanciona lei que libera até R$ 13,5 bi para empresas atingidas pelo tarifaço",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O crédito do Plano Brasil Soberano 3 dá fôlego de caixa a exportadoras que perderam vendas para os EUA com as tarifas americanas, o que ajuda a segurar produção e empregos.",
+    "historia": "tarifas_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Lula sanciona lei que amplia crédito do Plano Brasil Soberano 3",
+      "url": "https://www.poder360.com.br/poder-governo/lula-sanciona-lei-que-amplia-credito-do-plano-brasil-soberano-3/",
+      "publicado_em": "2026-12-08T09:40+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20261209-10",
+    "titulo": "Ministro espera reverter recomendação de sobretaxa dos EUA a açúcar e Embraer",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "politica",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Um ministro brasileiro diz esperar que os EUA recuem da sobretaxa a produtos como açúcar e aviões da Embraer. Se não recuarem, as exportações desses setores perdem mercado.",
+    "historia": "tarifas_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Estadão"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Tarifaço: Expectativa é reverter recomendação de sobretaxa a açúcar e Embraer, diz ministro",
+      "url": "https://www.estadao.com.br/economia/tarifaco-expectativa-e-reverter-recomendacao-de-sobretaxa-a-acucar-e-embraer-diz-ministro/",
+      "publicado_em": "2026-12-08T23:38+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E11",
+    "ordem": 11,
+    "evento": "ev-20261209-11",
+    "titulo": "Bolsas de Nova York sobem na véspera da decisão do Fed, que deve elevar juros",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O banco central dos Estados Unidos deve subir os juros nesta quarta, e juro maior lá fora atrai dinheiro para os EUA e pressiona o dólar e o juro aqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Nasdaq sobe 0,84%, e Wall Street fecha em alta com recuperação das big techs",
+      "url": "https://www.gazetadopovo.com.br/economia/nasdaq-sobe-084-e-wall-street-fecha-em-alta-com-recuperacao-das-big-techs/",
+      "publicado_em": "2026-12-08T22:16+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Bolsas de NY sobem com recuperação em ‘techs’, um dia antes da decisão do Fed",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/08/bolsas-de-ny-sobem-com-recuperacao-em-techs-um-dia-antes-da-decisao-do-fed.ghtml",
+      "publicado_em": "2026-12-08T21:16+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/08/na-vespera-do-fed-taxas-do-treasuries-tem-leve-alta-e-destoam-de-pares-em-meio-a-recuperacao-no-apetite-por-risco.ghtml",
+      "publicado_em": "2026-12-08T13:04+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E12",
+    "ordem": 12,
+    "evento": "ev-20261209-12",
+    "titulo": "IPC-S sobe 0,66% na primeira quadrissemana de dezembro e soma 4,74% em 12 meses",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A Fundação Getulio Vargas mostra preços ainda subindo em ritmo forte no fim do ano. Isso dificulta cortes da Selic e mantém o crédito caro.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Gazeta do Povo",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Inflação: IPC-S sobe 0,66% na primeira quadrissemana de dezembro",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/inflacao-ipc-s-sobe-066percent-na-primeira-quadrissemana-de-dezembro.ghtml",
+      "publicado_em": "2026-12-08T11:08+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E13",
+    "ordem": 13,
+    "evento": "ev-20261209-13",
+    "titulo": "União Europeia adia para quarta decisão sobre frango e mel do Brasil",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O comitê técnico europeu empurrou de novo a decisão sobre voltar a aceitar frango e mel brasileiros. Enquanto isso, as exportações desses produtos seguem travadas.",
+    "historia": "nova",
+    "tema_novo": "exportacao-de-frango",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Estadão",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "Reunião da UE sobre liberação de frango e mel do Brasil fica para quarta-feira, diz associação",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml",
+      "publicado_em": "2026-12-08T14:36+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "UE adia novamente decisão sobre reinclusão do Brasil para exportar frango e mel",
+      "url": "https://www.estadao.com.br/economia/agronegocios/ue-adia-novamente-decisao-sobre-reinclusao-do-brasil-para-exportar-frango-e-mel/",
+      "publicado_em": "2026-12-08T19:52+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Brasil cobra UE por análise técnica para relistagem do País para exportar frango e mel",
+      "url": "https://www.estadao.com.br/economia/agronegocios/brasil-cobra-ue-por-analise-tecnica-para-relistagem-do-pais-para-exportar-frango-e-mel/",
+      "publicado_em": "2026-12-08T12:15+00:00"
+     }
+    ]
+   }
+  ],
+  "datas": [
+   {
+    "data": "2026-12-08",
+    "tipo": "pmc",
+    "nome": "as vendas do varejo (IBGE)"
+   }
+  ],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 3.3,
+    "candidatos": [
+     "E1",
+     "E2",
+     "E8"
+    ],
+    "jornais": 8,
+    "fato_grande": false
+   },
+   {
+    "id": "juro_inflacao",
+    "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+    "pressao": "juro",
+    "pressoes": [
+     "juro",
+     "inflacao",
+     "parcelas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E12",
+     "E4"
+    ],
+    "jornais": 5,
+    "fato_grande": false
+   },
+   {
+    "id": "tarifas_eua",
+    "titulo": "Tarifas dos EUA sobre o Brasil e o comércio exterior",
+    "pressao": "ritmo",
+    "pressoes": [
+     "mercado",
+     "emprego",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E9",
+     "E10"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E3"
+    ],
+    "jornais": 8,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E6"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   },
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E5"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "crise_do_brb",
+    "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "mercado",
+     "parcelas"
+    ],
+    "nova": false,
+    "pontos": 0.7,
+    "candidatos": [
+     "E7"
+    ],
+    "jornais": 6,
+    "fato_grande": false
+   },
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E11"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "exportacao-de-frango",
+    "titulo": "União Europeia adia para quarta decisão sobre frango e mel do Brasil",
+    "candidatos": [
+     "E13"
+    ],
+    "dias": 2
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "juro_inflacao",
+   "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+   "pontos": 1.5,
+   "motivo": "Contas do governo: a meta, a PEC do ajuste e a dívida somou mais (3.3), mas saiu nos 2 últimos dias sem decisão ou dado grande hoje; vale a seguinte",
+   "calmo": false,
+   "nova": false,
+   "pulada": "contas_governo",
+   "segunda": "contas_governo",
+   "novidade": []
+  },
+  "final": "E12",
+  "mesma_historia": [
+   "E4"
+  ],
+  "segunda_historia": [
+   "E1",
+   "E2",
+   "E8"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Economistas preveem Selic parada em 13,75%",
+  "paragrafos": [
+   "Economistas esperam que o Copom mantenha hoje a Selic em 13,75%, sem alívio imediato para o custo do crédito. A FGV informou ontem que seu índice de preços ao consumidor, o IPC-S, subiu 0,66% na primeira quadrissemana de dezembro. Ele não substitui o IPCA usado na meta. O Copom já explicou que expectativas de inflação afastadas da meta exigem restrição monetária “maior e por mais tempo”, mantendo o crédito caro para conter preços. Na consulta do Estadão, 18 de 73 instituições preveem Selic parada durante todo 2027.",
+   "A Câmara acelerou ontem a tramitação do projeto que aumenta impostos sobre bancos e grandes empresas digitais. Os deputados devem votar o conteúdo hoje, próxima decisão para transformar a proposta de receita em lei. Na negociação da proposta de mudança da Constituição, governo e Congresso reduziram o corte de emendas de R$ 17 bilhões para R$ 11 bilhões, diminuindo a economia negociada para aliviar as contas.",
+   "Investidores levaram o dólar a R$ 5,72 ontem, diante de dúvidas sobre a aprovação do pacote fiscal. A cotação está 10,5% acima do fim de setembro, mantendo a pressão cambial.",
+   "Lula sancionou a lei, publicada ontem, que permite ampliar em até R$ 13,5 bilhões o limite de crédito a empresas afetadas pelas tarifas americanas. O efeito sobre produção e empregos depende de quanto desse limite chegar às empresas."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "Economistas esperam que o Copom mantenha hoje a Selic em 13,75%, sem alívio imediato para o custo do crédito. A FGV informou ontem que seu índice de preços ao consumidor, o IPC-S, subiu 0,66% na primeira quadrissemana de dezembro. Ele não substitui o IPCA usado na meta. O Copom já explicou que expectativas de inflação afastadas da meta exigem restrição monetária “maior e por mais tempo”, mantendo o crédito caro para conter preços. Na consulta do Estadão, 18 de 73 instituições preveem Selic parada durante todo 2027.",
+     "A Câmara acelerou ontem a tramitação do projeto que aumenta impostos sobre bancos e grandes empresas digitais. Os deputados devem votar o conteúdo hoje, próxima decisão para transformar a proposta de receita em lei. Na negociação da proposta de mudança da Constituição, governo e Congresso reduziram o corte de emendas de R$ 17 bilhões para R$ 11 bilhões, diminuindo a economia negociada para aliviar as contas.",
+     "Investidores levaram o dólar a R$ 5,72 ontem, diante de dúvidas sobre a aprovação do pacote fiscal. A cotação está 10,5% acima do fim de setembro, mantendo a pressão cambial.",
+     "Lula sancionou a lei, publicada ontem, que permite ampliar em até R$ 13,5 bilhões o limite de crédito a empresas afetadas pelas tarifas americanas. O efeito sobre produção e empregos depende de quanto desse limite chegar às empresas."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-09T04:01:38-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "4604d006ff0fbb32006006a37d27de8e025bd3738ca7144b97f17657568117ef",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 1.0750100000000002,
+     "turnos": 18,
+     "duracao_s": 102,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "14fcf883-3c7c-4f84-9835-f2f3c7baa976"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "08c34205589d60394726c08c7da8054078a86cb0a2c285011816f9f306b48b58",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.7774609999999998,
+     "turnos": 15,
+     "duracao_s": 132,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "215ae0ce-1348-41de-8673-8b3b0fa43f9d"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "11c2947024d22ea6f0f03d1f1beeb3d843b60fcba46e9461348c73ff2a9869fa",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.1876178,
+     "turnos": 11,
+     "duracao_s": 35,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "737b1c06-734b-4fc5-bf2d-59f9b4ec582b"
+    }
+   ],
+   "offline": false,
+   "historia": "juro_inflacao",
+   "segunda": "contas_governo",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "juro_inflacao",
+     "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+     "pontos": 1.5,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "contas_governo",
+     "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+     "pontos": 3.3,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "tarifas_eua",
+     "titulo": "Tarifas dos EUA sobre o Brasil e o comércio exterior",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "desconfianca_eleicao",
+     "titulo": "Desconfiança de quem investe depois da eleição",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Decisão tomada: a Lei 15.576, de 7/12/2026, sancionada por Lula e publicada no Diário Oficial em 8/12, permite ampliar em até R$ 13,5 bilhões o limite das linhas de crédito do Plano Brasil Soberano 3, somados ao que já foi transferido. O dinheiro é da União e pode ser combinado com recursos do BNDES. Segundo o Poder360, as tarifas extras dos EUA são de 25% e de 12,5%. Separado: o ministro Márcio Elias Rosa (MDIC) disse que o Brasil espera reverter a recomendação de sobretaxa a açúcar e Embraer. Isso é expectativa, não decisão dos EUA.",
+      "pressao": "Desconfiança de quem investe; Emprego; Ritmo da economia",
+      "efeito": "O crédito é socorro de caixa a exportadoras, um limite que pode ser usado, e não gasto já feito. Não achei no caderno o PIB nem o impacto fiscal em R$ para comparar o tamanho. Sobre as pressões: o desemprego está em 5,1%, o menor desde 2012, e a prévia do PIB caiu 0,9% no trimestre até setembro. A lei amortece a perda de exportadoras, mas não muda o ritmo geral. Pode pesar nas contas do governo se virar gasto. Sobre açúcar e Embraer, a fala do ministro não muda nada ainda.",
+      "quem_decide_e_quando": "Governo brasileiro tem até 30/12 para responder à recomendação dos EUA, e a audiência é no início de janeiro (segundo o ministro). A decisão final é do governo americano. Não achei a data.",
+      "o_que_mudaria": "Pesaria mais se os EUA confirmarem a sobretaxa a açúcar e Embraer, ou se o desemprego subir. Pesaria menos se a sobretaxa for revertida. Se a lei virar gasto grande, passa a pesar nas contas do governo.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Dado de mercado: em 8/12 o dólar fechou a R$ 5,7245 (+0,53%) depois de bater R$ 5,801, e o Ibovespa caiu 0,68%, para 167.726 pontos, o menor nível desde 25/11. Segundo a Agência Brasil (com Reuters), o mercado reagiu ao pacote fiscal de 7/12, com impacto estimado em cerca de R$ 100 bilhões em 2027, que ainda depende do Congresso e de uma PEC. Os investidores têm dúvidas sobre a aprovação. Não abri o pacote no documento do governo.",
+      "pressao": "Desconfiança de quem investe; Juro",
+      "efeito": "Mexe direto na desconfiança de quem investe, cuja medida é o dólar e o juro de 10 anos. O dólar subiu 10,5% desde o fim de setembro, de R$ 5,18 para R$ 5,72 no fechamento de 8/12. O dia em si foi uma alta de 0,53%, pequena perto da alta acumulada, então confirma a tendência sem ser um salto novo. A pressão já estava em piora.",
+      "quem_decide_e_quando": "Hoje, 9/12, o Copom decide a Selic (esperada em 13,75%) e o Fed decide os juros dos EUA (esperada alta de 0,25 ponto), segundo a Agência Brasil. A Câmara aprovou urgência de um projeto do pacote (o que taxa big techs), mas o Congresso decide o resto, sem data achada.",
+      "o_que_mudaria": "Pesaria menos se o Congresso aprovar as medidas sem desidratar e o dólar voltar abaixo de R$ 5,50. Pesaria mais se a Câmara cortar o pacote ou o Fed subir o juro e o dólar passar de R$ 5,80 no fechamento.",
+      "vezes": "",
+      "caderno": [
+       "c604",
+       "c605",
+       "c606"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que o IPC-S de ontem muda para a pergunta aberta: o Copom de hoje corta, mantém ou sobe a Selic?",
+      "resposta": "Pouco muda a decisão esperada e muito muda a fala. O IPC-S da FGV subiu 0,66% na 1ª quadrissemana de dezembro (4,74% em 12 meses, 0,24 ponto acima do teto de 4,5%), puxado por alimentação (de 1,70% para 2,25%). Das 73 instituições que o Estadão consultou, a maioria espera Selic parada em 13,75% hoje e 55 veem janela de corte em 2027. A ata de 10/11 já dizia que, com expectativas desancoradas, a restrição monetária precisa ser maior e por mais tempo.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "c7",
+       "c8"
+      ]
+     },
+     {
+      "pergunta": "Os choques que o Banco Central citou são de fora ou de dentro, e o BC reage a eles?",
+      "resposta": "A ata lista quatro choques de oferta: petróleo (guerra no Oriente Médio, de fora), El Niño (clima), fim da escala 6x1 (decisão daqui) e câmbio depreciado por incerteza política doméstica. A ata também diz que a demanda mais fraca sugere menos risco de eles virarem efeitos secundários, ou seja, o BC só reage se eles se espalharem. O Focus de 4/12 mostra que a expectativa ainda subiu: IPCA de 2027 de 5,00% (13/11) a 5,32%. Dólar +6,4% em 12 meses soma cerca de 0,6 ponto ao IPCA, pelo BC.",
+      "caderno": [
+       "c2",
+       "c9",
+       "c13"
+      ]
+     },
+     {
+      "pergunta": "Qual a régua da inflação agora, pela regra da meta?",
+      "resposta": "A meta é 3%, com margem até 4,5%, e só é descumprida após seis meses seguidos fora da faixa. O IPCA de 12 meses foi 4,58% em setembro e 4,63% em outubro: dois meses seguidos acima do teto, com o de novembro saindo em 11/12. O Copom projetou na ata 5,6% para 2026, 4,7% para 2027 e 3,5% no horizonte de 2028. O Focus vê 5,18% para 2026 e 5,32% para 2027.",
+      "caderno": [
+       "c3",
+       "c9",
+       "c12",
+       "c5"
+      ]
+     },
+     {
+      "pergunta": "Quando o BC parou de cortar antes, o que veio depois?",
+      "resposta": "Pela conta do site, nas pausas desde 2002 a Selic voltou a subir na maioria das vezes, com intervalos de 3 a 9 meses. Hoje a distância entre o que os bancos esperam e a meta é de 1,60 ponto, e em 3 meses a expectativa subiu 0,93 ponto. Não há caso idêntico, e o de hoje não terminou.",
+      "caderno": [
+       "c11"
+      ]
+     },
+     {
+      "pergunta": "O que a Câmara decidiu ontem e quanto isso rende?",
+      "resposta": "Aprovou por 318 a 153 a urgência do PL 6.155/2026, do líder do governo na Câmara, que sobe a CSLL dos bancos de 20% para 25% e cria Cide de 5% sobre serviços digitais de grandes empresas. O Executivo estima R$ 7 bi em 2027 e R$ 29,6 bi até 2030 só desse PL. Urgência não é aprovação: o mérito está marcado para hoje. A PEC tem estimativa do governo de R$ 78,4 bi em 2027, e o acordo reduz o corte de emendas de R$ 17 bi para R$ 11 bi, só nas de bancada.",
+      "caderno": [
+       "c14",
+       "c15",
+       "c16",
+       "c17"
+      ]
+     },
+     {
+      "pergunta": "A emissão em yuans do Tesouro muda a dívida?",
+      "resposta": "Pouco: até 5 bi de yuans, cerca de R$ 4,25 bi, em títulos de 3 e 5 anos, com liquidação em 17/12. Muda quem empresta, não o tamanho da dívida.",
+      "caderno": [
+       "c18"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Página oficial do valor da PEC (R$ 78,4 bi) e do total de R$ 100,4 bi",
+      "resposta": "A justificativa da PEC 26/2026 (Jaques Wagner e outros, Senado, 08/12) prevê economia de pelo menos R$ 78,4 bi por ano, com gatilho de despesa abaixo de 1,8% e corte de 30% nas emendas. O total de R$ 100,4 bi (R$ 22 bi de PLs e decreto) só aparece na imprensa: a página da Fazenda não abriu.",
+      "caderno": [
+       "c15"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Quanto rende cada medida do PL 6155 (CSLL dos bancos, Cide-Digital, IR mínimo rural, créditos de perdas), e de quem é a estimativa (procurado em: leitor no PL 6155 (camara.leg.br codteor=3211371: 'bilhões', 'estimativa', 'impacto'); ato 'PL 6155/2026'; buscas 'Agência Câmara urgência PL 6155/2026 CSLL 318 votos', 'CSLL bancos 25% Cide impacto de cada medida 2027 IOF', 'Fazenda ajuste R$ 100,4 bilhões 2027'; gov.br/fazenda @search (404)); Página do dono do corte de emendas de R$ 17 bi para R$ 11 bi (c17) e da votação de 318 a 153 (c16) (procurado em: busca 'PEC ajuste fiscal emendas de bancada R$ 11 bilhões relator Câmara 8 dezembro 2026'; busca 'Agência Câmara urgência PL 6155/2026 318 votos'; ficha do PL 6155 (andamento de 08/12: REQ 4638/2026, sem placar)); Comunicado do Tesouro sobre o panda bond (c18) e página da FGV do IPC-S (c5) (procura",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 1,
+     "nao_achou": 3,
+     "muda_o_argumento": "O valor da PEC (R$ 78,4 bi) vale por ano, pela justificativa, e a PEC é dos senadores Jaques Wagner e outros, não do Executivo. O texto oficial do PL 6155 não traz estimativa. Por isso os R$ 7 bi em 2027 continuam só como estimativa do Executivo relatada pelo Poder360, e o valor de cada medida segue sem fonte oficial."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "23696a6f021035b8d6c0019bfb1f64d2c36a5fecf418d72e63f952822fc02692",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 108,
+      "tokens_entrada": 46159,
+      "tokens_saida": 3361,
+      "tokens_raciocinio": 1886
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "d586c7ca725c2e2d045caab55c2d2b4b3d9c512d4720e4dcbe4ab207486e84ab",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 16,
+      "tokens_entrada": 7033,
+      "tokens_saida": 751,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "2b3451f185bd9506b816f3e04a3463e4fd822e271e0cd42fa4ea4794b3514cda",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 64,
+      "tokens_entrada": 48014,
+      "tokens_saida": 1877,
+      "tokens_raciocinio": 1552
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "2823dae72ab265ee8134c62d0aacb9653883ad7ab1da9cf0c7955a3b4ed3daa9",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 36,
+      "tokens_entrada": 47100,
+      "tokens_saida": 1622,
+      "tokens_raciocinio": 248
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "b704254d9f2aabe17aad981fb2913d6ff695a7033a4fdc9871513f6d4d645980",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 15,
+      "tokens_entrada": 6993,
+      "tokens_saida": 683,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "d0d2b4739856730d2f8b8a01adf39161149aed1a9f269fc7553c22b5137acd52",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 16,
+      "tokens_entrada": 48317,
+      "tokens_saida": 353,
+      "tokens_raciocinio": 228
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "2746da070b802b30",
+      "artigo": {
+       "titulo": "Economistas preveem Selic parada em 13,75%",
+       "pergunta_semana": "",
+       "texto": "Economistas esperam que o Copom mantenha hoje a Selic em 13,75%, sem alívio imediato para o custo do crédito [c1, c605]. A FGV informou ontem que seu índice de preços ao consumidor, o IPC-S, subiu 0,66% na primeira quadrissemana de dezembro [c5]. Ele não substitui o IPCA usado na meta [c6]. O Copom já explicou que expectativas de inflação afastadas da meta exigem restrição monetária “maior e por mais tempo”, mantendo o crédito caro para conter preços [c1]. Na consulta do Estadão, 18 de 73 instituições preveem Selic parada durante todo 2027 [c7].\n\nA Câmara aprovou ontem a urgência do projeto que aumenta impostos sobre bancos e grandes empresas digitais, não os impostos em si [c14, c16]. Os deputados devem votar o conteúdo hoje, próxima decisão para transformar a proposta de receita em lei [c16]. Na negociação da proposta de mudança da Constituição, governo e Congresso reduziram o corte de emendas de R$ 17 bilhões para R$ 11 bilhões, diminuindo a economia negociada para aliviar as contas [c17].\n\nInvestidores levaram o dólar a R$ 5,72 ontem, alta de 0,53%, diante de dúvidas sobre a aprovação do pacote fiscal [c604, c605]. O movimento diário é pequeno perto dos 10,5% acumulados desde o fim de setembro, mas amplia a pressão cambial [c604, c606].\n\nLula sancionou a lei, publicada ontem, que permite ampliar em até R$ 13,5 bilhões o limite de crédito a empresas afetadas pelas tarifas americanas [c601, c602]. É autorização para financiar o caixa das exportadoras, não dinheiro já desembolsado [c601, c602]. O efeito sobre produção e empregos depende de quanto desse limite chegar às empresas [c601, c602].",
+       "argumento": "A previsão de Selic mantida preserva o aperto no crédito, enquanto o ajuste avança na tramitação com cortes menores e o dólar continua pressionado.",
+       "porque": "Segundo o Copom, expectativas de inflação afastadas da meta exigem restrição monetária maior e por mais tempo.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 2,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 4,
+         "lente": "tamanho"
+        },
+        {
+         "item": 3,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [
+        "bloco 3: número ou data que nenhuma linha do caderno que confere, das metas ou dos dados do site sustenta: 0,53 | trecho: Investidores levaram o dólar a R$ 5,72 ontem, alta de 0,53%, diante de dúvidas sobre a aprovação do pacote fiscal. O mov"
+       ],
+       "diagnosticos": [
+        "voz: 2 frases dizem o que o fato não é (\", não ...\"); diga o alcance afirmando, na própria frase, e corte a negação que a leitora não precisaria: A Câmara aprovou ontem a urgência do projeto que aumenta impostos sobre bancos e grandes empresas digitais, nã | É autorização para financiar o caixa das exportadoras, não dinheiro já desembolsado.",
+        "voz: o jornal dentro da frase (Estadão); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "o texto tem 247 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O quadro é de pressão, não de alívio: a maioria das instituições consultadas não é citada como prevendo Selic parada em 2027, mas 18 de 73 esperam isso. A Câmara só aprovou a urgência dos novos impostos, ainda falta votar o conteúdo; na negociação constitucional, o corte de emendas caiu de R$ 17 bilhões para R$ 11 bilhões, reduzindo a economia prevista. O dólar subiu em meio à incerteza fiscal. Já a lei sancionada abre espaço para até R$ 13,5 bilhões em crédito às empresas afetadas pelas tarifas americanas, mas não significa que o dinheiro já foi liberado.",
+        "por_que": "A inflação e as expectativas afastadas da meta sustentam a justificativa para juros altos por mais tempo, o que mantém caro o crédito. Ao mesmo tempo, a incerteza sobre medidas fiscais pressionou o dólar, enquanto a redução do corte de emendas diminuiu a economia negociada. A linha de crédito é uma autorização, não um desembolso automático.",
+        "consequencia": "Para empresas, o texto aponta continuidade do crédito caro e incerteza sobre o ajuste das contas; a alta do dólar acrescenta pressão cambial. As empresas afetadas pelas tarifas podem ter acesso a financiamento, mas o efeito sobre produção e empregos depende de quanto do limite chegar a elas. Entre as mudanças relatadas, a principal para o custo do crédito é a expectativa de juros elevados; no fiscal, pesam a votação ainda pendente dos impostos e o corte menor de emendas.",
+        "limite": "O texto não informa o resultado da decisão do Copom nem da votação do conteúdo do projeto, que ainda ocorreriam naquele dia. Também não quantifica o impacto da alta cambial ou da menor economia sobre preços e contas, nem diz quanto do crédito autorizado será efetivamente concedido."
+       },
+       "dificuldades": [],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Qual foi a decisão do Copom e como ela se compara às expectativas citadas?",
+         "trecho_que_a_provocou": "“Economistas esperam que o Copom mantenha hoje a Selic em 13,75%”",
+         "por_que_importa_para_entender_a_resposta": "A manutenção é a previsão central do título, mas o texto não traz o resultado da decisão."
+        },
+        {
+         "pergunta": "O que a proposta de mudança da Constituição altera, além do corte de emendas?",
+         "trecho_que_a_provocou": "“Na negociação da proposta de mudança da Constituição, governo e Congresso reduziram o corte de emendas...”",
+         "por_que_importa_para_entender_a_resposta": "Sem identificar a proposta e seu conteúdo, não fica claro como o corte se encaixa na mudança constitucional nem como a redução afeta o conjunto das contas."
+        },
+        {
+         "pergunta": "Quais dúvidas sobre a aprovação do pacote fiscal levaram investidores a elevar o dólar?",
+         "trecho_que_a_provocou": "“diante de dúvidas sobre a aprovação do pacote fiscal”",
+         "por_que_importa_para_entender_a_resposta": "O texto atribui a alta a dúvidas, mas não mostra quais são nem como se relacionam com a pressão cambial."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Economistas preveem Selic parada em 13,75%",
+         "como_li": "Como uma previsão de manutenção da taxa pelo Copom naquele dia; o texto também cita que 18 de 73 instituições a esperam parada durante todo 2027, mas esse dado não representa a previsão de todas as instituições."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Segundo e quarto parágrafos",
+         "trecho": "“não os impostos em si”; “É autorização para financiar o caixa das exportadoras, não dinheiro já desembolsado”.",
+         "problema": "Os limites são necessários, mas aparecem como negações adicionais, em vez de integrarem afirmativamente a descrição do estágio de cada medida.",
+         "efeito_para_a_leitora": "A leitura recebe duas ressalvas que podem ser incorporadas às ações, preservando a distinção entre tramitação, autorização e execução.",
+         "evidencias": [
+          "c16: a Câmara aprovou a urgência; a votação do conteúdo estava prevista para 9/12.",
+          "c601: a lei permite ampliar em até R$ 13,5 bilhões o limite das linhas de financiamento."
+         ],
+         "correcao_necessaria": "Dizer que a Câmara acelerou a tramitação do projeto cujo conteúdo deve votar hoje. No crédito, concentrar a explicação na autorização para ampliar o limite e na consequência já apresentada: o efeito depende de quanto chegar às empresas. Cortar as duas negações sem apagar esses limites."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "C1"
+      ],
+      "pronta": false,
+      "concentrada": false
+     },
+     {
+      "sha": "8aecd61c532def43",
+      "artigo": {
+       "titulo": "Economistas preveem Selic parada em 13,75%",
+       "pergunta_semana": "",
+       "texto": "Economistas esperam que o Copom mantenha hoje a Selic em 13,75%, sem alívio imediato para o custo do crédito [c1, c605]. A FGV informou ontem que seu índice de preços ao consumidor, o IPC-S, subiu 0,66% na primeira quadrissemana de dezembro [c5]. Ele não substitui o IPCA usado na meta [c6]. O Copom já explicou que expectativas de inflação afastadas da meta exigem restrição monetária “maior e por mais tempo”, mantendo o crédito caro para conter preços [c1]. Na consulta do Estadão, 18 de 73 instituições preveem Selic parada durante todo 2027 [c7].\n\nA Câmara acelerou ontem a tramitação do projeto que aumenta impostos sobre bancos e grandes empresas digitais [c14, c16]. Os deputados devem votar o conteúdo hoje, próxima decisão para transformar a proposta de receita em lei [c16]. Na negociação da proposta de mudança da Constituição, governo e Congresso reduziram o corte de emendas de R$ 17 bilhões para R$ 11 bilhões, diminuindo a economia negociada para aliviar as contas [c17].\n\nInvestidores levaram o dólar a R$ 5,72 ontem, diante de dúvidas sobre a aprovação do pacote fiscal [c604, c605]. A cotação está 10,5% acima do fim de setembro, mantendo a pressão cambial [c606].\n\nLula sancionou a lei, publicada ontem, que permite ampliar em até R$ 13,5 bilhões o limite de crédito a empresas afetadas pelas tarifas americanas [c601, c602]. O efeito sobre produção e empregos depende de quanto desse limite chegar às empresas [c601, c602].",
+       "argumento": "A expectativa de Selic parada mantém o crédito sob pressão, enquanto o avanço legislativo do ajuste e a autorização de crédito às exportadoras ainda dependem de aprovação ou execução.",
+       "porque": "O Copom afirma que expectativas de inflação afastadas da meta exigem restrição monetária maior e por mais tempo.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 2,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 4,
+         "lente": "tamanho"
+        },
+        {
+         "item": 3,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (Estadão); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "o texto tem 221 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O quadro é de cautela: economistas esperam que a Selic fique em 13,75%, e o texto diz que 18 de 73 instituições a projetam nesse nível durante todo 2027. Ao mesmo tempo, há dúvidas sobre a aprovação do pacote fiscal, o dólar subiu e a negociação reduziu a economia prevista com o corte de emendas. Em outro sentido, foi sancionada uma lei que permite ampliar crédito a empresas afetadas pelas tarifas americanas. O assunto que mais pesa no conjunto é a manutenção de juros altos, ligada à inflação, com a incerteza fiscal e o câmbio reforçando o quadro.",
+        "por_que": "Segundo o texto, expectativas de inflação afastadas da meta levam o Copom a defender uma política monetária mais restritiva por mais tempo; o IPC-S subiu 0,66% na primeira quadrissemana de dezembro, embora não substitua o IPCA da meta. A expectativa de juros altos se combina com a incerteza sobre o pacote fiscal, a alta do dólar e a redução da economia negociada com o corte de emendas.",
+        "consequencia": "A consequência imediata indicada é que não há alívio para o custo do crédito. A lei abre espaço para até R$ 13,5 bilhões em crédito a empresas afetadas pelas tarifas, mas seu efeito sobre produção e empregos depende de quanto desse limite chegar às empresas.",
+        "limite": "A manutenção da Selic é uma previsão, não uma decisão já confirmada no texto. Também não se informa se o pacote fiscal será aprovado, nem quanto do limite de crédito será efetivamente usado; por isso, o efeito sobre as empresas, a produção e os empregos permanece incerto."
+       },
+       "dificuldades": [],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Por que a redução do corte de emendas de R$ 17 bilhões para R$ 11 bilhões diminui a economia negociada para aliviar as contas, e como isso afeta a avaliação do pacote fiscal?",
+         "trecho_que_a_provocou": "“governo e Congresso reduziram o corte de emendas de R$ 17 bilhões para R$ 11 bilhões, diminuindo a economia negociada para aliviar as contas.”",
+         "por_que_importa_para_entender_a_resposta": "O texto afirma a consequência da mudança, mas não explica o caminho entre o corte menor e o alívio das contas, que é relevante para entender a incerteza fiscal mencionada."
+        },
+        {
+         "pergunta": "O que falta para o pacote fiscal ser aprovado e como sua aprovação ou rejeição se refletiria nas contas públicas?",
+         "trecho_que_a_provocou": "“dúvidas sobre a aprovação do pacote fiscal” e “próxima decisão para transformar a proposta de receita em lei.”",
+         "por_que_importa_para_entender_a_resposta": "O texto relaciona a dúvida à alta do dólar, mas não esclarece o que está em disputa nem como o pacote afetaria as contas."
+        }
+       ],
+       "titulos_ambiguos": []
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O texto descreve afirmativamente a tramitação acelerada e a votação do conteúdo prevista para hoje. No crédito, informa a autorização para ampliar o limite e preserva a condição de que o efeito depende de quanto chegar às empresas. As duas negações foram retiradas sem perda dos limites."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Segundo e quarto parágrafos",
+      "trecho": "“não os impostos em si”; “É autorização para financiar o caixa das exportadoras, não dinheiro já desembolsado”.",
+      "problema": "Os limites são necessários, mas aparecem como negações adicionais, em vez de integrarem afirmativamente a descrição do estágio de cada medida.",
+      "efeito_para_a_leitora": "A leitura recebe duas ressalvas que podem ser incorporadas às ações, preservando a distinção entre tramitação, autorização e execução.",
+      "evidencias": [
+       "c16: a Câmara aprovou a urgência; a votação do conteúdo estava prevista para 9/12.",
+       "c601: a lei permite ampliar em até R$ 13,5 bilhões o limite das linhas de financiamento."
+      ],
+      "correcao_necessaria": "Dizer que a Câmara acelerou a tramitação do projeto cujo conteúdo deve votar hoje. No crédito, concentrar a explicação na autorização para ampliar o limite e na consequência já apresentada: o efeito depende de quanto chegar às empresas. Cortar as duas negações sem apagar esses limites.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O texto descreve afirmativamente a tramitação acelerada e a votação do conteúdo prevista para hoje. No crédito, informa a autorização para ampliar o limite e preserva a condição de que o efeito depende de quanto chegar às empresas. As duas negações foram retiradas sem perda dos limites."
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "As notícias de ontem abriram espaço para juros menores?",
+     "resposta_central": "A previsão continua sendo de Selic mantida hoje, com instituições divididas sobre cortes em 2027; o ajuste avançou na Câmara, mas a negociação reduziu a economia com emendas.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "Quem decide o juro e quanto tempo a pausa pode durar?",
+       "por_que_e_necessaria": "Separa a decisão de hoje das previsões e mostra que o crédito pode continuar caro por mais tempo.",
+       "resposta_que_o_texto_da": "O Copom decide hoje; 18 das 73 instituições consultadas pelo Estadão esperam Selic parada durante todo 2027.",
+       "evidencias": [
+        "c1",
+        "c7",
+        "c605"
+       ]
+      },
+      {
+       "pergunta": "O IPC-S mudou a inflação usada na meta?",
+       "por_que_e_necessaria": "Evita tratar o indicador divulgado ontem como atualização do IPCA.",
+       "resposta_que_o_texto_da": "A FGV mediu alta de 0,66%, mas o IPC-S não substitui o IPCA na regra da meta.",
+       "evidencias": [
+        "c5",
+        "c6"
+       ]
+      },
+      {
+       "pergunta": "O avanço do ajuste já aprovou impostos e cortes?",
+       "por_que_e_necessaria": "Distingue tramitação mais rápida de melhora efetiva nas contas.",
+       "resposta_que_o_texto_da": "A Câmara aprovou a urgência, com votação do conteúdo prevista para hoje; o acordo sobre emendas reduziu o corte negociado.",
+       "evidencias": [
+        "c14",
+        "c16",
+        "c17"
+       ]
+      },
+      {
+       "pergunta": "Qual o tamanho da reação do dólar?",
+       "por_que_e_necessaria": "Permite pesar a oscilação diária contra a pressão acumulada.",
+       "resposta_que_o_texto_da": "A alta de 0,53% foi pequena diante dos 10,5% acumulados desde o fim de setembro.",
+       "evidencias": [
+        "c604",
+        "c605",
+        "c606"
+       ]
+      },
+      {
+       "pergunta": "O crédito às exportadoras já chegou às empresas?",
+       "por_que_e_necessaria": "Evita confundir autorização legal com desembolso e efeito sobre empregos.",
+       "resposta_que_o_texto_da": "A lei permite ampliar o limite; o efeito depende de quanto chegar às empresas.",
+       "evidencias": [
+        "c601",
+        "c602"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "A manutenção da Selic é previsão, não decisão tomada; o IPC-S divulgado ontem não é o índice usado na meta.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto cada novo imposto arrecadará?",
+       "motivo": "O documento do projeto não apresenta estimativas; a decomposição não é necessária para explicar o avanço processual."
+      },
+      {
+       "pergunta": "A emissão em yuans muda o financiamento da dívida?",
+       "motivo": "É uma notícia secundária diante da votação e da redução negociada dos cortes; falta comparação compatível para dimensioná-la."
+      },
+      {
+       "pergunta": "Os EUA vão retirar as novas sobretaxas propostas?",
+       "motivo": "Há expectativa do ministro, sem decisão americana; a sanção do crédito é a mudança concreta selecionada."
+      },
+      {
+       "pergunta": "O que aconteceu depois de outras pausas da Selic?",
+       "motivo": "A comparação histórica exigiria uma explicação longa e não é necessária para pesar as notícias deste dia comum."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "A tramitação acelerada e a autorização para ampliar o limite agora descrevem afirmativamente o estágio das medidas. Foram retiradas as duas negações, preservando a votação prevista e a dependência de recursos chegarem às empresas."
+      },
+      {
+       "id": "C1",
+       "resposta": "corrigido",
+       "explicacao": "Retirei a alta diária de 0,53% e a comparação que dependia dela. Mantive o fechamento sustentado por c604 e a alta acumulada de 10,5% calculada em c606."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Banco Central (Copom)",
+     "afirmacao": "A ata do Copom diz que, com expectativas desancoradas, exige-se restrição monetária maior e por mais tempo.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas_detalhes?nro_reuniao=282",
+      "data": "2026-11-10",
+      "trecho": "em um ambiente de expectativas desancoradas, como é o caso do atual, exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Banco Central (Copom)",
+     "afirmacao": "A ata lista quatro choques de oferta e diz que a demanda fraca reduz o risco de efeitos secundários.",
+     "numeros": [
+      "quatro choques de oferta"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas_detalhes?nro_reuniao=282",
+      "data": "2026-11-10",
+      "trecho": "sugere a possibilidade de redução do risco de transmissão desses choques para efeitos secundários, que poderiam se propagar e gerar pressões inflacionárias mais persistentes."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Banco Central (Copom)",
+     "afirmacao": "Projeções de inflação do Copom: 5,6% (2026), 4,7% (2027) e 3,5% (2º tri de 2028).",
+     "numeros": [
+      "5,6%",
+      "4,7%",
+      "3,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas_detalhes?nro_reuniao=282",
+      "data": "2026-11-10",
+      "trecho": "são, respectivamente, 5,6%, 4,7%, e 3,5%."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "Banco Central (Copom)",
+     "afirmacao": "O comunicado de 4/11 mantém a Selic em 13,75% e a vê compatível com a convergência da inflação à meta.",
+     "numeros": [
+      "13,75"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados_detalhes?nro_reuniao=282",
+      "data": "2026-11-04",
+      "trecho": "O Copom decidiu manter a taxa Selic em 13,75% a.a., e entende que essa decisão é compatível com a estratégia de convergência da inflação para o redor da meta ao longo do horizonte relevante."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Fundação Getulio Vargas",
+     "afirmacao": "IPC-S da 1ª quadrissemana de dezembro: 0,66%, 4,74% em 12 meses; alimentação foi de 1,70% para 2,25%.",
+     "numeros": [
+      "0,66%",
+      "4,74%",
+      "1,70%",
+      "2,25%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/08/inflacao-ipc-s-sobe-066percent-na-primeira-quadrissemana-de-dezembro.ghtml",
+      "data": "2026-12-08",
+      "trecho": "O IPC-S da primeira quadrissemana de dezembro aumentou 0,66%, e acumula alta de 4,74% em 12 meses, informou hoje a Fundação Getulio Vargas (FGV)."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O IPC-S de 12 meses está 0,24 ponto acima do teto da meta (4,5%). IPC-S não é o IPCA que a regra mede.",
+     "numeros": [
+      "0,24"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"4.74-4.5\"",
+     "saida": "4.74-4.5 = 0,2400 (com 3 casas: 0,240; com 2 casas: 0,24; com 1 casa: 0,2)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "4.74-4.5 = 0,2400 (com 3 casas: 0,240; com 2 casas: 0,24; com 1 casa: 0,2)\n"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "documento",
+     "dono": "Estadão (consulta a instituições)",
+     "afirmacao": "Das 73 instituições consultadas, 55 veem janela de corte em 2027 e 18 veem Selic parada o ano todo.",
+     "numeros": [
+      "73",
+      "55",
+      "18"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/reuniao-copom-selic-manutencao-questao-fiscal/",
+      "data": "2026-12-08",
+      "trecho": "Entre as 73 instituições consultadas, 55 veem janela para redução do juro em algum momento do ano que vem, enquanto 18 trabalham com cenário de Selic parada em 13,75% ao longo de todo o próximo ano."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "documento",
+     "dono": "Santander Brasil",
+     "afirmacao": "O Santander prevê Selic parada até meados de 2027 e retomada em junho, segundo o Estadão.",
+     "numeros": [
+      "13,75%",
+      "junho"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/reuniao-copom-selic-manutencao-questao-fiscal/",
+      "data": "2026-12-08",
+      "trecho": "Caruso estima a Selic parada em 13,75% até a metade do ano que vem, com projeção de retomada do ciclo de calibração no encontro de junho do Copom."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Focus: IPCA 2027 foi de 5,00 (13/11) a 5,32 (4/12); IPCA 2026 em 5,18; Selic 2027 em 13,00; PIB 2027 em 0,71.",
+     "numeros": [
+      "5,32",
+      "5,18",
+      "13,00",
+      "0,71"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-11-09",
+     "saida": "2026-12-04: IPCA 2027: 5,32 | 2026-12-04: IPCA 2026: 5,18 | 2026-12-04: Selic 2027: 13,00 | 2026-12-04: PIB Total 2027: 0,71 | 2026-11-13: IPCA 2027: 5,00",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-11-13: Câmbio 2026: 5,40\n2026-11-13: Câmbio 2027: 5,45\n2026-11-13: Câmbio 2028: 5,48\n2026-11-13: Câmbio 2029: 5,50\n2026-11-13: Câmbio 2030: 5,55\n2026-11-13: IPCA 2026: 5,11\n2026-11-13: IPCA 2027: 5,00\n2026-11-13: IPCA 2028: 4,00\n2026-11-13: IPCA 2029: 4,00\n2026-11-13: IPCA 2030: 3,94\n2026-11-13: IPCA 12m: 5,15\n2026-11-13: PIB Total 2026: 1,72\n2026-11-13: PIB Total 2027: 1,02\n2026-11-13: PIB Total 2028: 1,80\n2026-11-13: PIB Total 2029: 2,00\n2026-11-13: PIB Total 2030: 2,00\n2026-11-13: Selic 2026: 13,75\n2026-11-13: Selic 2027: 12,75\n2026-11-13: Selic 2028: 11,00\n2026-11-13: Selic 2029: 10,50\n2026-11-13: Selic 2030: 10,00\n2026-11-19: Câmbio 2026: 5,55\n2026-11-19: Câmbio 2027: 5,50\n2026-11-19: Câmbio 2028: 5,50\n2026-11-19: Câmbio 2029: 5,55\n2026-11-19: Câmbio 2030: 5,60\n2026-11-19: IPCA 2026: 5,15\n2026-11-19: IPCA 2027: 5,12\n2026-11-19: IPCA 2028: 4,00\n2026-11-19: IPCA 2029: 4,00\n2026-11-19: IPCA 2030: 3,95\n2026-11-19: IPCA 12m: 5,41\n2026-11-19: PIB Total 2026: 1,70\n2026-11-19: PIB Total 2027: 1,00\n2026-11-19: PIB Total 2028: 1,71\n2026-11-19: PIB Total 2029: 2,00\n2026-11-19: PIB Total 2030: 2,00\n2026-11-19: Selic 2026: 13,75\n2026-11-19: Selic 2027: 13,00\n2026-11-19: Selic 2028: 11,00\n2026-11-19: Selic 2029: 10,50\n2026-11-19: Selic 2030: 10,25\n2026-11-27: Câmbio 2026: 5,60\n2026-11-27: Câmbio 2027: 5,50\n2026-11-27: Câmbio 2028: 5,51\n2026-11-27: Câmbio 2029: 5,55\n2026-11-27: Câmbio 2030: 5,60\n2026-11-27: IPCA 2026: 5,17\n2026-11-27: IPCA 2027: 5,19\n2026-11-27: IPCA 2028: 4,00\n2026-11-27: IPCA 2029: 4,00\n2026-11-27: IPCA 2030: 3,92\n2026-11-27: IPCA 12m: 5,42\n2026-11-27: PIB Total 2026: 1,70\n2026-11-27: PIB Total 2027: 0,90\n2026-11-27: PIB Total 2028: 1,70\n2026-11-27: PIB Total 2029: 2,00\n2026-11-27: PIB Total 2030: 2,00\n2026-11-27: Selic 2026: 13,75\n2026-11-27: Selic 2027: 13,00\n2026-11-27: Selic 2028: 11,25\n2026-11-27: Selic 2029: 10,75\n2026-11-27: Selic 2030: 10,25\n2026-12-04: Câmbio 2026: 5,60\n2026-12-04: Câmbio 2027: 5,50\n2026-12-04: Câmbio 2028: 5,59\n2026-12-04: Câmbio 2029: 5,60\n2026-12-04: Câmbio 2030: 5,60\n2026-12-04: IPCA 2026: 5,18\n2026-12-04: IPCA 2027: 5,32\n2026-12-04: IPCA 2028: 4,02\n2026-12-04: IPCA 2029: 4,00\n2026-12-04: IPCA 2030: 4,00\n2026-12-04: IPCA 12m: 5,52\n2026-12-04: PIB Total 2026: 1,70\n2026-12-04: PIB Total 2027: 0,71\n2026-12-04: PIB Total 2028: 1,60\n2026-12-04: PIB Total 2029: 2,00\n2026-12-04: PIB Total 2030: 2,00\n2026-12-04: Selic 2026: 13,75\n2026-12-04: Selic 2027: 13,00\n2026-12-04: Selic 2028: 11,00\n2026-12-04: Selic 2029: 10,50\n2026-12-04: Selic 2030: 10,00\n"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Pausa atual: distância entre expectativa e meta 1,60 ponto; expectativa +0,93 ponto em 3 meses.",
+     "numeros": [
+      "1,60",
+      "0,93"
+     ],
+     "comando": ".venv/bin/python src/conta.py pausas",
+     "saida": "último corte em 2026-09 (Selic 13,75%): expectativa 4,60% (meta 3,00%, distância 1,60), IPCA 12 meses 4,58%, juro real 8,7%; expectativa 1 mês depois +0,36 ponto, 3 meses depois +0,93 ponto; ainda parada (3 mês(es) com dado depois do corte).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Cada vez que o Banco Central cortou a Selic e a deixou parada pelo menos nos 2 meses seguintes (ou até o último mês da série). 'Expectativa' é a inflação que os bancos esperam para os 12 meses seguintes (Focus), no fim do mês; 'meta' é o centro da meta de inflação desses mesmos 12 meses (a média das metas de cada ano, pelo número de meses); a distância é expectativa menos meta.\núltimo corte em 2002-03 (Selic 18,50%): expectativa 4,81% (meta 3,62%, distância 1,18), IPCA 12 meses 7,75%, juro real 13,1%; expectativa 1 mês depois -0,24 ponto, 3 meses depois -0,28 ponto; depois: corte 4 meses depois do último corte; o ciclo foi até 2002-07 e levou a Selic a 18,00% (-0,50 ponto(s)).\núltimo corte em 2002-07 (Selic 18,00%): expectativa 4,73% (meta 3,79%, distância 0,94), IPCA 12 meses 7,51%, juro real 12,7%; expectativa 1 mês depois +0,51 ponto, 3 meses depois +3,71 ponto; depois: alta 3 meses depois do último corte; o ciclo foi até 2003-02 e levou a Selic a 26,50% (+8,50 ponto(s)).\núltimo corte em 2003-12 (Selic 16,50%): expectativa 5,95% (meta 5,50%, distância 0,45), IPCA 12 meses 9,30%, juro real 10,0%; expectativa 1 mês depois -0,10 ponto, 3 meses depois -0,47 ponto; depois: corte 3 meses depois do último corte; o ciclo foi até 2004-04 e levou a Selic a 16,00% (-0,50 ponto(s)).\núltimo corte em 2004-04 (Selic 16,00%): expectativa 5,54% (meta 5,17%, distância 0,37), IPCA 12 meses 5,26%, juro real 9,9%; expectativa 1 mês depois +0,28 ponto, 3 meses depois +0,56 ponto; depois: alta 5 meses depois do último corte; o ciclo foi até 2005-05 e levou a Selic a 19,75% (+3,75 ponto(s)).\núltimo corte em 2007-09 (Selic 11,25%): expectativa 3,84% (meta 4,50%, distância -0,66), IPCA 12 meses 4,15%, juro real 7,1%; expectativa 1 mês depois -0,01 ponto, 3 meses depois +0,44 ponto; depois: alta 7 meses depois do último corte; o ciclo foi até 2008-09 e levou a Selic a 13,75% (+2,50 ponto(s)).\núltimo corte em 2009-07 (Selic 8,75%): expectativa 4,08% (meta 4,50%, distância -0,42), IPCA 12 meses 4,50%, juro real 4,5%; expectativa 1 mês depois -0,01 ponto, 3 meses depois +0,21 ponto; depois: alta 9 meses depois do último corte; o ciclo foi até 2011-07 e levou a Selic a 12,50% (+3,75 ponto(s)).\núltimo corte em 2012-10 (Selic 7,25%): expectativa 5,37% (meta 4,50%, distância 0,87), IPCA 12 meses 5,45%, juro real 1,8%; expectativa 1 mês depois +0,02 ponto, 3 meses depois +0,10 ponto; depois: alta 6 meses depois do último corte; o ciclo foi até 2015-07 e levou a Selic a 14,25% (+7,00 ponto(s)).\núltimo corte em 2018-03 (Selic 6,50%): expectativa 3,95% (meta 4,44%, distância -0,49), IPCA 12 meses 2,68%, juro real 2,5%; expectativa 1 mês depois +0,16 ponto, 3 meses depois +0,07 ponto; depois: corte 17 meses depois do último corte; o ciclo foi até 2020-08 e levou a Selic a 2,00% (-4,50 ponto(s)).\núltimo corte em 2020-08 (Selic 2,00%): expectativa 3,03% (meta 3,83%, distância -0,80), IPCA 12 meses 2,44%, juro real -1,0%; expectativa 1 mês depois +0,20 ponto, 3 meses depois +0,81 ponto; depois: alta 7 meses depois do último corte; o ciclo foi até 2022-08 e levou a Selic a 13,75% (+11,75 ponto(s)).\núltimo corte em 2024-05 (Selic 10,50%): expectativa 3,64% (meta 3,00%, distância 0,64), IPCA 12 meses 3,93%, juro real 6,6%; expectativa 1 mês depois -0,03 ponto, 3 meses depois +0,23 ponto; depois: alta 4 meses depois do último corte; o ciclo foi até 2025-06 e levou a Selic a 15,00% (+4,50 ponto(s)).\núltimo corte em 2026-09 (Selic 13,75%): expectativa 4,60% (meta 3,00%, distância 1,60), IPCA 12 meses 4,58%, juro real 8,7%; expectativa 1 mês depois +0,36 ponto, 3 meses depois +0,93 ponto; ainda parada (3 mês(es) com dado depois do corte).\n"
+     }
+    },
+    {
+     "id": "c12",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "IPCA de 12 meses: 4,58% em setembro e 4,63% em outubro, dois meses seguidos acima do teto.",
+     "numeros": [
+      "4,58",
+      "4,63"
+     ],
+     "comando": ".venv/bin/python src/conta.py valores ipca_12m --de 2026-06",
+     "saida": "2026-09: 4,58 | 2026-10: 4,63",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "ipca_12m (%):\n2026-06: 4,64\n2026-07: 4,44\n2026-08: 4,22\n2026-09: 4,58\n2026-10: 4,63\n"
+     }
+    },
+    {
+     "id": "c13",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Dólar +6,4% em 12 meses sobe o IPCA cerca de 0,6 ponto (BC, força média).",
+     "numeros": [
+      "6,4%",
+      "0,6 ponto"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz dolar",
+     "saida": "Uma alta de 6,4%, se não voltar, sobe o IPCA em cerca de 0,6 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 0,60 mais caros",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "O dólar foi de R$ 5,4249 em 8/12/2025 para R$ 5,7726 em 8/12/2026: alta de 6,4% em 12 meses.\nPelas contas do Banco Central (repasse de 0,10 para o IPCA em quatro trimestres, Relatório de Política Monetária de março de 2026), cada 10% de alta do dólar sobe o IPCA em cerca de 1 ponto em um ano. Uma alta de 6,4%, se não voltar, sobe o IPCA em cerca de 0,6 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 0,60 mais caros do que ficariam sem essa mudança do dólar.\nForça: média. É a estimativa do próprio Banco Central, uma média de muitos anos; o repasse muda com o momento da economia e com quanto a mudança do dólar parece durar. Pesa mais nos importados e no combustível.\n"
+     }
+    },
+    {
+     "id": "c14",
+     "tipo": "documento",
+     "dono": "Dep. Paulo Pimenta (PT/RS), líder do governo na Câmara, autor do PL 6155/2026",
+     "afirmacao": "O PL 6155/2026, apresentado em 07/12/2026 por Paulo Pimenta, líder do governo, cria a Cide-Digital de 5% sobre a receita bruta de grandes empresas digitais e eleva de 20% para 25% a CSLL dos bancos. O texto e a justificativa não trazem estimativa de arrecadação.",
+     "numeros": [
+      "5%",
+      "20%",
+      "25%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371",
+      "data": "2026-12-07",
+      "trecho": "Além disso, o Projeto eleva de 20% para 25% a alíquota da CSLL dos bancos de qualquer espécie, setor de rentabilidade elevada e persistente"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     },
+     "fonte_anterior": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-congresso/governo-apresenta-pl-que-taxa-big-techs-e-eleva-tributo-dos-bancos/",
+      "data": "2026-12-07",
+      "trecho": "Segundo estimativas do Executivo, o projeto terá impacto de R$ 7 bilhões em 2027 e poderá alcançar R$ 29,6 bilhões até 2030.",
+      "afirmacao": "O PL 6.155/2026 é do líder do governo na Câmara; sobe a CSLL dos bancos de 20% para 25%; o Executivo estima R$ 7 bi em 2027 e R$ 29,6 bi até 2030.",
+      "numeros": [
+       "R$ 7 bilhões",
+       "R$ 29,6 bilhões",
+       "20%",
+       "25%"
+      ]
+     }
+    },
+    {
+     "id": "c15",
+     "tipo": "documento",
+     "dono": "Senadores Jaques Wagner (PT/BA) e outros, autores da PEC 26/2026 (Senado)",
+     "afirmacao": "A justificativa da PEC 26/2026, apresentada no Senado em 08/12/2026, prevê economia de despesas de pelo menos R$ 78,4 bilhões por ano. Se a dívida crescer, o gatilho limita o crescimento real da despesa a menos de 1,8% e corta em 30% as emendas, o custeio administrativo e os fundos partidário e eleitoral.",
+     "numeros": [
+      "R$ 78,4 bilhões",
+      "1,8%",
+      "30%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Senado Federal",
+      "url": "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/bb67ec5a-5da8-4d0b-8089-faa7d8b5b24d",
+      "data": "2026-12-08",
+      "trecho": "A previsão é de uma economia de despesas de pelo menos R$ 78,4 bilhões por ano."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     },
+     "fonte_anterior": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-congresso/governo-apresenta-pl-que-taxa-big-techs-e-eleva-tributo-dos-bancos/",
+      "data": "2026-12-07",
+      "trecho": "O impacto estimado das novas medidas é de R$ 100,4 bilhões em 2027, sendo R$ 78,4 bilhões associados à PEC (Proposta de Emenda à Constituição) e R$ 22 bilhões a projetos de lei e decreto.",
+      "afirmacao": "O governo estima R$ 100,4 bi em 2027 nas novas medidas (R$ 78,4 bi da PEC, R$ 22 bi de PLs e decreto).",
+      "numeros": [
+       "R$ 100,4 bilhões",
+       "R$ 78,4 bilhões",
+       "R$ 22 bilhões"
+      ]
+     }
+    },
+    {
+     "id": "c16",
+     "tipo": "documento",
+     "dono": "Câmara dos Deputados",
+     "afirmacao": "A Câmara aprovou a urgência do PL 6155/2026 por 318 a 153; votação do mérito prevista para quarta (9).",
+     "numeros": [
+      "318",
+      "153"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
+      "data": "2026-12-08",
+      "trecho": "A Câmara dos Deputados aprovou no início da noite desta terça-feira, 8, por 318 votos a 153, a urgência para o projeto de lei que traz medidas arrecadatórias (PL 6155/2026) e integra o pacote fiscal proposto pelo governo."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c17",
+     "tipo": "documento",
+     "dono": "Congresso e governo (acordo relatado pela Folha)",
+     "afirmacao": "O corte em emendas cai de R$ 17 bi para R$ 11 bi e só atinge emendas de bancada.",
+     "numeros": [
+      "R$ 17 bi",
+      "R$ 11 bi"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-fecha-acordo-com-governo-para-reduzir-corte-em-emendas-de-r-17-bi-para-r-11-bi.shtml",
+      "data": "2026-12-08",
+      "trecho": "Redução das emendas incidirá apenas sobre as de bancadas regionais e preservará verbas individuais e de comissão"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c18",
+     "tipo": "documento",
+     "dono": "Tesouro Nacional",
+     "afirmacao": "O Tesouro fará a 1ª oferta em yuans: até 5 bi de iuanes (cerca de R$ 4,25 bi), vencimentos de 3 e 5 anos, liquidação em 17/12.",
+     "numeros": [
+      "5 bilhões de iuanes",
+      "R$ 4,25 bilhões",
+      "17 de dezembro"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+      "data": "2026-12-08",
+      "trecho": "poderá alcançar $5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Presidência da República / Congresso Nacional (Lei 15.576/2026)",
+     "afirmacao": "A Lei 15.576, de 7/12/2026, permite ampliar em até R$ 13,5 bilhões o limite das linhas de financiamento do Plano Brasil Soberano 3.",
+     "numeros": [
+      "R$ 13.500.000.000,00",
+      "15.576",
+      "7 de dezembro de 2026"
+     ],
+     "comando": ".venv/bin/python src/fontes.py abre \"https://normas.leg.br/api/public/normas?urn=urn:lex:br:federal:lei:2026-12-07;15576&tipo_documento=maior-detalhe\" --procura \"bilh\"",
+     "saida": "O limite de que trata o § 1º deste artigo poderá ser ampliado em até R$ 13.500.000.000,00 (treze bilhões e quinhentos milhões de reais) para as linhas de financiamento de que trata o caput",
+     "fonte": {
+      "quem": "Congresso Nacional, portal de normas",
+      "url": "https://normas.leg.br/api/public/normas?urn=urn:lex:br:federal:lei:2026-12-07;15576&tipo_documento=maior-detalhe",
+      "data": "2026-12-07",
+      "trecho": "O limite de que trata o § 1º deste artigo poderá ser ampliado em até R$ 13.500.000.000,00 (treze bilhões e quinhentos milhões de reais) para as linhas de financiamento de que trata o caput"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Presidente Lula (sanção); Poder360 relata",
+     "afirmacao": "Segundo o Poder360, Lula sancionou a lei, publicada no Diário Oficial em 8/12, para socorrer empresas afetadas pelas tarifas dos EUA (25% e 12,5% extras).",
+     "numeros": [
+      "R$ 13,5 bilhões",
+      "25%",
+      "12,5%"
+     ],
+     "comando": ".venv/bin/python src/fontes.py abre \"https://www.poder360.com.br/poder-governo/lula-sanciona-lei-que-amplia-credito-do-plano-brasil-soberano-3/\"",
+     "saida": "O presidente Luiz Inácio Lula da Silva (PT) sancionou a lei que libera até R$ 13,5 bilhões para linhas de crédito do Plano Brasil Soberano 3 .",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-governo/lula-sanciona-lei-que-amplia-credito-do-plano-brasil-soberano-3/",
+      "data": "2026-12-08",
+      "trecho": "O presidente Luiz Inácio Lula da Silva (PT) sancionou a lei que libera até R$ 13,5 bilhões para linhas de crédito do Plano Brasil Soberano 3 ."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Ministro Márcio Elias Rosa (MDIC)",
+     "afirmacao": "O ministro do MDIC disse que o País espera reverter as recomendações de tarifas sobre açúcar e Embraer; a resposta aos EUA vai até 30/12 e a audiência é em janeiro.",
+     "numeros": [
+      "30 de dezembro"
+     ],
+     "comando": ".venv/bin/python src/fontes.py abre \"https://www.estadao.com.br/economia/tarifaco-expectativa-e-reverter-recomendacao-de-sobretaxa-a-acucar-e-embraer-diz-ministro/\"",
+     "saida": "o ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, disse nesta terça-feira, 8, que o País espera reverter as recomendações de tarifas sobre a cana-de-açúcar e a Embraer",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/tarifaco-expectativa-e-reverter-recomendacao-de-sobretaxa-a-acucar-e-embraer-diz-ministro/",
+      "data": "2026-12-08",
+      "trecho": "o ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, disse nesta terça-feira, 8, que o País espera reverter as recomendações de tarifas sobre a cana-de-açúcar e a Embraer nas negociações com os Estados Unidos"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "B3 / mercado (relato da Agência Brasil com Reuters)",
+     "afirmacao": "Em 8/12 o dólar fechou a R$ 5,7245 após superar R$ 5,80, e o Ibovespa caiu 0,68%, para 167.726 pontos, o menor nível desde 25/11, com dúvida sobre o pacote fiscal.",
+     "numeros": [
+      "R$ 5,7245",
+      "R$ 5,80",
+      "0,68%",
+      "167.726,17"
+     ],
+     "comando": ".venv/bin/python src/fontes.py abre \"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal\"",
+     "saida": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão.",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+      "data": "2026-12-08",
+      "trecho": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "documento",
+     "dono": "Governo federal (pacote); Fed e Copom (decisões)",
+     "afirmacao": "O pacote, de impacto estimado em cerca de R$ 100 bilhões em 2027, depende do Congresso e de uma PEC; em 9/12 o Fed e o Copom decidem juros (esperados: Fed +0,25 ponto, Selic mantida em 13,75%).",
+     "numeros": [
+      "R$ 100 bilhões",
+      "13,75%",
+      "0,25 ponto"
+     ],
+     "comando": ".venv/bin/python src/fontes.py abre \"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal\"",
+     "saida": "têm impacto estimado em aproximadamente R$ 100 bilhões em 2027 e ainda dependem de aprovação do Congresso Nacional.",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+      "data": "2026-12-08",
+      "trecho": "têm impacto estimado em aproximadamente R$ 100 bilhões em 2027 e ainda dependem de aprovação do Congresso Nacional."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O dólar de R$ 5,7245 está 10,5% acima do de fim de setembro (R$ 5,18, dos dados do site).",
+     "numeros": [
+      "10,5"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"(5.7245/5.18-1)*100\"",
+     "saida": "(5.7245/5.18-1)*100 = 10,5116 (com 3 casas: 10,512; com 2 casas: 10,51; com 1 casa: 10,5)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "(5.7245/5.18-1)*100 = 10,5116 (com 3 casas: 10,512; com 2 casas: 10,51; com 1 casa: 10,5)\n"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: o jornal dentro da frase (Estadão); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+      "o texto tem 221 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "juro_inflacao",
+     "lente": "quem_decide"
+    },
+    {
+     "historia": "contas_governo",
+     "lente": "quem_decide"
+    },
+    {
+     "historia": "desconfianca_eleicao",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "tarifas_eua",
+     "lente": "o_que_mudaria"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-08",
+     "titulo": "Governo propõe reinvestir parte da economia do ajuste"
+    },
+    {
+     "data": "2026-12-06",
+     "titulo": "Dólar e juro longo devolvem parte do alívio com Trabuco"
+    },
+    {
+     "data": "2026-11-27",
+     "titulo": "Prévia sugere alívio além dos combustíveis, sem garantir juro menor"
+    }
+   ],
+   "titulo": "Economistas preveem Selic parada em 13,75%",
+   "texto": "Economistas esperam que o Copom mantenha hoje a Selic em 13,75%, sem alívio imediato para o custo do crédito [c1, c605]. A FGV informou ontem que seu índice de preços ao consumidor, o IPC-S, subiu 0,66% na primeira quadrissemana de dezembro [c5]. Ele não substitui o IPCA usado na meta [c6]. O Copom já explicou que expectativas de inflação afastadas da meta exigem restrição monetária “maior e por mais tempo”, mantendo o crédito caro para conter preços [c1]. Na consulta do Estadão, 18 de 73 instituições preveem Selic parada durante todo 2027 [c7].\n\nA Câmara acelerou ontem a tramitação do projeto que aumenta impostos sobre bancos e grandes empresas digitais [c14, c16]. Os deputados devem votar o conteúdo hoje, próxima decisão para transformar a proposta de receita em lei [c16]. Na negociação da proposta de mudança da Constituição, governo e Congresso reduziram o corte de emendas de R$ 17 bilhões para R$ 11 bilhões, diminuindo a economia negociada para aliviar as contas [c17].\n\nInvestidores levaram o dólar a R$ 5,72 ontem, diante de dúvidas sobre a aprovação do pacote fiscal [c604, c605]. A cotação está 10,5% acima do fim de setembro, mantendo a pressão cambial [c606].\n\nLula sancionou a lei, publicada ontem, que permite ampliar em até R$ 13,5 bilhões o limite de crédito a empresas afetadas pelas tarifas americanas [c601, c602]. O efeito sobre produção e empregos depende de quanto desse limite chegar às empresas [c601, c602].",
+   "argumento": "A expectativa de Selic parada mantém o crédito sob pressão, enquanto o avanço legislativo do ajuste e a autorização de crédito às exportadoras ainda dependem de aprovação ou execução.",
+   "porque": "O Copom afirma que expectativas de inflação afastadas da meta exigem restrição monetária maior e por mais tempo.",
+   "pressao": "juro",
+   "duracao_s": 492
+  },
+  "termina_em": "juro",
+  "pergunta": "juro-alto"
+ }
+}
