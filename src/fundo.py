@@ -1780,11 +1780,21 @@ def avisar(msgs: list[str], arq: Path | None = None, log=print) -> None:
 
 
 def garantir(log=print) -> int:
-    """O guarda, no fim de --hoje: todo fato do dia publicado tem o texto na página. O que faltar vira aviso ao Pedro,
-    com o comando que refaz. Devolve quantos faltam."""
+    """O guarda, no fim de --hoje: o fato do dia de hoje tem o texto na página. Se faltar, vira aviso ao Pedro, com o
+    comando que refaz, e a rodada sai com erro. Devolve 1 se o de hoje falta, 0 se não.
+
+    Dia antigo sem texto não derruba a rodada nem avisa de novo: a rodada de hoje não o conserta, e o aviso já saiu no
+    dia dele. Em 12/2026, o dia 1º (o login do Claude tinha expirado; a rodada ficou sem leitura e sem pauta) fez dez
+    rodadas boas saírem com erro e virarem pedido ao Pedro. O --confere segue listando todos."""
     faltam = faltando()
+    hoje = dt.date.today().isoformat()
+    antigos = [d for d, _, _ in faltam if d < hoje]
+    if antigos:
+        log(f"texto do dia: {len(antigos)} dia(s) antigo(s) sem texto ({', '.join(antigos)}); veja src/fundo.py --confere")
+    faltam = [f for f in faltam if f[0] >= hoje]
     if not faltam:
-        log("texto do dia: todo fato do dia tem texto")
+        if not antigos:
+            log("texto do dia: todo fato do dia tem texto")
         return 0
     msgs = [f"O fato do dia de {dt.date.fromisoformat(d):%d/%m/%Y} está no site sem o texto completo ({motivo}). "
             f"Para refazer: .venv/bin/python src/fundo.py {arq.relative_to(ROOT)} --grava" for d, arq, motivo in faltam]
