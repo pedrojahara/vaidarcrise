@@ -1,0 +1,4606 @@
+{
+ "id": "2026-12-14T0400",
+ "gerado_em": "2026-12-14T04:00:06-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-14T04:00:29-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 1.7,
+     "numeroRespondentes": 114
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 0.7061,
+     "numeroRespondentes": 113
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 2.0,
+     "numeroRespondentes": 77
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 75
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 5.1822,
+     "numeroRespondentes": 143
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 5.316,
+     "numeroRespondentes": 142
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 4.0216,
+     "numeroRespondentes": 128
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 120
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 4.0,
+     "numeroRespondentes": 115
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 13.75,
+     "numeroRespondentes": 142
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 13.0,
+     "numeroRespondentes": 140
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 110
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 108
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2026",
+     "Mediana": 5.6,
+     "numeroRespondentes": 117
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2027",
+     "Mediana": 5.5,
+     "numeroRespondentes": 117
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2028",
+     "Mediana": 5.59,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2029",
+     "Mediana": 5.6,
+     "numeroRespondentes": 89
+    },
+    {
+     "Data": "2026-12-04",
+     "DataReferencia": "2030",
+     "Mediana": 5.6,
+     "numeroRespondentes": 88
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-04",
+    "Mediana": 5.5246,
+    "numeroRespondentes": 133
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-14T07:00:06+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Valor": 22,
+    "g1": 5,
+    "Poder360": 18,
+    "Folha": 14,
+    "InfoMoney": 19,
+    "Gazeta do Povo": 3,
+    "Estadão": 5,
+    "Agência Brasil": 2
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 3
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 31
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 14
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 44
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 13
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 12
+    },
+    "GDELT": {
+     "http": 200,
+     "erro": "The specified phrase is too short.\n"
+    }
+   },
+   "n_itens": 88
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-13"
+  ],
+  "no_acervo": 88,
+  "na_cesta": 88,
+  "coletas_24h": 24
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "b32cbb7670b7f9c12728faf3bb54d1dac9d6d8ae74800cbc2727ee912bd860d2",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.160458,
+   "turnos": 2,
+   "duracao_s": 33,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "172c3b75-96cd-47e5-9432-7abac0b8ce32"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n015",
+      "n031"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Dino vota no STF para manter o início da escala 5x2 na quarta",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.6,
+     "origem": "politica",
+     "decisor": "tribunal",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fim_da_escala_6x1",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Com a redução da jornada começando na quarta, as empresas passam a pagar mais por hora trabalhada, e o varejo e os serviços sentem o custo logo no Natal."
+    },
+    {
+     "noticia_ids": [
+      "n041"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Irã diz que minas atingiram cinco navios-tanque em Ormuz, e EUA negam",
+     "estagio": "rumor",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 2,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Se o Irã estiver certo, o transporte de petróleo pelo estreito fica mais arriscado, e o combustível sobe aqui, o que pesa nos custos das empresas e na renda das famílias."
+    },
+    {
+     "noticia_ids": [
+      "n037",
+      "n014"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "OAB pede ao STF que suspenda regras do ajuste das contas",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.3,
+     "origem": "politica",
+     "decisor": "tribunal",
+     "instrumento": "regra_fiscal",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Ordem dos Advogados questiona as regras de precatórios e benefícios da emenda. Se o Supremo suspender, o ajuste das contas perde parte da economia prevista."
+    },
+    {
+     "noticia_ids": [
+      "n029"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Mendonça valida acordo que dá verba extra à Defensoria fora do arcabouço",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "tribunal",
+     "instrumento": "regra_fiscal",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O ministro do STF aceitou que a Defensoria Pública da União receba dinheiro além do limite do arcabouço, e o valor é pequeno. Pesa mais por abrir caminho para outros órgãos pedirem o mesmo."
+    },
+    {
+     "noticia_ids": [
+      "n007"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Empresas têm R$ 550 bi em dívidas a vencer até 2028, com crédito mais caro",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Com juro alto e os bancos mais cautelosos, as empresas vão refinanciar essas dívidas a um custo maior em 2027 e 2028, e sobra menos dinheiro para investir e contratar."
+    },
+    {
+     "noticia_ids": [
+      "n035"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Indicadores de outubro apontam início negativo do 4º trimestre, após PIB cair 0,4%",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 2,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O PIB do terceiro trimestre caiu 0,4%, e indústria e serviços seguiram em queda em outubro. Se o quarto trimestre também fechar negativo, o país entra em recessão técnica."
+    },
+    {
+     "noticia_ids": [
+      "n059"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Bancos estrangeiros voltam a comprar ativos brasileiros, ainda com cautela",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A volta tímida de dinheiro de fora ajuda o dólar e o juro que o governo paga a ficarem mais calmos. O movimento ainda é pequeno e os bancos seguem divididos."
+    },
+    {
+     "noticia_ids": [
+      "n057"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Semana de leilões de infraestrutura prevê R$ 22,6 bi em investimentos",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "investimento-em-infraestrutura",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Se os leilões forem concluídos, as empresas vencedoras investem R$ 22,6 bilhões em obras e serviços, o que sustenta emprego e atividade nos próximos anos."
+    },
+    {
+     "noticia_ids": [
+      "n016",
+      "n034"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "China habilita mais sete frigoríficos brasileiros a exportar carnes",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "exportacao-de-carnes",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A China autorizou três unidades de carne bovina, três de aves e uma de suína, e o Brasil passa a vender mais carne ao maior comprador, o que traz receita ao campo e às exportações."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261214-01",
+  "ev-20261214-02",
+  "ev-20261214-03",
+  "ev-20261214-04",
+  "ev-20261214-05",
+  "ev-20261214-06",
+  "ev-20261214-07",
+  "ev-20261214-08",
+  "ev-20261214-09"
+ ],
+ "eventos_descartados": [],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.038595922433982,
+     "ref": "2026-10",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.22606708330511885
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-14",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": 0.3600000000000003,
+     "ref": "2026-11",
+     "nivel": 4.82,
+     "antes": 4.46,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.053126004545759505
+    }
+   ],
+   "ruim": -0.7113597669769809,
+   "cenario_ruim": -2.000626350855672,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.43474147930363527,
+    "ref": "2026-10"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.7060999999999998,
+    "ref": "2026-12-04",
+    "ano": 1.7,
+    "ano_seguinte": 0.7061
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.794770129429551,
+    "ref": "2026-12-14",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5246,
+    "focus_data": "2026-12-04"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.15000000000000036,
+    "ref": "2026-12-11",
+    "nivel": 7.58,
+    "mediana": 7.43,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 12.74401979653561,
+    "ref": "2026-12-11",
+    "nivel": 5.7407
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.409999999999997,
+    "ref": "2026-10",
+    "nivel": 83.7
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": 4.955150476757897,
+    "ref": "2026-10",
+    "nivel": 224.9099476289
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.7,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 82.55,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.1500000000000057,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.7,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.7407,
+       "dia": "2026-12-11",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 10.805072477754841,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.58,
+       "dia": "2026-12-11",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.03000000000000025,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.58,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 84,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5246,
+       "dia": "2026-12-04",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9252000000000002,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5246,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 72,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-14",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.794770129429551,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.94936,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 109.95302,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.43474147930364637,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "atividade": {
+    "saldo": 0.7,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261214-01",
+     "ev-20261214-06",
+     "ev-20261214-08"
+    ]
+   },
+   "externo": {
+    "saldo": -0.9,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261214-09",
+     "ev-20261214-02"
+    ]
+   },
+   "contas": {
+    "saldo": 0.65,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261214-04",
+     "ev-20261214-03"
+    ]
+   },
+   "credito": {
+    "saldo": 0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261214-05"
+    ]
+   },
+   "mercado": {
+    "saldo": -0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261214-07"
+    ]
+   }
+  },
+  "saldo": 0.44999999999999996,
+  "sentido": "igual",
+  "n": 9
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,0% em um ano (prévia do PIB, de agosto a outubro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,7% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,8% em um ano até novembro (IPCA). Um ano antes, a alta era de 4,5%: os preços sobem mais rápido.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,6% ao ano acima da inflação para pegar dinheiro até 2035 (11/12). É 0,2 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,74 em 11/12, 12,7% mais caro que em meados de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,7% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 5,0% mais caros em 6 meses até outubro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-13T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "sigla que a leitora não conhece (OAB): escreva o nome por extenso, se ele explica: OAB pede ao STF que suspenda regras do ajuste das contas",
+   "título com 82 caracteres: Indicadores de outubro apontam início negativo do 4º trimest"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "2026-12-13:E1",
+    "ordem": 1,
+    "evento": null,
+    "titulo": "Congresso promulga a PEC do ajuste, com gatilhos que limitam o gasto",
+    "estagio": "decidido",
+    "tamanho": 2,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A emenda trava o gasto quando a dívida cresce em relação ao PIB, o que ajuda as contas nos próximos anos. O corte de 20% nos benefícios tributários pode ser a parte de maior efeito, conforme a velocidade de aplicação.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 6,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": "mesmo fato do evento ev-20261212-01",
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Congresso Nacional promulga novas regras para conter gastos e taxar empresas",
+      "url": "https://www.gazetadopovo.com.br/economia/congresso-nacional-promulga-novas-regras-para-conter-gastos-e-taxar-empresas/",
+      "publicado_em": "2026-12-12T18:05+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+      "publicado_em": "2026-12-12T10:00-03:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Ajuste fiscal: entenda as mudanças e o redesenho no tabuleiro político",
+      "url": "https://www.gazetadopovo.com.br/economia/ajuste-fiscal-entenda-as-mudancas-e-o-impacto-no-tabuleiro-politico/",
+      "publicado_em": "2026-12-12T14:05+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml",
+      "publicado_em": "2026-12-12T20:30-03:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E2",
+    "ordem": 2,
+    "evento": null,
+    "titulo": "Taxação das big techs aprovada pelo Congresso pode encarecer delivery",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A nova taxa traz receita para o governo, mas compras em marketplaces, pedidos de comida e corridas por aplicativo podem ficar mais caros para o consumidor.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "Valor"
+    ],
+    "descartado": "mesmo fato do evento ev-20261212-02",
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Taxação das big techs pode encarecer delivery e não alcança assinatura de serviços de IA e nuvem",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/12/taxao-das-big-techs-pode-encarecer-delivery-e-no-alcana-assinatura-de-servios-de-ia-e-nuvem.ghtml",
+      "publicado_em": "2026-12-12T15:30+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Taxação das big techs pode encarecer delivery e não alcança assinatura de serviços de IA e nuvem",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/taxacao-das-big-techs-pode-encarecer-delivery-e-nao-alcanca-assinatura-de-servicos-de-ia-e-nuvem.shtml",
+      "publicado_em": "2026-12-12T12:00-03:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E3",
+    "ordem": 3,
+    "evento": "ev-20261213-01",
+    "titulo": "AGU pede ao STF que mantenha a data de início da escala 5x2",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A Advocacia-Geral da União defende no Supremo a data prevista, contra a ação da Confederação Nacional da Indústria. Se o STF mantiver, as empresas arcam já com o custo da jornada menor.",
+    "historia": "fim_da_escala_6x1",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Gazeta do Povo",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml",
+      "publicado_em": "2026-12-13T00:45+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "AGU pede que STF rejeite ação da CNI contra nova escala de trabalho 5×2",
+      "url": "https://www.gazetadopovo.com.br/economia/agu-pede-que-stf-rejeite-acao-da-cni-contra-nova-escala-de-trabalho-5x2/",
+      "publicado_em": "2026-12-12T21:55+00:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E4",
+    "ordem": 4,
+    "evento": "ev-20261213-02",
+    "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos",
+    "estagio": "rumor",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O Ministério do Desenvolvimento deve tratar do tema na próxima semana. Se a sobretaxa vier, os carros importados ficam mais caros e a venda de veículos pode perder fôlego.",
+    "historia": "nova",
+    "tema_novo": "sobretaxa-veiculos-importados",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/12/governo-planeja-sobretaxa-de-25-pontos-percentuais-a-importadores-de-veculos-e-preocupa-montadoras.ghtml",
+      "publicado_em": "2026-12-12T13:18+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/governo-planeja-sobretaxa-de-25-a-importadores-de-veiculos-e-preocupa-montadoras.shtml",
+      "publicado_em": "2026-12-12T04:00-03:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E5",
+    "ordem": 5,
+    "evento": "ev-20261213-03",
+    "titulo": "Mercado reduz de novo a previsão do PIB de 2027, a mais fraca do governo Lula",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Depois de um PIB do terceiro trimestre abaixo do esperado, os analistas cortaram as projeções para 2027. Crescimento menor deixa o país mais perto de dois trimestres seguidos de queda.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "PIB de 2027 deve ser o mais fraco de Lula desde a crise financeira internacional",
+      "url": "https://www.infomoney.com.br/politica/pib-de-2027-deve-ser-o-mais-fraco-de-lula-desde-a-crise-financeira-internacional/",
+      "publicado_em": "2026-12-12T16:54+00:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E6",
+    "ordem": 6,
+    "evento": "ev-20261213-04",
+    "titulo": "Economistas veem inflação pressionada no início de 2027",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Economistas ouvidos pelo Valor dizem que vários choques de preços de novembro devem continuar no começo de 2027. Com preços altos, o Banco Central tem menos espaço para baixar a Selic.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Inflação deve se manter pressionada em 2027, avaliam economistas",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/12/inflao-acelera-em-novembro-e-deve-se-manter-pressionada-em-2027-avaliam-economistas.ghtml",
+      "publicado_em": "2026-12-12T13:46+00:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E7",
+    "ordem": 7,
+    "evento": "ev-20261213-05",
+    "titulo": "Senado se declara instituição científica e abre caminho a gasto fora do arcabouço",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O presidente do Senado editou um ato que classifica a Casa como instituição científica pública. Isso permite despesas que ficam fora do limite do arcabouço fiscal, e abre um precedente para a regra.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.ghtml",
+      "publicado_em": "2026-12-12T21:36+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
+      "publicado_em": "2026-12-12T17:00-03:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-13:E8",
+    "ordem": 8,
+    "evento": "ev-20261213-06",
+    "titulo": "Atraso acima de 90 dias nos FIDCs chega a 5,91% da carteira em outubro",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Nos fundos de recebíveis, os créditos com mais de 90 dias de atraso passaram de 5,28% para 5,91% da carteira em um ano. Mais atraso nas dívidas faz os financiadores emprestarem menos e mais caro.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "FIDCs crescem, mas atraso acima de 90 dias avança quase duas vezes mais",
+      "url": "https://www.infomoney.com.br/onde-investir/fidcs-crescem-mas-atraso-acima-de-90-dias-avanca-quase-duas-vezes-mais/",
+      "publicado_em": "2026-12-12T13:36+00:00"
+     }
+    ],
+    "dia": "2026-12-12",
+    "herdado": true
+   },
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261214-01",
+    "titulo": "Dino vota no STF para manter o início da escala 5x2 na quarta",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Com a redução da jornada começando na quarta, as empresas passam a pagar mais por hora trabalhada, e o varejo e os serviços sentem o custo logo no Natal.",
+    "historia": "fim_da_escala_6x1",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Dino se antecipa a julgamento no STF e vota para não adiar o fim da escala 6x1",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
+      "publicado_em": "2026-12-13T20:55+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Flávio Dino antecipa voto e defende manter início da escala 5x2 na quarta (16)",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+      "publicado_em": "2026-12-13T17:56-03:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261214-02",
+    "titulo": "Irã diz que minas atingiram cinco navios-tanque em Ormuz, e EUA negam",
+    "estagio": "rumor",
+    "tamanho": 2,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Se o Irã estiver certo, o transporte de petróleo pelo estreito fica mais arriscado, e o combustível sobe aqui, o que pesa nos custos das empresas e na renda das famílias.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Irã diz que minas atingiram cinco navios-tanque no Estreito de Ormuz; EUA negam",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/13/ira-relata-que-cinco-petroleiros-atingiram-minas-navais-no-estreito-de-ormuz.ghtml",
+      "publicado_em": "2026-12-13T15:46+00:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261214-03",
+    "titulo": "OAB pede ao STF que suspenda regras do ajuste das contas",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A Ordem dos Advogados questiona as regras de precatórios e benefícios da emenda. Se o Supremo suspender, o ajuste das contas perde parte da economia prevista.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Gazeta do Povo",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "OAB aciona STF contra emenda constitucional do ajuste fiscal",
+      "url": "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/",
+      "publicado_em": "2026-12-13T16:58+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "OAB pede ao Supremo suspensão de regras de emendas do ajuste fiscal",
+      "url": "https://www.gazetadopovo.com.br/economia/oab-pede-ao-supremo-suspensao-de-regras-de-emendas-do-ajuste-fiscal/",
+      "publicado_em": "2026-12-13T21:13+00:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261214-04",
+    "titulo": "Mendonça valida acordo que dá verba extra à Defensoria fora do arcabouço",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O ministro do STF aceitou que a Defensoria Pública da União receba dinheiro além do limite do arcabouço, e o valor é pequeno. Pesa mais por abrir caminho para outros órgãos pedirem o mesmo.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Gazeta do Povo"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Mendonça valida acordo que flexibiliza arcabouço fiscal na DPU",
+      "url": "https://www.gazetadopovo.com.br/republica/mendonca-homologa-acordo-bilionario-que-flexibiliza-arcabouco-fiscal-para-a-dpu/",
+      "publicado_em": "2026-12-13T18:17+00:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261214-05",
+    "titulo": "Empresas têm R$ 550 bi em dívidas a vencer até 2028, com crédito mais caro",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Com juro alto e os bancos mais cautelosos, as empresas vão refinanciar essas dívidas a um custo maior em 2027 e 2028, e sobra menos dinheiro para investir e contratar.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Com R$ 550 bilhões em dívidas a vencer até 2028, empresas enfrentarão crédito mais caro e restrito",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito.shtml",
+      "publicado_em": "2026-12-13T23:00-03:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261214-06",
+    "titulo": "Indicadores de outubro apontam início negativo do 4º trimestre, após PIB cair 0,4%",
+    "estagio": "dado",
+    "tamanho": 2,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O PIB do terceiro trimestre caiu 0,4%, e indústria e serviços seguiram em queda em outubro. Se o quarto trimestre também fechar negativo, o país entra em recessão técnica.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Comércio, indústria e serviços: confira o resumo da economia em outubro",
+      "url": "https://valor.globo.com/brasil/artigo/comercio-industria-e-servicos-confira-o-resumo-da-economia-em-outubro.ghtml",
+      "publicado_em": "2026-12-13T17:04+00:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261214-07",
+    "titulo": "Bancos estrangeiros voltam a comprar ativos brasileiros, ainda com cautela",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A volta tímida de dinheiro de fora ajuda o dólar e o juro que o governo paga a ficarem mais calmos. O movimento ainda é pequeno e os bancos seguem divididos.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Entre bancos estrangeiros, um retorno cauteloso aos ativos brasileiros",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/entre-bancos-estrangeiros-um-retorno-cauteloso-aos-ativos-brasileiros.ghtml",
+      "publicado_em": "2026-12-13T11:03+00:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261214-08",
+    "titulo": "Semana de leilões de infraestrutura prevê R$ 22,6 bi em investimentos",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Se os leilões forem concluídos, as empresas vencedoras investem R$ 22,6 bilhões em obras e serviços, o que sustenta emprego e atividade nos próximos anos.",
+    "historia": "nova",
+    "tema_novo": "investimento-em-infraestrutura",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Semana de leilões de infraestrutura tem R$ 22,6 bi em investimentos previstos",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/13/semana-de-leiles-de-infraestrutura-tem-r-226-bi-em-investimentos-previstos.ghtml",
+      "publicado_em": "2026-12-13T11:27+00:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20261214-09",
+    "titulo": "China habilita mais sete frigoríficos brasileiros a exportar carnes",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A China autorizou três unidades de carne bovina, três de aves e uma de suína, e o Brasil passa a vender mais carne ao maior comprador, o que traz receita ao campo e às exportações.",
+    "historia": "nova",
+    "tema_novo": "exportacao-de-carnes",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Agência Brasil",
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
+      "url": "https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/",
+      "publicado_em": "2026-12-13T20:45+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+      "publicado_em": "2026-12-13T17:44-03:00"
+     }
+    ],
+    "dia": "2026-12-13"
+   }
+  ],
+  "desde": "2026-12-12",
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 2.7,
+    "candidatos": [
+     "2026-12-13:E7",
+     "E4",
+     "E3"
+    ],
+    "jornais": 4,
+    "fato_grande": false,
+    "herdados": 1.0
+   },
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 2.5,
+    "candidatos": [
+     "E6",
+     "2026-12-13:E5"
+    ],
+    "jornais": 2,
+    "fato_grande": true,
+    "herdados": 0.5
+   },
+   {
+    "id": "fim_da_escala_6x1",
+    "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+    "pressao": "emprego",
+    "pressoes": [
+     "emprego",
+     "inflacao",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E1",
+     "2026-12-13:E3"
+    ],
+    "jornais": 3,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "2026-12-13:E8",
+     "E5"
+    ],
+    "jornais": 2,
+    "fato_grande": false,
+    "herdados": 1.0
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E7"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   },
+   {
+    "id": "juro_inflacao",
+    "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+    "pressao": "juro",
+    "pressoes": [
+     "juro",
+     "inflacao",
+     "parcelas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "2026-12-13:E6"
+    ],
+    "jornais": 1,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E2"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "sobretaxa-veiculos-importados",
+    "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos",
+    "candidatos": [
+     "2026-12-13:E4"
+    ],
+    "dias": 2
+   },
+   {
+    "tema": "investimento-em-infraestrutura",
+    "titulo": "Semana de leilões de infraestrutura prevê R$ 22,6 bi em investimentos",
+    "candidatos": [
+     "E8"
+    ],
+    "dias": 2
+   },
+   {
+    "tema": "exportacao-de-carnes",
+    "titulo": "China habilita mais sete frigoríficos brasileiros a exportar carnes",
+    "candidatos": [
+     "E9"
+    ],
+    "dias": 1
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "ritmo_emprego",
+   "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+   "pontos": 2.5,
+   "motivo": "Contas do governo: a meta, a PEC do ajuste e a dívida somou mais (2.7), mas saiu nos 2 últimos dias sem decisão ou dado grande hoje; vale a seguinte",
+   "calmo": false,
+   "nova": false,
+   "pulada": "contas_governo",
+   "segunda": "contas_governo",
+   "novidade": []
+  },
+  "final": "E6",
+  "mesma_historia": [
+   "2026-12-13:E5"
+  ],
+  "segunda_historia": [
+   "2026-12-13:E7",
+   "E4",
+   "E3"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Instituições projetam crescimento de 0,6% do PIB em 2027",
+  "paragrafos": [
+   "No levantamento divulgado no sábado, 20 instituições consultadas pelo Projeções Broadcast preveem crescimento de 0,6% do PIB em 2027. Seria o segundo mais fraco dos mandatos de Lula. Os indicadores de outubro reunidos ontem pelo Valor reforçam a fraqueza da atividade. O IBGE mediu queda na indústria e nos serviços, enquanto o varejo restrito ficou perto da estabilidade. O PIB recuou no terceiro trimestre frente ao anterior, e outra queda nessa comparação, no quarto, confirmaria recessão técnica.",
+   "André Mendonça homologou ontem um acordo que amplia em R$ 400 milhões o limite de gastos da Defensoria Pública da União em 2027. A ampliação fica fora do arcabouço, a regra que limita as despesas federais. A OAB, em ação apresentada no sábado e noticiada ontem, questiona, entre outras regras, a suspensão do pagamento de precatórios, dívidas reconhecidas pela Justiça. Se o STF suspender essa regra, ficará comprometida a economia de R$ 15 bilhões prevista oficialmente para 2027.",
+   "A AGU defendeu no sábado iniciar a jornada menor na quarta-feira, e Flávio Dino votou ontem nessa direção. A jornada menor encarece a hora trabalhada. Na primeira etapa, são 42 horas em cinco dias, oito horas e 24 minutos diários. Dino propôs dispensar o adicional pelos minutos além das oito horas durante o primeiro ano, reduzindo esse custo. Ainda falta a decisão do plenário, que vota até terça-feira."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "No levantamento divulgado no sábado, 20 instituições consultadas pelo Projeções Broadcast preveem crescimento de 0,6% do PIB em 2027. Seria o segundo mais fraco dos mandatos de Lula. Os indicadores de outubro reunidos ontem pelo Valor reforçam a fraqueza da atividade. O IBGE mediu queda na indústria e nos serviços, enquanto o varejo restrito ficou perto da estabilidade. O PIB recuou no terceiro trimestre frente ao anterior, e outra queda nessa comparação, no quarto, confirmaria recessão técnica.",
+     "André Mendonça homologou ontem um acordo que amplia em R$ 400 milhões o limite de gastos da Defensoria Pública da União em 2027. A ampliação fica fora do arcabouço, a regra que limita as despesas federais. A OAB, em ação apresentada no sábado e noticiada ontem, questiona, entre outras regras, a suspensão do pagamento de precatórios, dívidas reconhecidas pela Justiça. Se o STF suspender essa regra, ficará comprometida a economia de R$ 15 bilhões prevista oficialmente para 2027.",
+     "A AGU defendeu no sábado iniciar a jornada menor na quarta-feira, e Flávio Dino votou ontem nessa direção. A jornada menor encarece a hora trabalhada. Na primeira etapa, são 42 horas em cinco dias, oito horas e 24 minutos diários. Dino propôs dispensar o adicional pelos minutos além das oito horas durante o primeiro ano, reduzindo esse custo. Ainda falta a decisão do plenário, que vota até terça-feira."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-14T04:08:34-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "c2b8b0bae0577b84f89267b37015fc1134fe563ab2ea3f3a3905e62822250368",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.9102474000000002,
+     "turnos": 10,
+     "duracao_s": 41,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "34defa69-f876-44a4-849a-dfa9d743b1d7"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "a5c7bf3aaa43162ad47044d1610158df215430ccbd7ea241730d579de192caea",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.4613461,
+     "turnos": 10,
+     "duracao_s": 87,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "483b9938-091a-480d-9325-14bb12bc3421"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "80dfc401b9e6af16f6e777dd806f138c2bcd2a61146954d8a2e0bee7845a4958",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.2535148,
+     "turnos": 14,
+     "duracao_s": 43,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "9aef0ec8-0ea4-4270-969e-5a528e32033d"
+    }
+   ],
+   "offline": false,
+   "historia": "ritmo_emprego",
+   "segunda": "contas_governo",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "ritmo_emprego",
+     "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+     "pontos": 2.5,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "contas_governo",
+     "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+     "pontos": 2.7,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "fim_da_escala_6x1",
+     "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "credito_inadimplencia",
+     "titulo": "Crédito caro e inadimplência recorde",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Proposta em votação no plenário virtual do STF: o ministro Flávio Dino, relator, antecipou no domingo (13) o voto para manter em 16/12 o início da transição (jornada de 44 para 42 horas semanais). Os demais ministros votam de segunda (14) até as 23h59 de terça (15). Ainda não há decisão do plenário. A AGU (sábado, 12) também defendeu manter a data, em ação da Confenen. A PGR, na sexta (11), pediu adiar. O texto do Valor sobre a AGU diz que a ação é da Confenen; o título do bloco falava em ação da CNI, e vale o texto.",
+      "pressao": "Emprego e Ritmo da economia: pesa, mas pouco por enquanto",
+      "efeito": "A redução para 42 horas encarece a hora trabalhada, mas a notícia não traz custo em reais nem número de empresas afetadas. Frente à medida do site, o desemprego está em 5,1% (menor desde 2012) e a prévia do PIB caiu 0,4% em 3 meses. Nada indica que a data mude o desemprego. Dino ainda votou para dispensar hora extra pelos 24 minutos a mais por dia até 15/12/2027, o que reduz o custo nessa primeira etapa. Isso pode pesar sobre a inflação esperada (5,5%, acima do teto de 4,5%) só se as empresas repassarem o custo, e a notícia não mostra repasse.",
+      "quem_decide_e_quando": "O plenário virtual do STF decide até as 23h59 de terça (15/12). A redução começa na quarta (16/12). A primeira etapa vai até 15/12/2027, quando a jornada cai para 40 horas.",
+      "o_que_mudaria": "Maioria do STF a favor do adiamento tiraria o custo imediato do fim de ano. Já os dados que mostrariam o efeito: desemprego acima de 5,1% nos próximos trimestres da PNAD, ou o IPCA de serviços subindo com repasse. Para a inflação esperada, o Focus teria de reagir acima dos 5,5% atuais.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Dado divulgado: o estoque de créditos com mais de 90 dias de atraso nos FIDCs foi de R$ 35,1 bilhões para R$ 46,6 bilhões em um ano, 5,91% da carteira em outubro contra 5,28%. A conta é da Broadcast (Estadão) sobre os Informes Mensais da CVM. Na outra história, a Fitch Ratings estima R$ 550 bilhões em dívidas de 300 empresas a vencer em 2027 e 2028, R$ 210 bilhões só em 2027. É estimativa de agência, não fato consumado, e a própria Fitch considera baixo o risco de rolagem das empresas boas pagadoras. A CVM diz não ter diagnóstico de que os fundos comprem ativos de pior qualidade.",
+      "pressao": "Juro e Ritmo da economia: mexe pouco; Dívidas das famílias: quase nada",
+      "efeito": "A medida do site para Dívidas das famílias é a parte da renda das famílias com parcelas (29,0%, a maior desde 2005), e os FIDCs misturam recebíveis de empresas e consumidores, então não dá para ler como família. Para o crédito às empresas, o atraso no sistema bancário (BC) está em 3,32% em outubro, contra 2,82% um ano antes, menor que o dos FIDCs. A pressão do juro está na Selic em 13,75%, e a notícia só mostra a dificuldade de rolar dívida com ela alta. O peso maior é no Ritmo da economia, se o crédito mais caro cortar investimento e emprego em 2027. A Fitch vê rebaixamentos de nota superando elevações em 2,5 para 1 em 2026.",
+      "quem_decide_e_quando": "O Copom decide a Selic. A Fitch e a CVM são os donos dos números. Não há data marcada para esses dois dados.",
+      "o_que_mudaria": "Pesaria mais: atraso das empresas no BC bem acima de 3,32%, as emissões de debêntures seguirem em queda de 25% e mais pedidos de recuperação extrajudicial. Pesaria menos: queda da Selic e spreads estáveis, como o da Localiza (CDI + 0,65%).",
+      "vezes": "",
+      "caderno": [
+       "c606",
+       "c607",
+       "c608",
+       "c609",
+       "c610",
+       "c611"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que mudou na história do ritmo da economia desde o último texto (04/12)?",
+      "resposta": "Sábado (12/12): o Projeções Broadcast, com 20 instituições, passou a ver 0,6% de PIB em 2027, o segundo pior dos mandatos de Lula. Domingo (13/12): o Valor juntou os indicadores de outubro e concluiu que o 4º trimestre começa negativo. Nos 12 meses até outubro, o varejo restrito subiu no máximo 1,7% e a indústria caiu 0,1%. O Focus que o site guardou foi de 1,00% (19/11) para 0,71% (04/12) para 2027. Recessão técnica pede dois trimestres seguidos de queda, e o 4º trimestre ainda não tem dado.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5"
+      ]
+     },
+     {
+      "pergunta": "Qual é a régua: os dados de outubro já dizem que há recessão?",
+      "resposta": "Não. O PIB do 3T caiu 0,4% (dado do site). A prévia do PIB do BC caiu 0,4% nos 3 meses até outubro. Em outubro a indústria caiu 0,2% (6 meses: -4,5%) e os serviços não sobem desde abril (6 meses: -0,8%). O varejo restrito subiu 0,1%, tratado como estabilidade, e o ampliado caiu 0,8%. Desde 2001 houve 7 recessões pela regra dos dois trimestres. O IBC-Br de outubro subiu 0,1% sobre setembro, segundo a imprensa (não li a página do BC). O 4º trimestre só sai do IBGE em 2027.",
+      "caderno": [
+       "c3",
+       "c5",
+       "c6",
+       "c7"
+      ]
+     },
+     {
+      "pergunta": "Quem prevê o quê para 2027, e quem discorda?",
+      "resposta": "Focus: 0,71% (04/12), contra 1,00% em 19/11. Projeções Broadcast: 0,6% (12/12). Itaú: 0,5%, com 50% de chance de queda (25/11). XP: 0,3% (19/11). Sachsida vê recessão. A Fazenda manteve 1,9% para 2026, com viés de baixa. Sobre o desemprego, o site mostra 5,1%, a mínima, e renda em alta. Isso é o que sustenta o consumo, e é a razão para algumas casas não verem queda.",
+      "caderno": [
+       "c4",
+       "c5",
+       "c8",
+       "c9"
+      ]
+     },
+     {
+      "pergunta": "Por que o consumo fica fraco com emprego forte?",
+      "resposta": "O texto de 04/12 já trouxe o peso das parcelas e a conta incompleta. Hoje, o InfoMoney/Estadão cita o economista da Asset 1, Luís Cezario: juros altos há muito tempo pesam no orçamento das famílias. O site mostra 29,0% da renda indo para parcelas e juros, o maior desde 2005. Falta medir a parte do descompasso que isso explica.",
+      "caderno": [
+       "c5",
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Tamanho do acordo da DPU homologado por Mendonça (verba fora do arcabouço) e documento do STF",
+      "resposta": "Gazeta do Povo (13/12, corrigida às 19h46): o limite de gasto da DPU sobe R$ 400 milhões em 2027, R$ 800 milhões em 2028 e assim por diante, até um acréscimo permanente de R$ 2,4 bilhões em 2032 (a versão anterior dizia R$ 8,4 bi, valor que estava errado). A decisão do STF não foi lida, porque o site de notícias do STF devolveu 403. O número do processo também não apareceu.",
+      "caderno": [
+       "c101"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Ato do Senado que o classifica como ICT: tamanho e documento",
+      "resposta": "Folha (12/12): o ato foi assinado por Alcolumbre em 3/11 e publicado no boletim administrativo do Senado três dias depois. Segundo a nota da Conorf citada pela Folha, R$ 28,6 milhões saem do limite de 2027 e as receitas próprias são estimadas em R$ 27,8 milhões, o que dá um efeito líquido de redução de R$ 858,6 mil em 2027. O boletim administrativo e a nota da Conorf não foram lidos.",
+      "caderno": [
+       "c102"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Ação da OAB no STF contra a emenda do ajuste: número e valor em jogo",
+      "resposta": "Poder360 e Gazeta (13/12): a OAB ajuizou ação com pedido de cautelar no sábado, 12/12, contra a emenda que veio da PEC 26/2026. A ação ataca a suspensão de precatórios e a câmara de conciliação. Com base em estimativas oficiais citadas pela OAB, o governo projeta reduzir despesas em R$ 15 bi em 2027 e em R$ 63,5 bi de 2027 a 2030. O número da ADI não foi achado. A busca só trouxe a ADI 7873, que é de 2025 e trata de outra emenda (a EC 136).",
+      "caderno": [
+       "c103"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Trocas c1, c2, c3, c9 pela página do dono (IBGE, Broadcast, Itaú) (procurado em: Servidor de arquivos do IBGE, fascículo da PIM (conexão falhou). Não houve tempo para o Broadcast nem para o Itaú.)",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 3,
+     "nao_achou": 1,
+     "muda_o_argumento": "A ação da OAB ataca a parte dos precatórios, que vale R$ 15 bi em 2027 (R$ 63,5 bi até 2030) dos cerca de R$ 70 bi da PEC, e por isso pesa mais que os outros dois passos. O acordo da DPU chega a R$ 2,4 bi por ano só em 2032 (a primeira versão da Gazeta dizia R$ 8,4 bi), e o ato do Senado reduz o limite em R$ 858,6 mil em 2027, ou seja, os dois são pequenos no valor e pesam pelo precedente."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "99f1532dc9f5efe229663e43dd3b835f579bca0a8009a0bc92148958974aa76d",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 89,
+      "tokens_entrada": 44367,
+      "tokens_saida": 3219,
+      "tokens_raciocinio": 1965
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "5f45f9aacfcf5270f25a4ba0821f3513e24d5605bc93703c6f83fbe93ec9e2c2",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 28,
+      "tokens_entrada": 7005,
+      "tokens_saida": 1360,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "da0e7d438dbb992f7ca27028e41a026f5984589e7ddbc097b06c01ff39e44443",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 90,
+      "tokens_entrada": 46636,
+      "tokens_saida": 3594,
+      "tokens_raciocinio": 2070
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "403d9d281bde0cc7389c072e970990d440aad3cacac4d91ddec896cbb718276a",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 53,
+      "tokens_entrada": 46379,
+      "tokens_saida": 2366,
+      "tokens_raciocinio": 885
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "6a43ecc9f3747dd2c529be02504a896fa6a044d57d76f640decab37e40829e58",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 28,
+      "tokens_entrada": 7011,
+      "tokens_saida": 1281,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "132af50db4033e87093f0d99748f1415f4bbd9f60242d935a8962c35489e57c4",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 28,
+      "tokens_entrada": 49029,
+      "tokens_saida": 858,
+      "tokens_raciocinio": 572
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "298dfaf2abacb3e7",
+      "artigo": {
+       "titulo": "Instituições projetam crescimento de 0,6% do PIB em 2027",
+       "pergunta_semana": "",
+       "texto": "As 20 instituições consultadas pelo Projeções Broadcast esperam alta de apenas 0,6% do PIB em 2027, no levantamento divulgado no sábado [c1]. A previsão reforça o cenário de atividade fraca, também retratado nos indicadores de outubro reunidos ontem pelo Valor [c1, c3]. O IBGE mediu queda na indústria e nos serviços, enquanto o varejo restrito ficou perto da estabilidade [c3]. Depois do recuo no terceiro trimestre, uma nova queda do PIB no quarto confirmaria recessão técnica, dois trimestres seguidos de contração [c2, c6].\n\nAndré Mendonça homologou ontem um acordo que amplia em R$ 400 milhões o limite de gastos da Defensoria Pública da União em 2027, fora do arcabouço, a regra que limita as despesas federais [c101]. A OAB, em ação apresentada no sábado e noticiada ontem, pediu ao STF que suspenda regras do ajuste das contas [c103]. Se o Supremo suspender a regra contestada para dívidas judiciais, ficará comprometida uma economia estimada oficialmente em R$ 15 bilhões em 2027 [c103].\n\nA AGU defendeu no sábado manter o início da jornada menor na quarta-feira, e Flávio Dino votou ontem nessa direção [c601, c604]. A etapa de 42 horas semanais pressiona o custo da hora trabalhada, mas Dino propôs dispensar hora extra pelos 24 minutos adicionais diários até 15/12/2027 [c602]. O voto ainda não é decisão do plenário, que tem até as 23h59 de terça-feira para definir a transição [c601].",
+       "argumento": "As projeções e os indicadores disponíveis reforçam a perspectiva de atividade fraca, enquanto decisões judiciais ainda definirão parte da contenção dos gastos e do custo da transição trabalhista.",
+       "porque": "Segundo o relato do Projeções Broadcast, os analistas reduziram as projeções depois de um PIB do terceiro trimestre abaixo do esperado.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 2,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 3,
+         "lente": "quem_decide"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (Broadcast, pelo Valor); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "voz: 1.1 número por frase, e a voz pede perto de um a cada duas; fica o número que carrega o argumento, e o resto vai por comparação (\"o maior desde 2005\")",
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 216 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne três frentes: a projeção de crescimento baixo do PIB em 2027 (0,6%), uma disputa sobre regras e gastos que afetam as contas públicas e a transição para uma jornada de 42 horas semanais. O dado econômico mais destacado é o crescimento fraco; na parte fiscal, o risco apontado é perder uma economia estimada em R$ 15 bilhões; na trabalhista, há uma proposta de transição ainda pendente de decisão.",
+        "por_que": "A previsão do PIB é apresentada junto de indicadores de outubro: indústria e serviços caíram e o varejo restrito ficou quase estável. O acordo homologado amplia em R$ 400 milhões o limite de gastos da Defensoria fora do arcabouço, enquanto uma eventual suspensão da regra sobre dívidas judiciais poderia comprometer a economia estimada. Na questão da jornada, o voto de Flávio Dino propõe dispensar horas extras pelos 24 minutos adicionais diários durante a transição.",
+        "consequencia": "Se o PIB também cair no quarto trimestre, haveria dois trimestres consecutivos de contração, caracterizando recessão técnica. Se o STF suspender a regra contestada sobre dívidas judiciais, a economia projetada de R$ 15 bilhões em 2027 ficará comprometida. A transição da jornada ainda depende de definição do plenário.",
+        "limite": "O crescimento de 0,6% é uma expectativa, não um resultado; a recessão técnica é condicional a uma nova queda no quarto trimestre. O texto não informa o desfecho dos pedidos e do julgamento. Também não explica como se chegou à economia de R$ 15 bilhões nem quais seriam os efeitos da proposta de transição sobre custos e trabalhadores."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "Depois do recuo no terceiro trimestre, uma nova queda do PIB no quarto confirmaria recessão técnica",
+         "o_que_entendi": "O texto diz que uma queda em cada um dos dois trimestres configuraria recessão técnica.",
+         "o_que_precisei_adivinhar": "Não informa se a queda do terceiro trimestre foi em relação ao trimestre anterior nem qual medida do PIB está sendo usada; precisei tomar “recuo” como contração trimestral."
+        },
+        {
+         "local": "p2",
+         "trecho": "A OAB [...] pediu ao STF que suspenda regras do ajuste das contas. [...] a regra contestada para dívidas judiciais",
+         "o_que_entendi": "A OAB quer suspender regras ligadas ao ajuste fiscal, e uma delas, referente a dívidas judiciais, pode afetar a economia estimada.",
+         "o_que_precisei_adivinhar": "O texto não identifica as regras contestadas nem deixa explícito se a regra sobre dívidas judiciais é a única ou uma das regras incluídas no pedido da OAB."
+        },
+        {
+         "local": "p3",
+         "trecho": "A etapa de 42 horas semanais pressiona o custo da hora trabalhada, mas Dino propôs dispensar hora extra pelos 24 minutos adicionais diários até 15/12/2027.",
+         "o_que_entendi": "A redução da jornada para 42 horas pode elevar o custo por hora; Dino propõe que os minutos adicionais por dia não gerem pagamento de hora extra durante a transição.",
+         "o_que_precisei_adivinhar": "Não fica claro a qual jornada se somam os 24 minutos, nem como a dispensa temporária de hora extra se relaciona com a etapa de 42 horas."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Qual é a regra sobre dívidas judiciais cuja suspensão poderia comprometer a economia de R$ 15 bilhões?",
+         "trecho_que_a_provocou": "Se o Supremo suspender a regra contestada para dívidas judiciais, ficará comprometida uma economia estimada oficialmente em R$ 15 bilhões em 2027.",
+         "por_que_importa_para_entender_a_resposta": "Sem identificar a regra, não é possível entender o que o pedido ao STF pode mudar nem por que a suspensão afeta essa economia."
+        },
+        {
+         "pergunta": "Como a regra sobre dívidas judiciais produz a economia estimada em R$ 15 bilhões?",
+         "trecho_que_a_provocou": "ficará comprometida uma economia estimada oficialmente em R$ 15 bilhões em 2027",
+         "por_que_importa_para_entender_a_resposta": "O texto dá o valor e a consequência, mas não mostra o mecanismo que liga a regra à economia."
+        },
+        {
+         "pergunta": "A qual jornada se referem os 24 minutos adicionais diários e como eles levam à etapa de 42 horas?",
+         "trecho_que_a_provocou": "A etapa de 42 horas semanais pressiona o custo da hora trabalhada, mas Dino propôs dispensar hora extra pelos 24 minutos adicionais diários",
+         "por_que_importa_para_entender_a_resposta": "Essa relação é central para compreender a transição proposta e o que deixaria de ser pago como hora extra."
+        },
+        {
+         "pergunta": "Qual é a condição principal para a transição da jornada proposta por Dino e o que o plenário precisa decidir?",
+         "trecho_que_a_provocou": "O voto ainda não é decisão do plenário, que tem até as 23h59 de terça-feira para definir a transição.",
+         "por_que_importa_para_entender_a_resposta": "O texto informa o prazo, mas não esclarece quais alternativas estão em julgamento nem se o plenário decide apenas sobre o calendário ou também sobre a dispensa de hora extra."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Instituições projetam crescimento de 0,6% do PIB em 2027",
+         "como_li": "Li como a previsão de crescimento divulgada pelas 20 instituições consultadas. Isolado, o título não indica que o texto também aborda disputas fiscais e a transição da jornada."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Primeiro parágrafo",
+         "trecho": "Depois do recuo no terceiro trimestre, uma nova queda do PIB no quarto confirmaria recessão técnica",
+         "problema": "Falta explicitar que as quedas são medidas em relação ao trimestre imediatamente anterior. O leitor frio precisou adivinhar essa base de comparação, necessária para entender a definição apresentada.",
+         "efeito_para_a_leitora": "A conclusão foi entendida corretamente, mas dependeu de uma suposição sobre qual comparação do PIB caracteriza recessão técnica.",
+         "evidencias": [
+          "c6: a contagem de recessões usa dois ou mais trimestres de queda e apresenta a sequência trimestral do PIB.",
+          "O leitor frio relata que precisou tomar “recuo” como contração em relação ao trimestre anterior."
+         ],
+         "correcao_necessaria": "Explicitar, na própria frase, que o PIB recuou no terceiro trimestre frente ao anterior e que outra queda nessa comparação confirmaria recessão técnica."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Segundo parágrafo",
+         "trecho": "Se o Supremo suspender a regra contestada para dívidas judiciais, ficará comprometida uma economia estimada oficialmente em R$ 15 bilhões em 2027",
+         "problema": "O texto informa a economia ameaçada, mas não identifica o que a regra faz com os pagamentos. Também não esclarece que essa é uma das regras questionadas pela OAB.",
+         "efeito_para_a_leitora": "Ela entende que existe um risco fiscal, mas não consegue explicar por qual caminho o pedido pode retirar a economia anunciada.",
+         "evidencias": [
+          "c103: a ação questiona a regra de precatórios associada à redução estimada de R$ 15 bilhões em despesas de 2027.",
+          "A pesquisa vinculada a c103 identifica a suspensão de precatórios e a câmara de conciliação como objetos da ação.",
+          "O leitor frio pergunta qual é a regra e como ela produz a economia."
+         ],
+         "correcao_necessaria": "Identificar brevemente a regra de suspensão do pagamento de precatórios, explicando que são dívidas reconhecidas pela Justiça. Ligar essa suspensão à redução prevista das despesas de 2027, sem inventar detalhes sobre duração ou funcionamento. Substituir a formulação genérica, sem alongar o parágrafo."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Terceiro parágrafo",
+         "trecho": "A etapa de 42 horas semanais pressiona o custo da hora trabalhada, mas Dino propôs dispensar hora extra pelos 24 minutos adicionais diários até 15/12/2027",
+         "problema": "Os 24 minutos aparecem sem referência à jornada diária de oito horas. Assim, não fica inteligível como a dispensa se encaixa nas 42 horas semanais nem qual custo ela reduz.",
+         "efeito_para_a_leitora": "Ela compreende a pressão geral sobre custos, mas precisa adivinhar o mecanismo da compensação proposta.",
+         "evidencias": [
+          "c602: a transição prevê 42 horas semanais no primeiro ano, jornada diária de oito horas e 24 minutos e dispensa temporária de hora extra pelos minutos adicionais.",
+          "O leitor frio pergunta a qual jornada os 24 minutos são adicionais e como se relacionam com as 42 horas."
+         ],
+         "correcao_necessaria": "Explicar que as 42 horas distribuídas em cinco dias correspondem a oito horas e 24 minutos diários, e que Dino propôs dispensar o adicional pelos minutos além das oito horas. Manter claro que isso integra seu voto, sujeito ao julgamento. Trocar a frase atual pela explicação, cortando detalhes dispensáveis de prazo."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Artigo inteiro, sobretudo terceiro parágrafo",
+         "trecho": "42 horas semanais [...] 24 minutos adicionais diários até 15/12/2027 [...] até as 23h59 de terça-feira",
+         "problema": "A concentração de números e prazos faz detalhes operacionais disputarem atenção com os números que sustentam o argumento.",
+         "efeito_para_a_leitora": "A leitura pelo celular fica mais carregada, especialmente na passagem cuja relação entre jornada e hora extra já exige explicação.",
+         "evidencias": [
+          "A conferência do código registra 1,1 número por frase.",
+          "c601: o prazo decisório pode ser situado na terça-feira sem exigir o horário exato.",
+          "c602: a duração da dispensa pode ser apresentada como o primeiro ano da transição.",
+          "c1: o levantamento oferece a comparação de segundo crescimento mais fraco entre os mandatos de Lula."
+         ],
+         "correcao_necessaria": "Preservar os números que explicam a previsão, a dimensão fiscal e a jornada. Usar “durante o primeiro ano” e “até terça-feira” no lugar da data completa e do horário. Dar tamanho à previsão com a comparação disponível em c1, em vez de depender apenas de “apenas”."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Artigo inteiro",
+         "trecho": "As 20 instituições consultadas pelo Projeções Broadcast esperam alta de apenas 0,6% do PIB em 2027, no levantamento divulgado no sábado",
+         "problema": "As frases mantêm extensão semelhante e relativamente longa. Faltam frases curtas que fechem os passos do argumento, como aponta a conferência do código.",
+         "efeito_para_a_leitora": "Os fatos, mecanismos e limites chegam com pouca pausa, aumentando o esforço de leitura.",
+         "evidencias": [
+          "A conferência do código registra frases quase todas do mesmo tamanho.",
+          "c1 permite separar a identificação do levantamento de sua previsão.",
+          "c601 permite encerrar a história trabalhista com uma frase curta sobre a decisão até terça-feira."
+         ],
+         "correcao_necessaria": "Alternar algumas frases longas com fechos curtos, preservando as explicações. Separar, por exemplo, o prazo do julgamento da descrição do voto, sem acrescentar conteúdo ou aumentar o texto."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2",
+       "R3",
+       "R4",
+       "R5"
+      ],
+      "pronta": true,
+      "concentrada": false
+     },
+     {
+      "sha": "5f1f56326610fb8b",
+      "artigo": {
+       "titulo": "Instituições projetam crescimento de 0,6% do PIB em 2027",
+       "pergunta_semana": "",
+       "texto": "No levantamento divulgado no sábado, 20 instituições consultadas pelo Projeções Broadcast preveem crescimento de 0,6% do PIB em 2027 [c1]. Seria o segundo mais fraco dos mandatos de Lula [c1]. Os indicadores de outubro reunidos ontem pelo Valor reforçam a fraqueza da atividade [c3]. O IBGE mediu queda na indústria e nos serviços, enquanto o varejo restrito ficou perto da estabilidade [c3]. O PIB recuou no terceiro trimestre frente ao anterior, e outra queda nessa comparação, no quarto, confirmaria recessão técnica [c2, c6].\n\nAndré Mendonça homologou ontem um acordo que amplia em R$ 400 milhões o limite de gastos da Defensoria Pública da União em 2027 [c101]. A ampliação fica fora do arcabouço, a regra que limita as despesas federais [c101]. A OAB, em ação apresentada no sábado e noticiada ontem, questiona, entre outras regras, a suspensão do pagamento de precatórios, dívidas reconhecidas pela Justiça [c103]. Se o STF suspender essa regra, ficará comprometida a economia de R$ 15 bilhões prevista oficialmente para 2027 [c103].\n\nA AGU defendeu no sábado iniciar a jornada menor na quarta-feira, e Flávio Dino votou ontem nessa direção [c601, c604]. A jornada menor encarece a hora trabalhada [c602]. Na primeira etapa, são 42 horas em cinco dias, oito horas e 24 minutos diários [c602]. Dino propôs dispensar o adicional pelos minutos além das oito horas durante o primeiro ano, reduzindo esse custo [c602]. Ainda falta a decisão do plenário, que vota até terça-feira [c601].",
+       "argumento": "A previsão para 2027 reforça a perspectiva de atividade fraca, enquanto decisões pendentes no STF condicionam parte da economia fiscal e dos custos da transição trabalhista.",
+       "porque": "Segundo o relato do Projeções Broadcast, os analistas reduziram as projeções para 2027 após o PIB do terceiro trimestre vir abaixo do esperado.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 3,
+         "lente": "quem_decide"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (Broadcast, pelo Valor); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "o texto tem 223 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto traz três sinais de pressão para 2027: instituições projetam crescimento baixo do PIB, há decisões que podem aumentar gastos ou reduzir a economia prevista, e avança uma proposta de jornada menor com uma transição para conter o custo por hora. O cenário mais importante é o crescimento fraco, porque os indicadores citados já apontam perda de atividade; os outros dois temas dizem respeito a despesas públicas e ao custo do trabalho.",
+        "por_que": "A previsão de 0,6% é coerente com a queda da indústria e dos serviços, o varejo quase estável e a retração do PIB no terceiro trimestre. No tema fiscal, o acordo eleva o limite de gastos da DPU fora do arcabouço, e uma eventual suspensão da regra sobre precatórios ameaçaria a economia projetada. Na jornada, a dispensa temporária do adicional pelos minutos acima de oito horas reduziria parte do encarecimento da hora trabalhada.",
+        "consequencia": "Se o PIB também cair no quarto trimestre ante o anterior, haverá recessão técnica. Se o STF suspender a regra dos precatórios, ficará comprometida a economia oficial de R$ 15 bilhões para 2027. Na jornada menor, a regra proposta por Dino reduziria o custo adicional na primeira etapa, mas ainda depende da decisão do plenário.",
+        "limite": "O texto apresenta previsões e decisões ainda pendentes, não resultados certos. Não informa a probabilidade da recessão ou da suspensão da regra, nem quantifica o efeito total da jornada menor sobre os custos. A votação do plenário ainda não foi concluída."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "Seria o segundo mais fraco dos mandatos de Lula.",
+         "o_que_entendi": "A projeção de crescimento de 0,6% seria a segunda menor entre os mandatos de Lula.",
+         "o_que_precisei_adivinhar": "O texto não explicita se compara os mandatos já encerrados e o atual, ou qual período exato está incluído."
+        },
+        {
+         "local": "p2",
+         "trecho": "A ampliação fica fora do arcabouço, a regra que limita as despesas federais.",
+         "o_que_entendi": "Os R$ 400 milhões adicionais para a DPU não entram no limite de despesas do arcabouço.",
+         "o_que_precisei_adivinhar": "Não fica explicado por que o acordo permite essa exceção nem como ela se relaciona com a economia de R$ 15 bilhões citada em seguida."
+        },
+        {
+         "local": "p3",
+         "trecho": "A AGU defendeu no sábado iniciar a jornada menor na quarta-feira, e Flávio Dino votou ontem nessa direção.",
+         "o_que_entendi": "AGU e Dino defenderam que a jornada reduzida comece numa quarta-feira.",
+         "o_que_precisei_adivinhar": "A expressão “na quarta-feira” pode indicar o dia da semana em que a mudança começa, mas o texto não informa a data nem esclarece o contexto do julgamento."
+        },
+        {
+         "local": "p3",
+         "trecho": "Na primeira etapa, são 42 horas em cinco dias, oito horas e 24 minutos diários.",
+         "o_que_entendi": "A etapa inicial prevê 42 horas distribuídas por cinco dias, com 8h24 por dia.",
+         "o_que_precisei_adivinhar": "Não se informa qual é a jornada atual usada como comparação nem o calendário das etapas seguintes."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Qual período ou conjunto de mandatos está sendo comparado ao dizer que 0,6% seria o segundo crescimento mais fraco?",
+         "trecho_que_a_provocou": "Seria o segundo mais fraco dos mandatos de Lula.",
+         "por_que_importa_para_entender_a_resposta": "Sem a referência da comparação, não é possível dimensionar com precisão a posição da previsão."
+        },
+        {
+         "pergunta": "Por que o aumento do limite de gastos da DPU fica fora do arcabouço e qual é sua relação com a economia de R$ 15 bilhões?",
+         "trecho_que_a_provocou": "A ampliação fica fora do arcabouço, a regra que limita as despesas federais.",
+         "por_que_importa_para_entender_a_resposta": "A explicação é necessária para compreender como o aumento de gasto se encaixa no quadro fiscal descrito."
+        },
+        {
+         "pergunta": "Qual regra sobre precatórios a OAB questiona e por qual caminho sua suspensão comprometeria a economia de R$ 15 bilhões?",
+         "trecho_que_a_provocou": "A OAB, em ação apresentada no sábado e noticiada ontem, questiona, entre outras regras, a suspensão do pagamento de precatórios... Se o STF suspender essa regra, ficará comprometida a economia de R$ 15 bilhões prevista oficialmente para 2027.",
+         "por_que_importa_para_entender_a_resposta": "O texto afirma a consequência fiscal, mas não explica como a suspensão do pagamento gera a economia prevista nem como a decisão do STF a reverteria."
+        },
+        {
+         "pergunta": "A partir de que data e em quais etapas a jornada menor passaria a valer?",
+         "trecho_que_a_provocou": "A AGU defendeu no sábado iniciar a jornada menor na quarta-feira... Na primeira etapa, são 42 horas em cinco dias...",
+         "por_que_importa_para_entender_a_resposta": "Sem o calendário, não se entende quando começaria a mudança e quanto duraria a etapa que limita o custo adicional."
+        },
+        {
+         "pergunta": "Por que trabalhar 42 horas em cinco dias encarece a hora trabalhada, e qual é o custo que a dispensa proposta por Dino reduziria?",
+         "trecho_que_a_provocou": "A jornada menor encarece a hora trabalhada. [...] Dino propôs dispensar o adicional pelos minutos além das oito horas durante o primeiro ano, reduzindo esse custo.",
+         "por_que_importa_para_entender_a_resposta": "O texto afirma o mecanismo e a consequência, mas não mostra a conta ou a condição que liga a redução da jornada ao aumento do custo por hora."
+        }
+       ],
+       "titulos_ambiguos": []
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "A frase explicita a queda do terceiro trimestre frente ao anterior e mantém essa comparação para o quarto."
+        },
+        {
+         "id": "R2",
+         "prova": "O texto identifica a suspensão do pagamento de precatórios, define essas dívidas e liga a eventual suspensão da regra à economia ameaçada."
+        },
+        {
+         "id": "R3",
+         "prova": "As 42 horas são distribuídas em cinco dias, com oito horas e 24 minutos diários. A dispensa alcança os minutos além das oito horas e continua sujeita ao plenário."
+        },
+        {
+         "id": "R4",
+         "prova": "O texto substitui os prazos detalhados por “durante o primeiro ano” e “até terça-feira” e dimensiona a previsão com a comparação histórica."
+        },
+        {
+         "id": "R5",
+         "prova": "Frases curtas, como “A jornada menor encarece a hora trabalhada”, agora alternam com as explicações mais longas."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Primeiro parágrafo",
+      "trecho": "Depois do recuo no terceiro trimestre, uma nova queda do PIB no quarto confirmaria recessão técnica",
+      "problema": "Falta explicitar que as quedas são medidas em relação ao trimestre imediatamente anterior. O leitor frio precisou adivinhar essa base de comparação, necessária para entender a definição apresentada.",
+      "efeito_para_a_leitora": "A conclusão foi entendida corretamente, mas dependeu de uma suposição sobre qual comparação do PIB caracteriza recessão técnica.",
+      "evidencias": [
+       "c6: a contagem de recessões usa dois ou mais trimestres de queda e apresenta a sequência trimestral do PIB.",
+       "O leitor frio relata que precisou tomar “recuo” como contração em relação ao trimestre anterior."
+      ],
+      "correcao_necessaria": "Explicitar, na própria frase, que o PIB recuou no terceiro trimestre frente ao anterior e que outra queda nessa comparação confirmaria recessão técnica.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "A frase explicita a queda do terceiro trimestre frente ao anterior e mantém essa comparação para o quarto."
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Segundo parágrafo",
+      "trecho": "Se o Supremo suspender a regra contestada para dívidas judiciais, ficará comprometida uma economia estimada oficialmente em R$ 15 bilhões em 2027",
+      "problema": "O texto informa a economia ameaçada, mas não identifica o que a regra faz com os pagamentos. Também não esclarece que essa é uma das regras questionadas pela OAB.",
+      "efeito_para_a_leitora": "Ela entende que existe um risco fiscal, mas não consegue explicar por qual caminho o pedido pode retirar a economia anunciada.",
+      "evidencias": [
+       "c103: a ação questiona a regra de precatórios associada à redução estimada de R$ 15 bilhões em despesas de 2027.",
+       "A pesquisa vinculada a c103 identifica a suspensão de precatórios e a câmara de conciliação como objetos da ação.",
+       "O leitor frio pergunta qual é a regra e como ela produz a economia."
+      ],
+      "correcao_necessaria": "Identificar brevemente a regra de suspensão do pagamento de precatórios, explicando que são dívidas reconhecidas pela Justiça. Ligar essa suspensão à redução prevista das despesas de 2027, sem inventar detalhes sobre duração ou funcionamento. Substituir a formulação genérica, sem alongar o parágrafo.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O texto identifica a suspensão do pagamento de precatórios, define essas dívidas e liga a eventual suspensão da regra à economia ameaçada."
+     },
+     {
+      "id": "R3",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Terceiro parágrafo",
+      "trecho": "A etapa de 42 horas semanais pressiona o custo da hora trabalhada, mas Dino propôs dispensar hora extra pelos 24 minutos adicionais diários até 15/12/2027",
+      "problema": "Os 24 minutos aparecem sem referência à jornada diária de oito horas. Assim, não fica inteligível como a dispensa se encaixa nas 42 horas semanais nem qual custo ela reduz.",
+      "efeito_para_a_leitora": "Ela compreende a pressão geral sobre custos, mas precisa adivinhar o mecanismo da compensação proposta.",
+      "evidencias": [
+       "c602: a transição prevê 42 horas semanais no primeiro ano, jornada diária de oito horas e 24 minutos e dispensa temporária de hora extra pelos minutos adicionais.",
+       "O leitor frio pergunta a qual jornada os 24 minutos são adicionais e como se relacionam com as 42 horas."
+      ],
+      "correcao_necessaria": "Explicar que as 42 horas distribuídas em cinco dias correspondem a oito horas e 24 minutos diários, e que Dino propôs dispensar o adicional pelos minutos além das oito horas. Manter claro que isso integra seu voto, sujeito ao julgamento. Trocar a frase atual pela explicação, cortando detalhes dispensáveis de prazo.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "As 42 horas são distribuídas em cinco dias, com oito horas e 24 minutos diários. A dispensa alcança os minutos além das oito horas e continua sujeita ao plenário."
+     },
+     {
+      "id": "R4",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Artigo inteiro, sobretudo terceiro parágrafo",
+      "trecho": "42 horas semanais [...] 24 minutos adicionais diários até 15/12/2027 [...] até as 23h59 de terça-feira",
+      "problema": "A concentração de números e prazos faz detalhes operacionais disputarem atenção com os números que sustentam o argumento.",
+      "efeito_para_a_leitora": "A leitura pelo celular fica mais carregada, especialmente na passagem cuja relação entre jornada e hora extra já exige explicação.",
+      "evidencias": [
+       "A conferência do código registra 1,1 número por frase.",
+       "c601: o prazo decisório pode ser situado na terça-feira sem exigir o horário exato.",
+       "c602: a duração da dispensa pode ser apresentada como o primeiro ano da transição.",
+       "c1: o levantamento oferece a comparação de segundo crescimento mais fraco entre os mandatos de Lula."
+      ],
+      "correcao_necessaria": "Preservar os números que explicam a previsão, a dimensão fiscal e a jornada. Usar “durante o primeiro ano” e “até terça-feira” no lugar da data completa e do horário. Dar tamanho à previsão com a comparação disponível em c1, em vez de depender apenas de “apenas”.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O texto substitui os prazos detalhados por “durante o primeiro ano” e “até terça-feira” e dimensiona a previsão com a comparação histórica."
+     },
+     {
+      "id": "R5",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Artigo inteiro",
+      "trecho": "As 20 instituições consultadas pelo Projeções Broadcast esperam alta de apenas 0,6% do PIB em 2027, no levantamento divulgado no sábado",
+      "problema": "As frases mantêm extensão semelhante e relativamente longa. Faltam frases curtas que fechem os passos do argumento, como aponta a conferência do código.",
+      "efeito_para_a_leitora": "Os fatos, mecanismos e limites chegam com pouca pausa, aumentando o esforço de leitura.",
+      "evidencias": [
+       "A conferência do código registra frases quase todas do mesmo tamanho.",
+       "c1 permite separar a identificação do levantamento de sua previsão.",
+       "c601 permite encerrar a história trabalhista com uma frase curta sobre a decisão até terça-feira."
+      ],
+      "correcao_necessaria": "Alternar algumas frases longas com fechos curtos, preservando as explicações. Separar, por exemplo, o prazo do julgamento da descrição do voto, sem acrescentar conteúdo ou aumentar o texto.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "Frases curtas, como “A jornada menor encarece a hora trabalhada”, agora alternam com as explicações mais longas."
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "O que as notícias do fim de semana acrescentam ao cenário de economia fraca?",
+     "resposta_central": "As instituições consultadas projetam crescimento pequeno em 2027, e os indicadores de outubro mostram fraqueza no início do quarto trimestre. A confirmação de recessão técnica depende do resultado do trimestre inteiro.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "A previsão para 2027 e os indicadores de outubro já confirmam recessão?",
+       "por_que_e_necessaria": "É preciso separar previsão anual, resultados mensais e duas quedas trimestrais consecutivas.",
+       "resposta_que_o_texto_da": "Não. A projeção é de crescimento, e uma nova queda trimestral do PIB ainda precisa ser confirmada.",
+       "evidencias": [
+        "c1",
+        "c2",
+        "c3",
+        "c6"
+       ]
+      },
+      {
+       "pergunta": "O que mudou para a contenção dos gastos públicos?",
+       "por_que_e_necessaria": "Uma autorização de gasto e um pedido de suspensão judicial têm efeitos e estágios diferentes.",
+       "resposta_que_o_texto_da": "Mendonça homologou a ampliação do limite da DPU; a suspensão das regras contestadas pela OAB ainda depende do STF.",
+       "evidencias": [
+        "c101",
+        "c103"
+       ]
+      },
+      {
+       "pergunta": "As empresas já têm uma decisão final sobre a transição da jornada?",
+       "por_que_e_necessaria": "O voto do relator não encerra o julgamento, e sua proposta contém uma proteção temporária contra parte do custo.",
+       "resposta_que_o_texto_da": "Dino defendeu manter a data e dispensar determinadas horas extras durante a transição. O plenário decide até terça-feira.",
+       "evidencias": [
+        "c601",
+        "c602",
+        "c604"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "Os indicadores de outubro não fecham o quarto trimestre. Só outra queda trimestral do PIB confirmaria recessão técnica.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "O enquadramento científico do Senado já amplia os gastos?",
+       "motivo": "A conta apresentada indica redução inicial de R$ 858,6 mil no espaço para gastos em 2027. Fica fora para priorizar a autorização da DPU e a economia contestada pela OAB."
+      },
+      {
+       "pergunta": "Os atrasos nos fundos de recebíveis e os vencimentos das empresas anunciam uma crise de crédito?",
+       "motivo": "História secundária retirada para manter o texto curto. Os fundos misturam empresas e consumidores, e a Fitch considera baixo o risco de refinanciamento das boas pagadoras."
+      },
+      {
+       "pergunta": "Por que o consumo enfraquece apesar do emprego forte?",
+       "motivo": "O mecanismo e seu limite já foram tratados em 04/12; retomá-los repetiria o argumento anterior."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "A definição explicita a comparação com o trimestre anterior tanto para o terceiro quanto para o quarto trimestre."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "O texto identifica a suspensão do pagamento de precatórios como uma das regras questionadas, define essas dívidas e liga a regra à economia prevista."
+      },
+      {
+       "id": "R3",
+       "resposta": "corrigido",
+       "explicacao": "A jornada semanal foi traduzida em cinco dias de oito horas e 24 minutos. A dispensa proposta incide sobre o adicional pelos minutos além das oito horas."
+      },
+      {
+       "id": "R4",
+       "resposta": "corrigido",
+       "explicacao": "A data completa e o horário foram substituídos por “durante o primeiro ano” e “até terça-feira”. A previsão ganhou a comparação de segundo crescimento mais fraco dos mandatos de Lula."
+      },
+      {
+       "id": "R5",
+       "resposta": "corrigido",
+       "explicacao": "Frases curtas separam a comparação da previsão, a pressão sobre o custo da hora e a decisão pendente do plenário, sem ampliar o texto."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Estadão Conteúdo / Projeções Broadcast",
+     "afirmacao": "Levantamento com 20 instituições, após o PIB do 3T, aponta alta de 0,6% do PIB em 2027, a segunda mais fraca entre os mandatos de Lula.",
+     "numeros": [
+      "0,6%",
+      "20 instituições"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/pib-de-2027-deve-ser-o-mais-fraco-de-lula-desde-a-crise-financeira-internacional/",
+      "data": "2026-12-12",
+      "trecho": "Levantamento do Projeções Broadcast com 20 instituições, realizado após a divulgação do resultado, aponta crescimento de apenas 0,6% para o ano que vem."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Estadão Conteúdo",
+     "afirmacao": "Alguns economistas já ponderam que o Brasil possa estar em recessão técnica; o ponto de partida de 2027 é mais baixo.",
+     "numeros": [
+      "0,4%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/pib-de-2027-deve-ser-o-mais-fraco-de-lula-desde-a-crise-financeira-internacional/",
+      "data": "2026-12-12",
+      "trecho": "levando alguns economistas a ponderar a possibilidade de o Brasil já estar numa recessão técnica."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "IBGE (resumo do Valor)",
+     "afirmacao": "Indústria caiu 0,2% em outubro e acumula perda de 4,5% em seis meses; serviços sem alta desde abril e -0,8% em seis meses; varejo restrito +0,1%, ampliado -0,8%.",
+     "numeros": [
+      "0,2%",
+      "4,5%",
+      "0,8%",
+      "0,1%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/brasil/artigo/comercio-industria-e-servicos-confira-o-resumo-da-economia-em-outubro.ghtml",
+      "data": "2026-12-13",
+      "trecho": "os indicadores conjunturais de outubro deixam claro um início de quarto trimestre ainda negativo."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Focus: PIB de 2027 em 1,00% (19/11) e 0,71% (04/12).",
+     "numeros": [
+      "1,00",
+      "0,71"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-11-16",
+     "saida": "2026-12-04: PIB Total 2027: 0,71 (em 2026-11-19: 1,00)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-11-19: Câmbio 2026: 5,55\n2026-11-19: Câmbio 2027: 5,50\n2026-11-19: Câmbio 2028: 5,50\n2026-11-19: Câmbio 2029: 5,55\n2026-11-19: Câmbio 2030: 5,60\n2026-11-19: IPCA 2026: 5,15\n2026-11-19: IPCA 2027: 5,12\n2026-11-19: IPCA 2028: 4,00\n2026-11-19: IPCA 2029: 4,00\n2026-11-19: IPCA 2030: 3,95\n2026-11-19: IPCA 12m: 5,41\n2026-11-19: PIB Total 2026: 1,70\n2026-11-19: PIB Total 2027: 1,00\n2026-11-19: PIB Total 2028: 1,71\n2026-11-19: PIB Total 2029: 2,00\n2026-11-19: PIB Total 2030: 2,00\n2026-11-19: Selic 2026: 13,75\n2026-11-19: Selic 2027: 13,00\n2026-11-19: Selic 2028: 11,00\n2026-11-19: Selic 2029: 10,50\n2026-11-19: Selic 2030: 10,25\n2026-11-27: Câmbio 2026: 5,60\n2026-11-27: Câmbio 2027: 5,50\n2026-11-27: Câmbio 2028: 5,51\n2026-11-27: Câmbio 2029: 5,55\n2026-11-27: Câmbio 2030: 5,60\n2026-11-27: IPCA 2026: 5,17\n2026-11-27: IPCA 2027: 5,19\n2026-11-27: IPCA 2028: 4,00\n2026-11-27: IPCA 2029: 4,00\n2026-11-27: IPCA 2030: 3,92\n2026-11-27: IPCA 12m: 5,42\n2026-11-27: PIB Total 2026: 1,70\n2026-11-27: PIB Total 2027: 0,90\n2026-11-27: PIB Total 2028: 1,70\n2026-11-27: PIB Total 2029: 2,00\n2026-11-27: PIB Total 2030: 2,00\n2026-11-27: Selic 2026: 13,75\n2026-11-27: Selic 2027: 13,00\n2026-11-27: Selic 2028: 11,25\n2026-11-27: Selic 2029: 10,75\n2026-11-27: Selic 2030: 10,25\n2026-12-04: Câmbio 2026: 5,60\n2026-12-04: Câmbio 2027: 5,50\n2026-12-04: Câmbio 2028: 5,59\n2026-12-04: Câmbio 2029: 5,60\n2026-12-04: Câmbio 2030: 5,60\n2026-12-04: IPCA 2026: 5,18\n2026-12-04: IPCA 2027: 5,32\n2026-12-04: IPCA 2028: 4,02\n2026-12-04: IPCA 2029: 4,00\n2026-12-04: IPCA 2030: 4,00\n2026-12-04: IPCA 12m: 5,52\n2026-12-04: PIB Total 2026: 1,70\n2026-12-04: PIB Total 2027: 0,71\n2026-12-04: PIB Total 2028: 1,60\n2026-12-04: PIB Total 2029: 2,00\n2026-12-04: PIB Total 2030: 2,00\n2026-12-04: Selic 2026: 13,75\n2026-12-04: Selic 2027: 13,00\n2026-12-04: Selic 2028: 11,00\n2026-12-04: Selic 2029: 10,50\n2026-12-04: Selic 2030: 10,00\n"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A queda do Focus para 2027 entre 19/11 e 04/12 foi de 0,29 ponto.",
+     "numeros": [
+      "0,29"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"1.00-0.71\"",
+     "saida": "1.00-0.71 = 0,2900 (com 3 casas: 0,290; com 2 casas: 0,29; com 1 casa: 0,3)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "1.00-0.71 = 0,2900 (com 3 casas: 0,290; com 2 casas: 0,29; com 1 casa: 0,3)\n"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Desde 2001 o site conta 7 recessões (2 ou mais trimestres de queda); o último PIB no histórico do site era 2T2026 (+0,5%) antes do 3T.",
+     "numeros": [
+      "0,5%"
+     ],
+     "comando": ".venv/bin/python src/conta.py recessoes",
+     "saida": "Últimos 8 trimestres: ... 1T2026 1,1%, 2T2026 0,5%",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "PIB contra o trimestre anterior, com ajuste sazonal (IBGE, tabela 5932, variável 6564: PIB dessazonalizado contra o trimestre imediatamente anterior, uma casa decimal.). Último: 2T2026 (0,5%).\nRecessões, contadas como 2 ou mais trimestres seguidos de queda:\nde 2T2001 a 4T2001: quedas de -0,5%, -0,5%, -0,3%\nde 1T2003 a 2T2003: quedas de -0,4%, -0,8%\nde 4T2008 a 1T2009: quedas de -3,8%, -1,4%\nde 2T2014 a 3T2014: quedas de -1,5%, -0,1%\nde 1T2015 a 1T2016: quedas de -0,8%, -2,4%, -1,6%, -0,8%, -1,4%\nde 3T2016 a 4T2016: quedas de -0,5%, -0,1%\nde 1T2020 a 2T2020: quedas de -2,3%, -8,9%\nÚltimos 8 trimestres: 3T2024 0,9%, 4T2024 0,1%, 1T2025 1,3%, 2T2025 0,4%, 3T2025 0,1%, 4T2025 0,2%, 1T2026 1,1%, 2T2026 0,5%\n"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A prévia do PIB do BC caiu 0,4% nos 3 meses até outubro; crescimento em 12 meses 1,4%.",
+     "numeros": [
+      "0,4%",
+      "1,4%"
+     ],
+     "comando": "",
+     "saida": "A prévia do PIB do Banco Central caiu 0,4% nos 3 meses até outubro, contra os 3 meses anteriores.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Desemprego 5,1%, mínima da série; renda média R$ 3.812.",
+     "numeros": [
+      "5,1%",
+      "R$ 3.812"
+     ],
+     "comando": "",
+     "saida": "O desemprego está no menor valor desde 2012, quando começa a série.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "documento",
+     "dono": "Itaú",
+     "afirmacao": "O Itaú mantém alta de 0,5% do PIB em 2027, com 50% de chance de queda.",
+     "numeros": [
+      "0,5%",
+      "50%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/itau-ve-50-chance-pib-negativo-2027/",
+      "data": "2026-11-25",
+      "trecho": "O Itaú mantém alta de 0,5% do PIB em 2027, mas vê metade de chance de queda"
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A renda comprometida com parcelas e juros é a maior desde 2005.",
+     "numeros": [
+      "29,0%"
+     ],
+     "comando": "",
+     "saida": "A parte da renda que vai para dívidas é a maior desde 2005, quando começa a série.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c101",
+     "tipo": "documento",
+     "dono": "STF (ministro André Mendonça) / acordo DPU-União",
+     "afirmacao": "Mendonça homologou em 13/12 um acordo que amplia o limite de gasto da DPU fora do arcabouço: R$ 400 milhões em 2027, R$ 800 milhões em 2028, até R$ 2,4 bilhões permanentes em 2032.",
+     "numeros": [
+      "R$ 400 milhões",
+      "R$ 800 milhões",
+      "R$ 2,4 bilhões",
+      "2032"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/republica/mendonca-homologa-acordo-bilionario-que-flexibiliza-arcabouco-fiscal-para-a-dpu/",
+      "data": "2026-12-13",
+      "trecho": "o limite será ampliado em R$ 400 milhões em 2027, R$ 800 milhões em 2028 e assim sucessivamente, até atingir um acréscimo permanente de R$ 2,4 bilhões em 2032."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c102",
+     "tipo": "documento",
+     "dono": "Senado Federal (Conorf, nota técnica)",
+     "afirmacao": "Com o enquadramento do Senado como ICT, R$ 28,6 milhões saem do limite de 2027 e as receitas próprias são estimadas em R$ 27,8 milhões. O efeito inicial é uma redução de R$ 858,6 mil.",
+     "numeros": [
+      "R$ 28,6 milhões",
+      "R$ 27,8 milhões",
+      "R$ 858,6 mil"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
+      "data": "2026-12-12",
+      "trecho": "Com isso, foram deduzidos R$ 28,6 milhões do limite de despesas do Senado para o ano que vem. Já as receitas próprias foram estimadas em R$ 27,8 milhões, que poderão financiar gastos nesse mesmo montante, agora sem esbarrar no teto de gastos."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c103",
+     "tipo": "documento",
+     "dono": "Governo federal (estimativa oficial citada pela OAB)",
+     "afirmacao": "A OAB ajuizou em 12/12 ação com pedido de cautelar no STF contra a emenda do ajuste (PEC 26/2026). A regra de precatórios que ela contesta reduz despesas em R$ 15 bi em 2027 e em R$ 63,5 bi de 2027 a 2030, segundo estimativas oficiais.",
+     "numeros": [
+      "R$ 15 bilhões",
+      "R$ 63,5 bilhões",
+      "2027 a 2030"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/",
+      "data": "2026-12-13",
+      "trecho": "pesas em R$ 15 bilhões em 2027 e em R$ 63,5 bilhões de 2027 a 2030."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Flávio Dino, ministro do STF (relator)",
+     "afirmacao": "Dino antecipou o voto no plenário virtual do STF e defendeu manter o início da transição da escala 6x1 em 16/12; os demais ministros votam até as 23h59 de terça (15).",
+     "numeros": [
+      "16 de dezembro",
+      "23h59 de terça (15)"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+      "data": "2026-12-13",
+      "trecho": "O ministro Flávio Dino , do STF (Supremo Tribunal Federal), antecipou neste domingo (13) o seu voto no julgamento sobre a transição da escala 6x1 e defendeu manter o início da redução da jornada para a quarta-feira (16)."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Congresso Nacional (emenda constitucional)",
+     "afirmacao": "A transição prevê jornada de 42 horas no primeiro ano e 40 horas semanais depois de 15/12/2027; Dino votou para dispensar hora extra pelos 24 minutos a mais por dia só até essa data.",
+     "numeros": [
+      "42 horas",
+      "40 horas",
+      "8 horas e 24 minutos",
+      "15 de dezembro de 2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+      "data": "2026-12-13",
+      "trecho": "A regra de transição determinada pela PEC prevê uma jornada de 42 horas durante o primeiro ano."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Procuradoria-Geral da República",
+     "afirmacao": "A PGR, na sexta (11), pediu o adiamento em uma das ações, e Lula disse ser contra o adiamento.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+      "data": "2026-12-13",
+      "trecho": "Ao votar para manter o início da transição para 16 de dezembro, Dino vai contra a manifestação da PGR (Procuradoria-Geral da República). Na sexta (11), o órgão deu parecer defendendo que a nova escala fosse adiada ."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Advocacia-Geral da União",
+     "afirmacao": "A AGU defendeu no sábado (12) que o STF mantenha a data; a ação é da Confenen, não da CNI.",
+     "numeros": [
+      "16 de dezembro"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor (g1)",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml",
+      "data": "2026-12-12",
+      "trecho": "A manifestação foi feita em uma das ações que tramita no STF pedindo que o prazo para adequação às novas regras trabalhistas seja ampliado e a entrada em vigor da nova escala, adiado."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Desemprego em 5,1% no trimestre até outubro de 2026, cerca de 5,6 milhões de pessoas.",
+     "numeros": [
+      "5,1%",
+      "5,6 milhões"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz emprego",
+     "saida": "O desemprego foi de 5,1% no trimestre até outubro de 2026 (PNAD Contínua, do IBGE).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "O desemprego foi de 5,1% no trimestre até outubro de 2026 (PNAD Contínua, do IBGE).\nA força de trabalho (quem trabalha ou procura trabalho) era de 109,2 milhões de pessoas no trimestre até outubro de 2026: cada ponto de desemprego são cerca de 1,1 milhão de pessoas sem trabalho, e o desemprego de hoje são cerca de 5,6 milhões de pessoas.\nNas quedas do PIB de 2T2014 a 4T2016, o desemprego foi de 6,9% no trimestre até junho de 2014 para 13,9% no trimestre até março de 2017, o maior até 12 meses depois do fim da recessão: 7,0 pontos a mais.\nNas quedas do PIB de 1T2020 a 2T2020, o desemprego foi de 12,4% no trimestre até março de 2020 para 14,9% no trimestre até setembro de 2020, o maior até 12 meses depois do fim da recessão: 2,5 pontos a mais.\nA série começa em março de 2012. O desemprego costuma subir depois que a recessão começa e cair devagar depois que ela acaba.\n"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "documento",
+     "dono": "Broadcast (Estadão) com dados da CVM",
+     "afirmacao": "O atraso acima de 90 dias nos FIDCs foi de 5,28% para 5,91% da carteira em um ano; a conta é da Broadcast sobre os informes da CVM.",
+     "numeros": [
+      "5,91%",
+      "5,28%",
+      "R$ 35,1 bilhões",
+      "R$ 46,6 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/onde-investir/fidcs-crescem-mas-atraso-acima-de-90-dias-avanca-quase-duas-vezes-mais/",
+      "data": "2026-12-12",
+      "trecho": "Os créditos com mais de 90 dias de atraso representavam 5,91% do total em outubro deste ano, ante 5,28% um ano antes."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "R$ 46,6 bi sobre R$ 788,2 bi dá 5,91%, o que confere com a notícia.",
+     "numeros": [
+      "5,91"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"46.6/788.2*100\"",
+     "saida": "46.6/788.2*100 = 5,9122 (com 3 casas: 5,912; com 2 casas: 5,91; com 1 casa: 5,9)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "46.6/788.2*100 = 5,9122 (com 3 casas: 5,912; com 2 casas: 5,91; com 1 casa: 5,9)\n"
+     }
+    },
+    {
+     "id": "c608",
+     "tipo": "documento",
+     "dono": "CVM",
+     "afirmacao": "Segundo a CVM, a autarquia identifica aumento generalizado da inadimplência, mas não tem diagnóstico de que os fundos comprem ativos de qualidade inferior.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/onde-investir/fidcs-crescem-mas-atraso-acima-de-90-dias-avanca-quase-duas-vezes-mais/",
+      "data": "2026-12-12",
+      "trecho": "Embora identifique um aumento generalizado da inadimplência na economia, a autarquia não tem diagnóstico de que os fundos estejam adquirindo ativos de qualidade inferior."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c609",
+     "tipo": "documento",
+     "dono": "Fitch Ratings",
+     "afirmacao": "A Fitch calcula R$ 550 bilhões em dívidas a vencer em 2027 e 2028 em 300 empresas, R$ 210 bilhões só no próximo ano.",
+     "numeros": [
+      "R$ 550 bilhões",
+      "R$ 210 bilhões",
+      "300 companhias"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (C-Level)",
+      "url": "https://c-level.folha.uol.com.br/financas/2026/12/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito.shtml",
+      "data": "2026-12-13",
+      "trecho": "O total de dívidas a vencer em 2027 e 2028, período em que a Selic deve continuar em dois dígitos, chega a R$ 550 bilhões, segundo cálculos da Fitch Ratings com base em um grupo de 300 companhias."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c610",
+     "tipo": "documento",
+     "dono": "Fitch Ratings",
+     "afirmacao": "Para cada empresa com nota elevada pela Fitch em 2026, 2,5 sofreram rebaixamento; o risco de rolagem das boas pagadoras é considerado baixo.",
+     "numeros": [
+      "2,5"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (C-Level)",
+      "url": "https://c-level.folha.uol.com.br/financas/2026/12/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito.shtml",
+      "data": "2026-12-13",
+      "trecho": "para cada companhia que teve a nota de crédito elevada pela agência neste ano, 2,5 sofreram rebaixamento diante do juro alto e do crédito mais restrito."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c611",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Atraso de mais de 90 dias das empresas no sistema bancário: 3,32% em out/2026, contra 2,82% em out/2025 (Banco Central, SGS 21083).",
+     "numeros": [
+      "3,32",
+      "2,82"
+     ],
+     "comando": ".venv/bin/python src/fontes.py dado 21083",
+     "saida": "01/10/2025: 2.82; 01/11/2025: 2.75; 01/12/2025: 2.70; 01/01/2026: 2.87; 01/02/2026: 3.07; 01/03/2026: 3.06; 01/04/2026: 3.15; 01/05/2026: 3.25; 01/06/2026: 3.18; 01/07/2026: 3.32; 01/08/2026: 3.36; 01/09/2026: 3.30; 01/10/2026: 3.32",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "nao_confere",
+      "por_que": "número que não está nos dados do site nem num fato da memória com fonte"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: o jornal dentro da frase (Broadcast, pelo Valor); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+      "o texto tem 223 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "ritmo_emprego",
+     "lente": "o_que_mudaria"
+    },
+    {
+     "historia": "contas_governo",
+     "lente": "o_que_mudaria"
+    },
+    {
+     "historia": "fim_da_escala_6x1",
+     "lente": "quem_decide"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-13",
+     "titulo": "Congresso aprova ajuste menor que o proposto"
+    },
+    {
+     "data": "2026-12-04",
+     "titulo": "Indústria começa o último trimestre em queda"
+    },
+    {
+     "data": "2026-11-30",
+     "titulo": "BB exige mais garantias enquanto governo amplia apoio ao crédito"
+    }
+   ],
+   "titulo": "Instituições projetam crescimento de 0,6% do PIB em 2027",
+   "texto": "No levantamento divulgado no sábado, 20 instituições consultadas pelo Projeções Broadcast preveem crescimento de 0,6% do PIB em 2027 [c1]. Seria o segundo mais fraco dos mandatos de Lula [c1]. Os indicadores de outubro reunidos ontem pelo Valor reforçam a fraqueza da atividade [c3]. O IBGE mediu queda na indústria e nos serviços, enquanto o varejo restrito ficou perto da estabilidade [c3]. O PIB recuou no terceiro trimestre frente ao anterior, e outra queda nessa comparação, no quarto, confirmaria recessão técnica [c2, c6].\n\nAndré Mendonça homologou ontem um acordo que amplia em R$ 400 milhões o limite de gastos da Defensoria Pública da União em 2027 [c101]. A ampliação fica fora do arcabouço, a regra que limita as despesas federais [c101]. A OAB, em ação apresentada no sábado e noticiada ontem, questiona, entre outras regras, a suspensão do pagamento de precatórios, dívidas reconhecidas pela Justiça [c103]. Se o STF suspender essa regra, ficará comprometida a economia de R$ 15 bilhões prevista oficialmente para 2027 [c103].\n\nA AGU defendeu no sábado iniciar a jornada menor na quarta-feira, e Flávio Dino votou ontem nessa direção [c601, c604]. A jornada menor encarece a hora trabalhada [c602]. Na primeira etapa, são 42 horas em cinco dias, oito horas e 24 minutos diários [c602]. Dino propôs dispensar o adicional pelos minutos além das oito horas durante o primeiro ano, reduzindo esse custo [c602]. Ainda falta a decisão do plenário, que vota até terça-feira [c601].",
+   "argumento": "A previsão para 2027 reforça a perspectiva de atividade fraca, enquanto decisões pendentes no STF condicionam parte da economia fiscal e dos custos da transição trabalhista.",
+   "porque": "Segundo o relato do Projeções Broadcast, os analistas reduziram as projeções para 2027 após o PIB do terceiro trimestre vir abaixo do esperado.",
+   "pressao": "ritmo",
+   "duracao_s": 444
+  },
+  "termina_em": "ritmo"
+ },
+ "avisos_ao_pedro": [
+  "6 fatos do dia nos últimos 30 dias foram sobre Ritmo da economia, que não tem página própria (19/11, 20/11, 26/11, 3/12, 4/12, 14/12). Vale uma página?"
+ ]
+}
