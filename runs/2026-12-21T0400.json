@@ -1,0 +1,4455 @@
+{
+ "id": "2026-12-21T0400",
+ "gerado_em": "2026-12-21T04:00:06-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-21T04:00:50-03:00",
+  "erros_coleta": [
+   "FRED commodities: falha ao buscar https://fred.stlouisfed.org/graph/fredgraph.csv?id=PALLFNFINDEXM: HTTP 403 em https://fred.stlouisfed.org/graph/fredgraph.csv?id=PALLFNFINDEXM"
+  ],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2026",
+     "Mediana": 1.6974,
+     "numeroRespondentes": 116
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2027",
+     "Mediana": 0.7,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2028",
+     "Mediana": 1.585,
+     "numeroRespondentes": 88
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2029",
+     "Mediana": 2.0,
+     "numeroRespondentes": 76
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 74
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2026",
+     "Mediana": 5.2,
+     "numeroRespondentes": 145
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2027",
+     "Mediana": 5.3188,
+     "numeroRespondentes": 145
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2028",
+     "Mediana": 4.02,
+     "numeroRespondentes": 129
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 121
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2030",
+     "Mediana": 3.925,
+     "numeroRespondentes": 116
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2027",
+     "Mediana": 13.0,
+     "numeroRespondentes": 143
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 125
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 111
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 109
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2031",
+     "Mediana": 10.0,
+     "numeroRespondentes": 14
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2026",
+     "Mediana": 5.6,
+     "numeroRespondentes": 116
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2027",
+     "Mediana": 5.5022,
+     "numeroRespondentes": 116
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2028",
+     "Mediana": 5.6,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2029",
+     "Mediana": 5.6,
+     "numeroRespondentes": 88
+    },
+    {
+     "Data": "2026-12-11",
+     "DataReferencia": "2030",
+     "Mediana": 5.644,
+     "numeroRespondentes": 87
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-11",
+    "Mediana": 5.5137,
+    "numeroRespondentes": 135
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-21T07:00:06+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Poder360": 23,
+    "Estadão": 4,
+    "Valor": 19,
+    "Folha": 13,
+    "Gazeta do Povo": 4,
+    "InfoMoney": 20,
+    "Agência Brasil": 1,
+    "g1": 6
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 1
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 25
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 15
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 36
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 7
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 20
+    },
+    "GDELT": {
+     "http": 200,
+     "erro": "The specified phrase is too short.\n"
+    }
+   },
+   "n_itens": 90
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-20"
+  ],
+  "no_acervo": 90,
+  "na_cesta": 90,
+  "coletas_24h": 24
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "3e2c10ca50def6eed6aee21ceabb189abf5508fdc781a0b44e5a03f5f2450726",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.14035999999999998,
+   "turnos": 2,
+   "duracao_s": 20,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "316c7adc-cc69-4584-b352-ce16e4e57482"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n035",
+      "n015",
+      "n028",
+      "n029",
+      "n024",
+      "n003"
+     ],
+     "outras_ids": [
+      "n007",
+      "n012",
+      "n013",
+      "n025",
+      "n026",
+      "n041",
+      "n053",
+      "n059",
+      "n088"
+     ],
+     "titulo_evento": "Governo e empresas pedem ao STF adiar a CBS e o imposto seletivo para março",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.75,
+     "origem": "politica",
+     "decisor": "tribunal",
+     "instrumento": "imposto",
+     "objetivo": "dar tempo às empresas de se adaptar às regras novas da reforma tributária",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "reforma_tributaria_2027",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261220-01",
+     "porque": "O acordo foi levado ao STF e dá mais dois meses para as empresas se adaptarem. O adiamento custa de R$ 8,8 bi a R$ 11,3 bi ao governo federal em 2027, segundo as estimativas das manchetes."
+    },
+    {
+     "noticia_ids": [
+      "n069"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Juros futuros recuam com receio de recessão e volta de estrangeiros",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O juro que o governo paga para pegar dinheiro emprestado por muitos anos caiu, puxado pela economia mais fraca e pela compra de estrangeiros. O alívio sai do medo de recessão, e não das medidas das contas."
+    },
+    {
+     "noticia_ids": [
+      "n058"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Indústria de transformação deve ter 2027 mais difícil, com juro alto e importados",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A indústria de transformação é a única atividade em queda no PIB de 2026, e a previsão é de que 2027 não traga alívio. O juro alto e a concorrência de produtos importados seguem pesando na produção."
+    },
+    {
+     "noticia_ids": [
+      "n083"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "LCI e LCA passam a pagar 5% de imposto de renda em 2027",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Com o imposto de 5% sobre novos títulos a partir de 1º de janeiro, LCI e LCA ficam menos atraentes para quem investe. Isso pode encarecer o crédito imobiliário e o do agro."
+    },
+    {
+     "noticia_ids": [
+      "n089"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Estudo vê 313,5 mil vagas e custo maior no agro com a escala 5x2",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fim_da_escala_6x1",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Um estudo calcula que a escala 5x2, em vigor desde 16 de dezembro, exige cerca de 313,5 mil contratações no agro para manter a produção. O custo de produção sobe junto."
+    },
+    {
+     "noticia_ids": [
+      "n034",
+      "n044"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Presidente defende Trabuco na Fazenda, sem anunciar medida nova",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": true,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O presidente defendeu a escolha do ex-executivo do Bradesco para a Fazenda, mas sem valor, prazo ou ato novo. O efeito nas contas depende das medidas que ele trouxer em janeiro."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261221-01",
+  "ev-20261221-02",
+  "ev-20261221-03",
+  "ev-20261221-04",
+  "ev-20261221-05"
+ ],
+ "eventos_descartados": [
+  {
+   "noticia_ids": [
+    "n035",
+    "n015",
+    "n028",
+    "n029",
+    "n024",
+    "n003"
+   ],
+   "outras_ids": [
+    "n007",
+    "n012",
+    "n013",
+    "n025",
+    "n026",
+    "n041",
+    "n053",
+    "n059",
+    "n088"
+   ],
+   "titulo_evento": "Governo e empresas pedem ao STF adiar a CBS e o imposto seletivo para março",
+   "estagio": "em_votacao",
+   "chance_aprovacao": 0.75,
+   "origem": "politica",
+   "decisor": "tribunal",
+   "instrumento": "imposto",
+   "objetivo": "dar tempo às empresas de se adaptar às regras novas da reforma tributária",
+   "fator": "contas",
+   "direcao": -1,
+   "magnitude": 1,
+   "historia": "reforma_tributaria_2027",
+   "tema_novo": "",
+   "marco": true,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": false,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261220-01",
+   "porque": "O acordo foi levado ao STF e dá mais dois meses para as empresas se adaptarem. O adiamento custa de R$ 8,8 bi a R$ 11,3 bi ao governo federal em 2027, segundo as estimativas das manchetes.",
+   "motivo": "mesmo fato do evento ev-20261220-01",
+   "fontes": [
+    {
+     "veiculo": "Estadão",
+     "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+     "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/",
+     "publicado_em": "2026-12-20T17:28+00:00"
+    },
+    {
+     "veiculo": "Gazeta do Povo",
+     "titulo": "Governo pede a Toffoli homologação de acordo para adiar reforma tributária",
+     "url": "https://www.gazetadopovo.com.br/economia/governo-pede-a-toffoli-homologacao-de-acordo-para-adiar-reforma-tributaria/",
+     "publicado_em": "2026-12-20T21:43+00:00"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+     "publicado_em": "2026-12-20T19:17-03:00"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
+     "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+     "publicado_em": "2026-12-20T19:17+00:00"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Adiamento da reforma tributária terá impacto de até R$ 10 bi para a União, indicam estimativas",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml",
+     "publicado_em": "2026-12-20T19:40+00:00"
+    },
+    {
+     "veiculo": "Estadão",
+     "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+     "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+     "publicado_em": "2026-12-21T02:30+00:00"
+    }
+   ]
+  }
+ ],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.038595922433982,
+     "ref": "2026-10",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.22606708330511885
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-21",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": 0.3600000000000003,
+     "ref": "2026-11",
+     "nivel": 4.82,
+     "antes": 4.46,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.053126004545759505
+    }
+   ],
+   "ruim": -0.7113597669769809,
+   "cenario_ruim": -2.000626350855672,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.43474147930363527,
+    "ref": "2026-10"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.6999999999999998,
+    "ref": "2026-12-11",
+    "ano": 1.6974,
+    "ano_seguinte": 0.7
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.8059057733735004,
+    "ref": "2026-12-21",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5137,
+    "focus_data": "2026-12-11"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.09999999999999964,
+    "ref": "2026-12-18",
+    "nivel": 7.54,
+    "mediana": 7.44,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 10.144449830344172,
+    "ref": "2026-12-18",
+    "nivel": 5.6807
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.390000000000001,
+    "ref": "2026-10",
+    "nivel": 83.28
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": -2.7801166500194707,
+    "ref": "2026-11",
+    "nivel": 208.509068928,
+    "reaproveitado": true
+   }
+  ],
+  "reaproveitados": [
+   "commodities"
+  ],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.28,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 81.97,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.3100000000000023,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.28,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6807,
+       "dia": "2026-12-18",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.64697253372966,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.54,
+       "dia": "2026-12-18",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": -0.009999999999999787,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.54,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 81,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5137,
+       "dia": "2026-12-11",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9142999999999999,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5137,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 71,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-21",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.8059057733735004,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.94936,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 109.95302,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.43474147930364637,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "mercado": {
+    "saldo": -0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261221-01"
+    ]
+   },
+   "atividade": {
+    "saldo": 0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261221-02",
+     "ev-20261221-04"
+    ]
+   },
+   "credito": {
+    "saldo": 0.25,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261221-03"
+    ]
+   },
+   "contas": {
+    "saldo": -0.15,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261221-05"
+    ]
+   }
+  },
+  "saldo": 0.35,
+  "sentido": "igual",
+  "n": 5
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,0% em um ano (prévia do PIB, de agosto a outubro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,7% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,8% em um ano até novembro (IPCA). Um ano antes, a alta era de 4,5%: os preços sobem mais rápido.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,5% ao ano acima da inflação para pegar dinheiro até 2035 (18/12). É 0,1 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,68 em 18/12, 10,1% mais caro que em meados de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,3% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 2,8% mais baratos em 6 meses até novembro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-20T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "sigla que a leitora não conhece (CBS): escreva o nome por extenso, se ele explica: Governo e empresas pedem ao STF adiar a CBS e o imposto sele",
+   "palavra que o site trocou: diga o juro de 10 anos (o que o governo paga, acima da inflação, para pegar dinheiro emprestado por uns 10 anos) e, para a pressão, Desconfiança de quem investe: Juros futuros recuam com receio de recessão e volta de estra",
+   "título com 81 caracteres: Indústria de transformação deve ter 2027 mais difícil, com j",
+   "sigla que a leitora não conhece (LCA, LCI): escreva o nome por extenso, se ele explica: LCI e LCA passam a pagar 5% de imposto de renda em 2027"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "2026-12-20:E1",
+    "ordem": 1,
+    "evento": "ev-20261220-01",
+    "titulo": "Fazenda propõe ao STF adiar a CBS e o imposto seletivo para março",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A Fazenda propôs ao STF empurrar a cobrança dos novos impostos sobre consumo de janeiro para março, o que dá às empresas dois meses a mais para se adaptar. A proposta ainda depende do aval do Supremo.",
+    "historia": "reforma_tributaria_2027",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 21,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Fazenda acolhe pedido de associações para propor ao STF adiamento, para março, do início de testes da reforma tributária",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/fazenda-acolhe-pedido-de-associaes-para-propor-ao-stf-adiamento-para-maro-do-incio-de-testes-da-reforma-tributria.ghtml",
+      "publicado_em": "2026-12-19T19:01+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+      "publicado_em": "2026-12-19T18:35+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
+      "url": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+      "publicado_em": "2026-12-19T18:50+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "publicado_em": "2026-12-19T19:07+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo propõe adiar cobrança da reforma tributária para março",
+      "url": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
+      "publicado_em": "2026-12-19T18:50+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "publicado_em": "2026-12-19T17:26-03:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E2",
+    "ordem": 2,
+    "evento": "ev-20261220-02",
+    "titulo": "Lula publica MP que autoriza empréstimo de R$ 3 bi da Caixa ao BRB",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A medida provisória põe em prática o acordo entre a União e o Distrito Federal, com R$ 3 bi da Caixa e contrapartidas do DF, e reduz o risco de o problema do banco de Brasília se espalhar para o crédito.",
+    "historia": "crise_do_brb",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
+      "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
+      "publicado_em": "2026-12-19T22:30+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Governo publica MP para viabilizar acordo de socorro ao BRB",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/19/governo-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb.ghtml",
+      "publicado_em": "2026-12-19T22:27+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
+      "url": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/",
+      "publicado_em": "2026-12-19T22:23+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
+      "publicado_em": "2026-12-19T18:06-03:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E3",
+    "ordem": 3,
+    "evento": "ev-20261220-03",
+    "titulo": "Fachin cria colegiado que pode suspender o pagamento de precatórios",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A União, os estados e o Distrito Federal poderão questionar precatórios e travar pagamentos por um tempo, o que alivia o caixa do governo se houver irregularidade comprovada.",
+    "historia": "nova",
+    "tema_novo": "precatorios",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+      "publicado_em": "2026-12-19T17:54-03:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml",
+      "publicado_em": "2026-12-19T12:12-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+      "url": "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/",
+      "publicado_em": "2026-12-20T00:55+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E4",
+    "ordem": 4,
+    "evento": "ev-20261220-04",
+    "titulo": "Planejamento vê superávit de até R$ 80 bi em 2027 e rebate a IFI",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O ministro do Planejamento projeta superávit de até R$ 80 bi em 2027 com as novas medidas e diz que a conta da IFI ignora bloqueio de despesas e mais arrecadação. A IFI vê ganho de R$ 21,6 bi.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Estadão",
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Moretti rebate IFI e vê superávit de até R$ 80 bi em 2027 com novas medidas",
+      "url": "https://www.infomoney.com.br/politica/moretti-rebate-ifi-e-ve-superavit-de-ate-r-80-bi-em-2027-com-novas-medidas/",
+      "publicado_em": "2026-12-19T12:54+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Moretti critica projeções da IFI e fala em superavit de R$ 80 bi em 2027",
+      "url": "https://www.poder360.com.br/poder-economia/moretti-critica-projecoes-da-ifi-e-fala-em-superavit-de-r-80-bi-em-2027/",
+      "publicado_em": "2026-12-19T08:55+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
+      "url": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/",
+      "publicado_em": "2026-12-19T11:58+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E5",
+    "ordem": 5,
+    "evento": null,
+    "titulo": "STF tem maioria para barrar aumento de gasto sem compensação",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A maioria no plenário virtual aprova a proposta de Gilmar Mendes que impede o Congresso de criar gasto sem apontar de onde sai o dinheiro, e o governo defendeu a regra.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": "mesmo fato do evento ev-20261219-12",
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba",
+      "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-aprovar-proposta-de-gilmar-que-barra-pautas-bomba/",
+      "publicado_em": "2026-12-19T12:10+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E6",
+    "ordem": 6,
+    "evento": null,
+    "titulo": "Empresas com dívida atrasada chegam a 9,5 milhões em outubro, diz Serasa",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O número de empresas com atraso nas dívidas subiu 1% sobre setembro, segundo a Serasa Experian, e o crédito caro aperta o caixa de quem investe e contrata.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": "mesmo fato do evento ev-20261218-15",
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, diz Serasa Experian",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-diz-serasa-experian.shtml",
+      "publicado_em": "2026-12-19T15:46-03:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E7",
+    "ordem": 7,
+    "evento": null,
+    "titulo": "Tesouro quer menos títulos ligados à Selic na dívida em 2027",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O Tesouro quer reduzir o peso da Selic na dívida, o que deixa as contas menos sujeitas a cada alta de juro.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": "mesmo fato do evento ev-20261219-02",
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/tesouro-mira-reduzir-o-peso-da-selic-na-divida-em-2027.ghtml",
+      "publicado_em": "2026-12-19T11:01+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E8",
+    "ordem": 8,
+    "evento": "ev-20261220-05",
+    "titulo": "Escala 5x2 pode custar R$ 1,7 bi ao varejo, calculam bancos",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Bancos estimam que, sem ajustes, a nova jornada consumiria 10,7% do lucro operacional das redes. Elas apostam em autoatendimento e horário menor, o que pode reduzir vagas e vendas.",
+    "historia": "fim_da_escala_6x1",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "InfoMoney",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Varejo corre para se adaptar à escala 5×2, que pode custar R$ 1,7 bi a varejistas",
+      "url": "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/",
+      "publicado_em": "2026-12-19T12:52+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Adaptação à escala 5 x 2 pode trazer riscos. Entenda",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/adaptacao-a-escala-5-x-2-pode-trazer-riscos-entenda.ghtml",
+      "publicado_em": "2026-12-19T12:00+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E9",
+    "ordem": 9,
+    "evento": "ev-20261220-06",
+    "titulo": "Trump propõe tarifa de 10% sobre aviões da Embraer",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A tarifa de 10% sobre aeronaves brasileiras encareceria os jatos nos EUA e pode reduzir as vendas da Embraer ao principal comprador, o que pesa nas exportações do Brasil.",
+    "historia": "tarifas_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Tarifa sobre jatos da Embraer pode encarecer voos nos EUA",
+      "url": "https://www.poder360.com.br/poder-internacional/tarifa-sobre-jatos-da-embraer-pode-encarecer-voos-nos-eua/",
+      "publicado_em": "2026-12-19T08:40+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-20:E10",
+    "ordem": 10,
+    "evento": "ev-20261220-07",
+    "titulo": "Tesouro dos EUA retira sanções a seis empresas e nove petroleiras ligadas ao Irã",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Com menos sanções sobre navios e empresas do setor, o petróleo iraniano circula com mais facilidade, o que pode aliviar o preço do combustível aqui.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Tesouro dos EUA retira sanções contra seis empresas e nove petroleiras ligadas ao Irã",
+      "url": "https://www.infomoney.com.br/mercados/tesouro-dos-eua-retira-sancoes-contra-seis-empresas-e-nove-petroleiras-ligadas-ao-ira/",
+      "publicado_em": "2026-12-19T16:00+00:00"
+     }
+    ],
+    "dia": "2026-12-19",
+    "herdado": true
+   },
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": null,
+    "titulo": "Governo e empresas pedem ao STF adiar a CBS e o imposto seletivo para março",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O acordo foi levado ao STF e dá mais dois meses para as empresas se adaptarem. O adiamento custa de R$ 8,8 bi a R$ 11,3 bi ao governo federal em 2027, segundo as estimativas das manchetes.",
+    "historia": "reforma_tributaria_2027",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 15,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Valor",
+     "g1"
+    ],
+    "descartado": "mesmo fato do evento ev-20261220-01",
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+      "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/",
+      "publicado_em": "2026-12-20T17:28+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Governo pede a Toffoli homologação de acordo para adiar reforma tributária",
+      "url": "https://www.gazetadopovo.com.br/economia/governo-pede-a-toffoli-homologacao-de-acordo-para-adiar-reforma-tributaria/",
+      "publicado_em": "2026-12-20T21:43+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+      "publicado_em": "2026-12-20T19:17-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
+      "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+      "publicado_em": "2026-12-20T19:17+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Adiamento da reforma tributária terá impacto de até R$ 10 bi para a União, indicam estimativas",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml",
+      "publicado_em": "2026-12-20T19:40+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+      "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+      "publicado_em": "2026-12-21T02:30+00:00"
+     }
+    ],
+    "dia": "2026-12-20"
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261221-01",
+    "titulo": "Juros futuros recuam com receio de recessão e volta de estrangeiros",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O juro que o governo paga para pegar dinheiro emprestado por muitos anos caiu, puxado pela economia mais fraca e pela compra de estrangeiros. O alívio sai do medo de recessão, e não das medidas das contas.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Risco de recessão e apetite estrangeiro derrubam juros no Brasil",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/risco-de-recessao-e-apetite-estrangeiro-derrubam-juros-no-brasil.ghtml",
+      "publicado_em": "2026-12-20T11:03+00:00"
+     }
+    ],
+    "dia": "2026-12-20"
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261221-02",
+    "titulo": "Indústria de transformação deve ter 2027 mais difícil, com juro alto e importados",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A indústria de transformação é a única atividade em queda no PIB de 2026, e a previsão é de que 2027 não traga alívio. O juro alto e a concorrência de produtos importados seguem pesando na produção.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/em-queda-industria-de-transformacao-deve-ter-2027-mais-dificil-com-juros-altos-e-importados.shtml",
+      "publicado_em": "2026-12-20T12:29-03:00"
+     }
+    ],
+    "dia": "2026-12-20"
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261221-03",
+    "titulo": "LCI e LCA passam a pagar 5% de imposto de renda em 2027",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Com o imposto de 5% sobre novos títulos a partir de 1º de janeiro, LCI e LCA ficam menos atraentes para quem investe. Isso pode encarecer o crédito imobiliário e o do agro.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+      "publicado_em": "2026-12-20T08:00+00:00"
+     }
+    ],
+    "dia": "2026-12-20"
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261221-04",
+    "titulo": "Estudo vê 313,5 mil vagas e custo maior no agro com a escala 5x2",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Um estudo calcula que a escala 5x2, em vigor desde 16 de dezembro, exige cerca de 313,5 mil contratações no agro para manter a produção. O custo de produção sobe junto.",
+    "historia": "fim_da_escala_6x1",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "Escala 5x2 no agronegocio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
+      "publicado_em": "2026-12-20T03:00+00:00"
+     }
+    ],
+    "dia": "2026-12-20"
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261221-05",
+    "titulo": "Presidente defende Trabuco na Fazenda, sem anunciar medida nova",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O presidente defendeu a escolha do ex-executivo do Bradesco para a Fazenda, mas sem valor, prazo ou ato novo. O efeito nas contas depende das medidas que ele trouxer em janeiro.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": true,
+    "n_manchetes": 2,
+    "jornais": [
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "“Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula",
+      "url": "https://www.infomoney.com.br/politica/se-o-povo-confiou-no-torneiro-por-que-nao-posso-confiar-no-banqueiro-diz-lula/",
+      "publicado_em": "2026-12-20T17:34+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Confiaram no torneiro, por que não confiar em banqueiro, diz Lula",
+      "url": "https://www.poder360.com.br/poder-governo/confiaram-no-torneiro-por-que-nao-confiar-em-banqueiro-diz-lula/",
+      "publicado_em": "2026-12-20T14:54+00:00"
+     }
+    ],
+    "dia": "2026-12-20"
+   }
+  ],
+  "desde": "2026-12-19",
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "reforma_tributaria_2027",
+    "titulo": "Reforma tributária em 2027: adiar a CBS e o Imposto Seletivo?",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "contas",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "2026-12-20:E1"
+    ],
+    "jornais": 8,
+    "fato_grande": false,
+    "herdados": 1.0
+   },
+   {
+    "id": "crise_do_brb",
+    "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "mercado",
+     "parcelas"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "2026-12-20:E2"
+    ],
+    "jornais": 4,
+    "fato_grande": false,
+    "herdados": 1.0
+   },
+   {
+    "id": "fim_da_escala_6x1",
+    "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+    "pressao": "emprego",
+    "pressoes": [
+     "emprego",
+     "inflacao",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "2026-12-20:E8",
+     "E5"
+    ],
+    "jornais": 3,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "2026-12-20:E10"
+    ],
+    "jornais": 1,
+    "fato_grande": false,
+    "herdados": 1.0
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E2"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E4"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   },
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 0.75,
+    "candidatos": [
+     "E6",
+     "2026-12-20:E4"
+    ],
+    "jornais": 3,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "tarifas_eua",
+    "titulo": "Tarifas dos EUA sobre o Brasil e o comércio exterior",
+    "pressao": "ritmo",
+    "pressoes": [
+     "mercado",
+     "emprego",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "2026-12-20:E9"
+    ],
+    "jornais": 1,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E3"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "precatorios",
+    "titulo": "Fachin cria colegiado que pode suspender o pagamento de precatórios",
+    "candidatos": [
+     "2026-12-20:E3"
+    ],
+    "dias": 2
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "reforma_tributaria_2027",
+   "titulo": "Reforma tributária em 2027: adiar a CBS e o Imposto Seletivo?",
+   "pontos": 1.0,
+   "motivo": "nenhuma história passou de 1.5: dia calmo",
+   "calmo": true,
+   "nova": false,
+   "pulada": null,
+   "segunda": null,
+   "novidade": []
+  },
+  "final": "2026-12-20:E1",
+  "mesma_historia": [],
+  "segunda_historia": []
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Fazenda propõe adiar novos tributos para março",
+  "paragrafos": [
+   "No sábado, a Fazenda propôs prolongar os testes dos novos tributos sobre consumo por dois meses, adiando a cobrança plena para março. A nota não quantifica o efeito fiscal da proposta. A mudança abrange CBS, IBS e Imposto Seletivo e depende do STF, que manteve na sexta-feira o início em janeiro. Segundo a nota conjunta, o prazo serviria para as empresas “concluírem os ajustes nos seus sistemas operacionais”. Se aprovado, PIS, Cofins, IPI e IOF-Seguros continuariam até 28 de fevereiro, sem intervalo livre de impostos. Cabe ao Supremo aprovar a proposta. Por ora, vale 1º de janeiro de 2027.",
+   "Lula também publicou no sábado a medida provisória que autoriza o empréstimo da Caixa ao BRB, avançando no socorro ao banco. A União não assume obrigações nem oferece garantias, limitando o alcance da medida sobre as contas federais. A execução depende de todos os tribunais envolvidos assinarem contratos com a Caixa para administrar depósitos judiciais por pelo menos 15 anos."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "No sábado, a Fazenda propôs prolongar os testes dos novos tributos sobre consumo por dois meses, adiando a cobrança plena para março. A nota não quantifica o efeito fiscal da proposta. A mudança abrange CBS, IBS e Imposto Seletivo e depende do STF, que manteve na sexta-feira o início em janeiro. Segundo a nota conjunta, o prazo serviria para as empresas “concluírem os ajustes nos seus sistemas operacionais”. Se aprovado, PIS, Cofins, IPI e IOF-Seguros continuariam até 28 de fevereiro, sem intervalo livre de impostos. Cabe ao Supremo aprovar a proposta. Por ora, vale 1º de janeiro de 2027.",
+     "Lula também publicou no sábado a medida provisória que autoriza o empréstimo da Caixa ao BRB, avançando no socorro ao banco. A União não assume obrigações nem oferece garantias, limitando o alcance da medida sobre as contas federais. A execução depende de todos os tribunais envolvidos assinarem contratos com a Caixa para administrar depósitos judiciais por pelo menos 15 anos."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-21T04:03:17-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "615077da32f9cb8ffb1030b1aef36bc998c9a5867dae17fff3ca2940b29fad54",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 1.0109598,
+     "turnos": 8,
+     "duracao_s": 67,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "bf097b83-d12c-486f-9f2a-d3be31d16ae1"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "6c035aa4c38c1bba6d4e88b4592c7d83a8b53496c7c634e74d979e13d64a4c6d",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.6942861,
+     "turnos": 18,
+     "duracao_s": 94,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "07cebfa1-7546-4816-81fb-ead4104f93bf"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "9a83f15d92648404f34ae354c04ee4ac5875d5e18e208e5a18eac0dac76888ed",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.1942812,
+     "turnos": 9,
+     "duracao_s": 37,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "0b6e11ae-35af-4623-88ca-9c69cc952c05"
+    }
+   ],
+   "offline": false,
+   "historia": "reforma_tributaria_2027",
+   "segunda": null,
+   "modo": "calmo",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "reforma_tributaria_2027",
+     "titulo": "Reforma tributária em 2027: adiar a CBS e o Imposto Seletivo?",
+     "pontos": 1.0,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "crise_do_brb",
+     "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 3,
+     "id": "fim_da_escala_6x1",
+     "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "guerra_petroleo",
+     "titulo": "A guerra no Oriente Médio e o petróleo",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 2,
+      "o_que_mudou": "Decisão tomada: Lula editou a MP 1.408/2026 (sábado, 19/12), que autoriza a Caixa a dar ao BRB uma linha de R$ 3 bilhões, em 10 anos e com juros limitados a 100% do CDI. Ela põe em prática o acordo entre a União e o DF homologado por Fux no STF. A MP vale já, mas precisa ser aprovada pelo Congresso para virar definitiva.",
+      "pressao": "Contas do governo (pouco); Desconfiança de quem investe",
+      "efeito": "O dinheiro é da Caixa, e não do Tesouro. O texto diz que a União não assume obrigações nem dá garantias, então a dívida do governo (83,3% do PIB) não muda por esta MP. Se o fundo de reserva não bastar, o DF toma crédito novo na Caixa e faz ajuste fiscal. O alívio é sobre o risco de o problema do BRB se espalhar, não sobre a medida das contas. Dívidas das famílias: a notícia não traz nenhum canal.",
+      "quem_decide_e_quando": "O Congresso precisa votar a MP (sem data nas notícias). A implementação depende da adesão integral do BRB, do DF e dos tribunais de Justiça (DF, AL, BA, MA, PB), que assinam novos contratos de depósitos judiciais com a Caixa por no mínimo 15 anos.",
+      "o_que_mudaria": "Pesaria mais se a União tivesse de assumir dívida ou garantia, se os tribunais não aderirem ou se o fundo de reserva for insuficiente e o DF precisar do segundo crédito da Caixa. Pesaria menos com a MP aprovada e a adesão completa.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603"
+      ]
+     },
+     {
+      "item": 3,
+      "o_que_mudou": "Previsão de banco, e não fato: o analista Luiz Guanais, do BTG Pactual, estima que, sem medidas de compensação, o custo adicional da 5x2 equivaleria a 10,7% do Ebitda somado das varejistas analisadas. Os R$ 1,7 bi são contas de analistas, segundo o Estadão Conteúdo. Com compensação de 30% em eficiência, o BTG vê o impacto cair para cerca de 7,5%. A jornada máxima caiu de 44 para 42 horas em 16/12 e cai para 40 em dezembro de 2027. A hora trabalhada sobe 4,8% agora e 10% no fim. O estudo do agro (313,5 mil vagas) não foi aberto: só há a manchete do g1.",
+      "pressao": "Emprego; Inflação esperada (se o custo for repassado)",
+      "efeito": "O custo é de empresas, e não está na medida da inflação esperada (5,5% nos próximos 12 meses, contra teto de 4,5%). As notícias não trazem repasse a preços. Quem diz que não haverá perda de vendas é o presidente do Assaí, parte interessada. As redes apostam em automação e horário menor, o que pode reduzir vagas. Já as vagas abertas (39 mil em SP no supermercado, segundo a Apas) mostram que contratar é difícil, num desemprego de 5,1%, o menor da série. Mexe pouco hoje: o efeito é de 2027.",
+      "quem_decide_e_quando": "Sem decisão marcada. As empresas escolhem o ajuste a partir de janeiro, como o Assaí, que reduzirá o horário. A próxima etapa legal é a jornada de 40 horas em dezembro de 2027.",
+      "o_que_mudaria": "Pesaria mais se Focus e IPCA de serviços passarem a mostrar repasse, se o desemprego subir ou as vendas de fim de ano ficarem abaixo dos +3,4% reais projetados pela Apas. Pesaria menos se a eficiência compensar o custo, como o BTG supõe.",
+      "vezes": "",
+      "caderno": [
+       "c604",
+       "c605",
+       "c606"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Decisão tomada: o OFAC, do Tesouro dos EUA, tirou da lista de sanções (ordem executiva 13902, setores da economia iraniana) a Babylon Navigation DMCC e mais cinco empresas, além de 9 navios-tanque com bandeira da Libéria. O escritório não deu justificativa. O número de petroleiras (nove) da manchete não aparece no texto; ali são nove navios.",
+      "pressao": "Inflação esperada, juro e contas do governo: nenhuma de forma mensurável",
+      "efeito": "Não mexe em pressão nenhuma por si só. A notícia não traz preço do petróleo, volume nem a reação do mercado. Retirar seis empresas e nove navios é pequeno e não prova que o petróleo iraniano circula mais. Só entraria na inflação esperada (5,5%) se o petróleo caísse de forma sustentada e isso chegasse aos combustíveis.",
+      "quem_decide_e_quando": "O OFAC, sem data nem passo marcado. Não achei documento do OFAC.",
+      "o_que_mudaria": "Nova retirada em massa de sanções, ou queda do Brent que dure e chegue à gasolina e ao diesel. Sem isso, a notícia é ruído.",
+      "vezes": "",
+      "caderno": [
+       "c607"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "1. Quem decidiu, com que poder e quem pode desfazer?",
+      "resposta": "A Fazenda, junto com a AGU e o Comitê Gestor do IBS (estados e municípios), propôs no sábado (19/12) um acordo judicial ao STF. Quem decide é o Supremo: até ele homologar, vale 1º de janeiro. O plenário já tinha referendado, por 7 a 3 (Valor), a negativa de Toffoli. Anunciar não é adiar.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c8"
+      ]
+     },
+     {
+      "pergunta": "2. Qual objetivo o decisor escreveu, e em que documento?",
+      "resposta": "A nota da Fazenda (reproduzida na íntegra pelo InfoMoney): a prorrogação serve para as empresas se adaptarem e concluírem os ajustes nos sistemas; acolhe pedido das confederações. O documento oficial (nota no gov.br ou petição ao STF) não foi aberto; o texto vem da nota reproduzida em jornal. Não há estimativa de impacto própria do acordo.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c4"
+      ]
+     },
+     {
+      "pergunta": "3. Qual é o tamanho?",
+      "resposta": "Pelo acordo, PIS, Cofins, IPI e IOF-Seguros seguem até 28/2/2027, então a Fazenda diz que ele não suspende a exigibilidade de tributos. A Receita estimou, em manifestação ao STF, R$ 65,5 bi de perda por adiar um ano; o pior cenário (PIS/Cofins extintos sem CBS) é de R$ 54,6 bi a R$ 59,5 bi por mês, mas é outro cenário, não o do acordo. O custo de 2 meses com PIS/Cofins mantidos não foi achado. As confederações dizem custo 'próximo de zero' e R$ 42,7 bi/mês de capital de giro retido; a Receita admitiu não ter avaliado os dois. TCU vê risco nos R$ 42 bi do Imposto Seletivo de 2027.",
+      "caderno": [
+       "c2",
+       "c5",
+       "c6",
+       "c9"
+      ]
+     },
+     {
+      "pergunta": "4. Em que pressão do site e em que porta da leitora ela mexe?",
+      "resposta": "Contas do governo (arrecadação do primeiro bimestre e o Imposto Seletivo) e ritmo da economia (caixa das empresas). Porta: preço de cigarro, bebida e carro, que o imposto seletivo encarece a partir da nova data (de fevereiro para março). A Receita limitou a compensação com a CBS (18/12), o que tira caixa das empresas se a data de janeiro valer.",
+      "caderno": [
+       "c4",
+       "c7",
+       "c9"
+      ]
+     },
+     {
+      "pergunta": "Qual é o próximo passo e o que muda o quadro?",
+      "resposta": "A resposta do STF à proposta antes de 1º/1. Se homologar, a cobrança plena de CBS, IBS e Imposto Seletivo vai a 1º/3. Se não, vale janeiro. Alíquota de CBS: 10,5% (Senado) contra 11,35% (TCU).",
+      "caderno": [
+       "c1",
+       "c3",
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Documento oficial do acordo (nota da Fazenda/AGU/CGIBS) — a pesquisa só tinha a reprodução no InfoMoney",
+      "resposta": "Nota conjunta de 19/12/2026, no gov.br da Fazenda: com o aval do STF, testes até 1º/3/2027; PIS, Cofins, IPI e IOF-Seguros seguem até 28/2; o objetivo escrito é a adaptação dos sistemas das empresas. A nota não traz número de impacto. A petição ao STF (ADIs 8.053 e 8.071) não foi lida: o portal do STF deu erro 403.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c4"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Tamanho do adiamento: custo fiscal de adiar uns 2 meses com PIS/Cofins mantidos",
+      "resposta": "Não há conta da Receita para 60 dias. Ela estimou R$ 24,1 bi para um adiamento de 90 dias e R$ 65,5 bi para 12 meses (cálculos entregues a Toffoli, noticiados em 9/12, segundo o Jornal do Comércio). Segundo um resumo de busca, no cenário de 90 dias o PIS/Cofins segue até a CBS valer, mas isso não foi conferido na página. A nota da Fazenda de 19/12 diz que o acordo não suspende a exigibilidade de tributos e não dá número.",
+      "caderno": [
+       "c105",
+       "c2"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Placar do STF na página oficial (c3 vinha do Valor)",
+      "resposta": "A Agência Brasil confirma 7 a 3 em 18/12, no plenário virtual, com o voto de Toffoli prevalecendo. A página do STF não abriu (403).",
+      "caderno": [
+       "c3"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Relatório do TCU sobre os R$ 42 bi do Imposto Seletivo (c9), parecer da Receita sobre compensação (c7) e a petição de 'custo próximo de zero' das confederações (c6) (procurado em: Não deu tempo de buscar nesta rodada, além das buscas acima, que não os mostraram.)",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 3,
+     "nao_achou": 1,
+     "muda_o_argumento": "Não derruba nenhuma resposta, mas completa a do tamanho: a Receita estimou R$ 24,1 bi para um adiamento de 90 dias (noticiado em 9/12). Então a pergunta 3 pode dar uma ordem de grandeza para o acordo de cerca de 60 dias, que a Receita não calculou. O argumento da nota de que o acordo 'não suspende a exigibilidade de tributos' fica de pé."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "a19236bccfaabbbedc219abf2740995236f592de0cacff3e846d23e91ea3e872",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 46,
+      "tokens_entrada": 42373,
+      "tokens_saida": 1896,
+      "tokens_raciocinio": 876
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "daa5732182855cf807ac0786b5c8ba16c53b4e20f8a69d555a5b4d28f083a902",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 18,
+      "tokens_entrada": 6915,
+      "tokens_saida": 845,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "db3d32a4c8be8634a1fb4e5ada8beba857b36ac20cdb9bd060557329c991b9c9",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 56,
+      "tokens_entrada": 44039,
+      "tokens_saida": 2338,
+      "tokens_raciocinio": 1552
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "0ab8151f4e3f1c9dc723cba705f22585308f0c6cfacef67b8b568444d2cad7be",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 38,
+      "tokens_entrada": 43554,
+      "tokens_saida": 1529,
+      "tokens_raciocinio": 359
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "531340e0159f88f84a4827f7f7b2c3fb9443830adb9c9d925da77b73d0f4cd28",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 15,
+      "tokens_entrada": 6899,
+      "tokens_saida": 620,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "75899645c4c935d441b9109f43de2cbb66a3a91db0108fced113a71e9a81a39b",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 13,
+      "tokens_entrada": 44904,
+      "tokens_saida": 387,
+      "tokens_raciocinio": 205
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "e1d16025ccd4e30f",
+      "artigo": {
+       "titulo": "Fazenda propõe adiar novos tributos para março",
+       "pergunta_semana": "",
+       "texto": "No sábado, a Fazenda propôs adiar de janeiro para março a cobrança plena dos novos tributos sobre consumo [c1]. O ganho proposto é tempo de adaptação, sem efeito fiscal quantificado na nota [c2]. A mudança abrange CBS, IBS e Imposto Seletivo e depende do STF, que manteve na sexta-feira o início em janeiro [c1, c3]. Segundo a nota conjunta, o prazo serviria para as empresas “concluírem os ajustes nos seus sistemas operacionais” [c2]. Se aprovado, PIS, Cofins, IPI e IOF-Seguros continuariam até 28 de fevereiro, sem intervalo livre de impostos [c2]. O próximo marco é a resposta do Supremo; até eventual aprovação, vale 1º de janeiro de 2027 [c1].\n\nLula também publicou no sábado a medida provisória que autoriza o empréstimo da Caixa ao BRB, avançando no socorro ao banco [c601, c603]. A União não assume obrigações nem oferece garantias, limitando o alcance da medida sobre as contas federais [c602]. A execução ainda depende da adesão integral dos tribunais envolvidos [c602]. Se o fundo de reserva não bastar, o Distrito Federal terá de tomar novo crédito na Caixa e destinar recursos próprios [c603].",
+       "argumento": "O adiamento tributário oferece tempo de adaptação ainda condicionado ao STF, enquanto o socorro ao BRB avança sem transferir obrigações à União.",
+       "porque": "A Fazenda acolheu o pedido das confederações para que as empresas tenham mais tempo de adaptação às normas e de ajuste dos sistemas.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 171 palavras e 0 intertítulos (o tipo do dia pede de 120 a 200 palavras)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "Há duas notícias: a Fazenda propõe adiar de janeiro para março a cobrança plena de CBS, IBS e Imposto Seletivo, dando às empresas mais tempo para adaptar sistemas; e uma medida provisória autoriza empréstimo da Caixa ao BRB, mas o socorro ainda depende de etapas adicionais. A mudança tributária pesa mais porque afeta a data de entrada em vigor de vários tributos.",
+        "por_que": "O adiamento é apresentado como prazo para as empresas concluírem ajustes operacionais, não como alívio tributário: PIS, Cofins, IPI e IOF-Seguros continuariam sendo cobrados até o fim de fevereiro. No caso do BRB, a União não assume obrigações nem dá garantias; a medida autoriza o empréstimo, mas não assegura por si só sua execução.",
+        "consequencia": "Se o STF aprovar o adiamento, a cobrança plena dos novos tributos passa de janeiro para março e os tributos atuais seguem até 28 de fevereiro. Para o BRB, a MP abre caminho ao empréstimo da Caixa, mas, se o fundo de reserva não bastar, o Distrito Federal terá de buscar novo crédito na Caixa e aportar recursos próprios.",
+        "limite": "O adiamento tributário depende do STF; até eventual aprovação, vale 1º de janeiro de 2027. A nota não quantifica eventual efeito fiscal. A execução do empréstimo ao BRB depende da adesão integral dos tribunais envolvidos."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "“cobrança plena”",
+         "o_que_entendi": "A proposta muda a data da cobrança plena dos novos tributos, não elimina a transição nem todos os tributos cobrados nesse período.",
+         "o_que_precisei_adivinhar": "O texto não explica o que distingue cobrança plena de outras formas de cobrança ou quais obrigações valem antes de março."
+        },
+        {
+         "local": "p2",
+         "trecho": "“A execução ainda depende da adesão integral dos tribunais envolvidos.”",
+         "o_que_entendi": "A autorização da MP não basta para executar o empréstimo; é necessária adesão de todos os tribunais envolvidos.",
+         "o_que_precisei_adivinhar": "Não fica claro que tribunais são esses nem em que consiste a adesão."
+        },
+        {
+         "local": "p2",
+         "trecho": "“Se o fundo de reserva não bastar”",
+         "o_que_entendi": "Caso os recursos do fundo sejam insuficientes, o Distrito Federal terá de obter novo crédito e usar recursos próprios.",
+         "o_que_precisei_adivinhar": "Não se explica qual fundo é esse, quanto tem disponível ou como se determina que não basta."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "O que significa, na prática, “cobrança plena” e quais regras de cobrança valeriam entre janeiro e março?",
+         "trecho_que_a_provocou": "“adiar de janeiro para março a cobrança plena dos novos tributos”",
+         "por_que_importa_para_entender_a_resposta": "Sem essa distinção, não é possível saber exatamente o que muda para as empresas no período, além da continuidade dos tributos atuais."
+        },
+        {
+         "pergunta": "O que os tribunais precisam aprovar ou fazer para que o empréstimo seja executado?",
+         "trecho_que_a_provocou": "“A execução ainda depende da adesão integral dos tribunais envolvidos.”",
+         "por_que_importa_para_entender_a_resposta": "A adesão é apresentada como condição para o socorro avançar, mas o texto não esclarece o que falta nem como essa condição opera."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Fazenda propõe adiar novos tributos para março",
+         "como_li": "O título pode sugerir que os novos tributos só começariam a existir ou a ser cobrados em março. O texto delimita a proposta à cobrança plena e informa que ela depende do STF; até eventual aprovação, vale 1º de janeiro de 2027."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Primeiro parágrafo",
+         "trecho": "adiar de janeiro para março a cobrança plena dos novos tributos sobre consumo",
+         "problema": "“Cobrança plena” fica sem explicação. O leitor frio entendeu o adiamento proposto, mas não identificou que janeiro e fevereiro continuariam sendo meses de testes.",
+         "efeito_para_a_leitora": "Entende as datas e a continuidade dos impostos atuais, mas precisa adivinhar o que distingue o período anterior a março.",
+         "evidencias": [
+          "c1: se o STF acolher o acordo, o período de testes será prorrogado até 1º de março de 2027.",
+          "c2: os testes permanecerão em janeiro e fevereiro, com os tributos atuais mantidos até 28 de fevereiro."
+         ],
+         "correcao_necessaria": "Explicar, na apresentação da proposta, que ela prolonga os testes por dois meses. Substituir uma das duas explicações repetidas sobre adaptação por essa informação, sem alongar o texto."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Segundo parágrafo",
+         "trecho": "A execução ainda depende da adesão integral dos tribunais envolvidos.",
+         "problema": "A condição está preservada, mas não se explica em que consiste a adesão nem por que tribunais participam do socorro. Essa foi uma dúvida expressa do leitor frio.",
+         "efeito_para_a_leitora": "Compreende que a autorização não basta, mas não consegue explicar o que falta para executar o acordo.",
+         "evidencias": [
+          "c602: os tribunais envolvidos deverão firmar novos contratos com a Caixa para administrar depósitos judiciais, por pelo menos 15 anos."
+         ],
+         "correcao_necessaria": "Dizer que todos os tribunais envolvidos precisam assinar contratos de administração dos depósitos judiciais com a Caixa. Para manter a extensão, retirar espaço da referência lateral ao fundo de reserva."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Primeiro parágrafo",
+         "trecho": "O próximo marco é a resposta do Supremo; até eventual aprovação, vale 1º de janeiro de 2027.",
+         "problema": "O parágrafo mantém frases de extensão semelhante, sem uma frase curta que feche a ideia, como também apontou a conferência do código.",
+         "efeito_para_a_leitora": "A condição decisiva fica diluída num ritmo uniforme, em vez de ganhar destaque no fechamento.",
+         "evidencias": [
+          "Conferência do código: “voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia”.",
+          "c1: até eventual aprovação do acordo pelo STF, permanece o início em 1º de janeiro de 2027."
+         ],
+         "correcao_necessaria": "Manter a informação sobre a decisão do Supremo e fechar com uma frase curta, como “Por ora, vale 1º de janeiro de 2027.”"
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2",
+       "R3"
+      ],
+      "pronta": true,
+      "concentrada": false
+     },
+     {
+      "sha": "aeb2fe2d22fb57a8",
+      "artigo": {
+       "titulo": "Fazenda propõe adiar novos tributos para março",
+       "pergunta_semana": "",
+       "texto": "No sábado, a Fazenda propôs prolongar os testes dos novos tributos sobre consumo por dois meses, adiando a cobrança plena para março [c1, c4]. A nota não quantifica o efeito fiscal da proposta [c2]. A mudança abrange CBS, IBS e Imposto Seletivo e depende do STF, que manteve na sexta-feira o início em janeiro [c1, c3]. Segundo a nota conjunta, o prazo serviria para as empresas “concluírem os ajustes nos seus sistemas operacionais” [c2]. Se aprovado, PIS, Cofins, IPI e IOF-Seguros continuariam até 28 de fevereiro, sem intervalo livre de impostos [c2]. Cabe ao Supremo aprovar a proposta [c1]. Por ora, vale 1º de janeiro de 2027 [c1].\n\nLula também publicou no sábado a medida provisória que autoriza o empréstimo da Caixa ao BRB, avançando no socorro ao banco [c601, c603]. A União não assume obrigações nem oferece garantias, limitando o alcance da medida sobre as contas federais [c602]. A execução depende de todos os tribunais envolvidos assinarem contratos com a Caixa para administrar depósitos judiciais por pelo menos 15 anos [c602].",
+       "argumento": "A proposta tributária oferece tempo de adaptação, não uma pausa nos impostos, enquanto o socorro ao BRB avança sem obrigações ou garantias da União.",
+       "porque": "Segundo a nota conjunta da Fazenda, AGU e Comitê Gestor do IBS, a prorrogação proposta atende aos setores econômicos para permitir a adaptação das empresas e os ajustes de seus sistemas.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "o texto tem 159 palavras e 0 intertítulos (o tipo do dia pede de 120 a 200 palavras)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "A Fazenda quer adiar para março a cobrança plena dos novos tributos sobre consumo; até lá, os tributos atuais continuariam valendo. Separadamente, a medida provisória autoriza um empréstimo da Caixa ao BRB, mas a operação ainda depende de contratos com os tribunais envolvidos.",
+        "por_que": "No primeiro caso, a Fazenda diz que os dois meses extras permitiriam às empresas concluir ajustes nos sistemas. No segundo, a medida autoriza o empréstimo, mas a União não assume obrigações nem dá garantias; os tribunais precisam contratar a Caixa para administrar depósitos judiciais por pelo menos 15 anos.",
+        "consequencia": "O adiamento dos novos tributos só ocorrerá se o STF aprovar a proposta; por enquanto, permanece o início previsto para 1º de janeiro de 2027. O empréstimo ao BRB também não está assegurado: sua execução depende da assinatura de todos os contratos mencionados.",
+        "limite": "A nota não quantifica o efeito fiscal do adiamento. O texto também não informa o valor do empréstimo nem detalha quais tribunais precisam assinar os contratos. O ponto de maior peso é o adiamento tributário, pois depende de decisão do STF e altera o calendário de cobrança; o empréstimo é apresentado como um avanço, mas ainda condicionado."
+       },
+       "dificuldades": [],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Que efeito fiscal a proposta de adiamento teria?",
+         "trecho_que_a_provocou": "“A nota não quantifica o efeito fiscal da proposta.”",
+         "por_que_importa_para_entender_a_resposta": "Sem essa informação, não dá para avaliar o impacto financeiro do adiamento."
+        },
+        {
+         "pergunta": "O que exatamente o STF precisa aprovar e quando decidirá?",
+         "trecho_que_a_provocou": "“A mudança [...] depende do STF” e “Cabe ao Supremo aprovar a proposta.”",
+         "por_que_importa_para_entender_a_resposta": "A aprovação é a condição principal para o novo calendário, mas o texto não esclarece o procedimento nem o prazo da decisão."
+        },
+        {
+         "pergunta": "Quais tribunais precisam assinar contratos com a Caixa, e o que acontece se algum não assinar?",
+         "trecho_que_a_provocou": "“A execução depende de todos os tribunais envolvidos assinarem contratos com a Caixa”",
+         "por_que_importa_para_entender_a_resposta": "A assinatura de todos é uma condição para executar o empréstimo, mas não se esclarece quem são os envolvidos nem o efeito de uma eventual falta de assinatura."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Fazenda propõe adiar novos tributos para março",
+         "como_li": "Lido sozinho, pode sugerir que a Fazenda pode efetivar o adiamento. O texto esclarece que a mudança ainda depende do STF e que, por ora, vale a data de 1º de janeiro de 2027."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "A abertura explica que a proposta prolonga os testes por dois meses, adiando a cobrança plena para março."
+        },
+        {
+         "id": "R2",
+         "prova": "O segundo parágrafo explica que todos os tribunais envolvidos precisam assinar contratos com a Caixa para administrar depósitos judiciais por pelo menos 15 anos."
+        },
+        {
+         "id": "R3",
+         "prova": "O primeiro parágrafo termina com a frase curta solicitada: “Por ora, vale 1º de janeiro de 2027.”"
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Primeiro parágrafo",
+      "trecho": "adiar de janeiro para março a cobrança plena dos novos tributos sobre consumo",
+      "problema": "“Cobrança plena” fica sem explicação. O leitor frio entendeu o adiamento proposto, mas não identificou que janeiro e fevereiro continuariam sendo meses de testes.",
+      "efeito_para_a_leitora": "Entende as datas e a continuidade dos impostos atuais, mas precisa adivinhar o que distingue o período anterior a março.",
+      "evidencias": [
+       "c1: se o STF acolher o acordo, o período de testes será prorrogado até 1º de março de 2027.",
+       "c2: os testes permanecerão em janeiro e fevereiro, com os tributos atuais mantidos até 28 de fevereiro."
+      ],
+      "correcao_necessaria": "Explicar, na apresentação da proposta, que ela prolonga os testes por dois meses. Substituir uma das duas explicações repetidas sobre adaptação por essa informação, sem alongar o texto.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "A abertura explica que a proposta prolonga os testes por dois meses, adiando a cobrança plena para março."
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Segundo parágrafo",
+      "trecho": "A execução ainda depende da adesão integral dos tribunais envolvidos.",
+      "problema": "A condição está preservada, mas não se explica em que consiste a adesão nem por que tribunais participam do socorro. Essa foi uma dúvida expressa do leitor frio.",
+      "efeito_para_a_leitora": "Compreende que a autorização não basta, mas não consegue explicar o que falta para executar o acordo.",
+      "evidencias": [
+       "c602: os tribunais envolvidos deverão firmar novos contratos com a Caixa para administrar depósitos judiciais, por pelo menos 15 anos."
+      ],
+      "correcao_necessaria": "Dizer que todos os tribunais envolvidos precisam assinar contratos de administração dos depósitos judiciais com a Caixa. Para manter a extensão, retirar espaço da referência lateral ao fundo de reserva.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O segundo parágrafo explica que todos os tribunais envolvidos precisam assinar contratos com a Caixa para administrar depósitos judiciais por pelo menos 15 anos."
+     },
+     {
+      "id": "R3",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Primeiro parágrafo",
+      "trecho": "O próximo marco é a resposta do Supremo; até eventual aprovação, vale 1º de janeiro de 2027.",
+      "problema": "O parágrafo mantém frases de extensão semelhante, sem uma frase curta que feche a ideia, como também apontou a conferência do código.",
+      "efeito_para_a_leitora": "A condição decisiva fica diluída num ritmo uniforme, em vez de ganhar destaque no fechamento.",
+      "evidencias": [
+       "Conferência do código: “voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia”.",
+       "c1: até eventual aprovação do acordo pelo STF, permanece o início em 1º de janeiro de 2027."
+      ],
+      "correcao_necessaria": "Manter a informação sobre a decisão do Supremo e fechar com uma frase curta, como “Por ora, vale 1º de janeiro de 2027.”",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O primeiro parágrafo termina com a frase curta solicitada: “Por ora, vale 1º de janeiro de 2027.”"
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "A proposta de adiar os novos tributos já alivia as empresas e as contas públicas?",
+     "resposta_central": "Ela oferece mais tempo de adaptação, mas depende do STF, mantém os tributos atuais e não traz estimativa de impacto fiscal.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "Qual calendário vale e quem pode mudá-lo?",
+       "por_que_e_necessaria": "Distingue o anúncio da mudança efetiva.",
+       "resposta_que_o_texto_da": "Janeiro continua valendo até eventual aprovação do acordo pelo STF.",
+       "evidencias": [
+        "c1",
+        "c3"
+       ]
+      },
+      {
+       "pergunta": "Adiar significa ficar dois meses sem pagar impostos?",
+       "por_que_e_necessaria": "Evita confundir adaptação operacional com isenção ou perda integral de arrecadação.",
+       "resposta_que_o_texto_da": "Os tributos atuais permaneceriam até fevereiro; a nota não quantifica o efeito fiscal.",
+       "evidencias": [
+        "c2"
+       ]
+      },
+      {
+       "pergunta": "O socorro ao BRB transfere obrigações à União?",
+       "por_que_e_necessaria": "Separa a autorização de crédito da assunção de dívidas pelo governo federal.",
+       "resposta_que_o_texto_da": "A MP exclui obrigações e garantias da União; a execução depende dos tribunais e pode exigir novo crédito do DF.",
+       "evidencias": [
+        "c601",
+        "c602",
+        "c603"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "A proposta tributária não altera o calendário sem aval do STF, e a manutenção dos impostos atuais não demonstra neutralidade fiscal.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto custaria o adiamento?",
+       "motivo": "As estimativas disponíveis tratam de outros prazos e condições; não permitem calcular o acordo."
+      },
+      {
+       "pergunta": "Quanto a escala 5x2 mudará custos e contratações?",
+       "motivo": "As previsões setoriais ficam fora da seleção curta; o estudo do agro divulgado no domingo está disponível apenas pela manchete."
+      },
+      {
+       "pergunta": "A retirada de sanções alivia os combustíveis?",
+       "motivo": "A notícia não informa preços, volumes ou reação do mercado que sustentem esse efeito."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "A abertura explica que a proposta prolonga os testes por dois meses. Retirada a repetição sobre o tempo de adaptação, conforme c1 e c2."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "A adesão agora é explicada pelos contratos de administração dos depósitos judiciais com a Caixa, conforme c602. Retirada a referência lateral ao fundo de reserva."
+      },
+      {
+       "id": "R3",
+       "resposta": "corrigido",
+       "explicacao": "A decisão do Supremo permanece explícita, seguida da frase curta: “Por ora, vale 1º de janeiro de 2027”, conforme c1."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda, AGU e Comitê Gestor do IBS",
+     "afirmacao": "Nota conjunta de 19/12/2026: Fazenda, AGU e Comitê Gestor do IBS acolheram pedido das confederações para propor ao STF um acordo judicial. Se o STF o acolher, os testes vão até 1º/3/2027, quando começa a cobrança plena de CBS, IBS e Imposto Seletivo; até lá vale 1º/1/2027.",
+     "numeros": [
+      "1º de março de 2027",
+      "1º de janeiro de 2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério da Fazenda (nota conjunta)",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
+      "data": "2026-12-19",
+      "trecho": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS e do Imposto Seletivo. Até que o Acordo seja eventualmente aprovado pelo Supremo Tribunal Federal, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     },
+     "fonte_anterior": {
+      "quem": "InfoMoney (reproduz a nota da Fazenda)",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19",
+      "trecho": "Até que o Acordo seja eventualmente aprovado pelo Supremo Tribunal Federal, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027.",
+      "afirmacao": "A Fazenda, com a AGU e o Comitê Gestor do IBS, propôs ao STF um acordo: se acolhido, o período de testes vai até 1º/3/2027, quando começa a cobrança plena da CBS, do IBS e do Imposto Seletivo; até lá vale 1º/1.",
+      "numeros": [
+       "1º de março de 2027",
+       "1º de janeiro de 2027"
+      ]
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda, AGU e Comitê Gestor do IBS",
+     "afirmacao": "Pela nota conjunta, se homologado o acordo, PIS, Cofins, IPI e IOF-Seguros seguem até 28/2/2027 e o acordo não suspende a exigibilidade de tributos; objetivo escrito: dar tempo às empresas para se adaptarem e ajustarem seus sistemas. A nota não traz estimativa de impacto.",
+     "numeros": [
+      "28 de fevereiro de 2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério da Fazenda (nota conjunta)",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
+      "data": "2026-12-19",
+      "trecho": "Havendo a homologação do Acordo, os testes permanecerão nos meses de janeiro e fevereiro, e PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027. Ou seja, o acordo não suspende a exigibilidade de tributos. Se confirmado o Acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     },
+     "fonte_anterior": {
+      "quem": "InfoMoney (reproduz a nota da Fazenda)",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19",
+      "trecho": "Ou seja, o acordo não suspende a exigibilidade de tributos",
+      "afirmacao": "Pelo acordo, PIS, Cofins, IPI e IOF-Seguros seguem até 28/2/2027; a Fazenda diz que o acordo não suspende a exigibilidade de tributos. Motivo: adaptação dos sistemas das empresas.",
+      "numeros": [
+       "28 de fevereiro de 2027"
+      ]
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Supremo Tribunal Federal",
+     "afirmacao": "Na sexta (18/12), o STF decidiu por 7 votos a 3, no plenário virtual, manter o início da reforma em 1º/1/2027; prevaleceu o voto do relator Dias Toffoli, que rejeitara os pedidos na quarta (16/12).",
+     "numeros": [
+      "7 votos a 3",
+      "1º de janeiro de 2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "data": "2026-12-19",
+      "trecho": "Na sexta-feira (18), o STF decidiu, por 7 votos a 3, manter o início da reforma tributária em 1º de janeiro de 2027 . O julgamento foi concluído no plenário virtual e rejeitou o pedido das confederações que buscavam adiar a cobrança dos novos tributos para março. Prevaleceu o voto do ministro Dias Toffoli, relator do caso"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     },
+     "fonte_anterior": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/19/fazenda-acolhe-pedido-de-associaes-para-propor-ao-stf-adiamento-para-maro-do-incio-de-testes-da-reforma-tributria.ghtml",
+      "data": "2026-12-19",
+      "trecho": "inistros do Supremo, por um placar de 7 x 3 , negaram o adiamento.",
+      "afirmacao": "O plenário do STF referendou na sexta (18/12) a decisão de Toffoli que negou adiar a CBS; Valor relata placar de 7 x 3.",
+      "numeros": [
+       "7 x 3"
+      ]
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "Se o acordo for acolhido, os testes são prorrogados em dois meses, até 1º/3/2027, data de início pleno da CBS, do IBS e do Imposto Seletivo (o 'imposto do pecado').",
+     "numeros": [
+      "dois meses",
+      "1º de março de 2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "data": "2026-12-19",
+      "trecho": "Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027. A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033. Substituição de tributos A data deve marcar o início pleno da cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo , o chamado imposto do pecado"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     },
+     "fonte_anterior": {
+      "quem": "g1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+      "data": "2026-12-19",
+      "trecho": "o chamado imposto do pecado, antes previsto para começar em fevereiro , também terá início somente em março do próximo ano.",
+      "afirmacao": "Fazenda explica que, se o acordo valer, o Imposto Seletivo, antes previsto para fevereiro, também começa só em março.",
+      "numeros": [
+       "fevereiro",
+       "março"
+      ]
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Receita Federal",
+     "afirmacao": "Em manifestação ao STF, a Receita estimou que adiar a reforma por um ano tiraria R$ 65,5 bi da arrecadação da União; no pior cenário (PIS/Cofins extintos sem CBS), a perda seria de R$ 54,6 bi a R$ 59,5 bi por mês. Não é o cenário do acordo.",
+     "numeros": [
+      "R$ 65,5 bilhões",
+      "R$ 54,6 a R$ 59,5 bilhões/mês"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (relata manifestação da Receita)",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19",
+      "trecho": "Em manifestação ao STF, a Receita estimou que adiar a reforma por um ano tiraria R$ 65,5 bilhões da arrecadação da União."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "documento",
+     "dono": "Receita Federal",
+     "afirmacao": "A Receita admitiu que não avaliou o argumento das confederações de custo fiscal próximo de zero nem o de R$ 42,7 bi/mês retidos em capital de giro (estimativa das confederações).",
+     "numeros": [
+      "R$ 42,7 bilhões por mês"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19",
+      "trecho": "“Dado o prazo exíguo para manifestação, não foi possível realizar estudos técnicos fundamentados”, diz a nota."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "documento",
+     "dono": "Receita Federal",
+     "afirmacao": "Em 18/12 a Receita disse em parecer que as regras de compensação de tributos federais não valem por inteiro para a CBS; as empresas pagam mais em dinheiro (segundo a Folha).",
+     "numeros": [
+      "18/12"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (via memória do momento)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml",
+      "data": "2026-12-18",
+      "trecho": "Receita Federal limita o uso de outros tributos para compensar a CBS"
+     },
+     "conferencia": {
+      "status": "trecho_nao_achado",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "documento",
+     "dono": "Confederações (CNI, CNC, CNA, CNT)",
+     "afirmacao": "As confederações dizem que o acordo reduz riscos; consideravam mais adequado adiar por seis meses.",
+     "numeros": [
+      "60 dias",
+      "seis meses"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19",
+      "trecho": "“a prorrogação por 60 dias reduz riscos e permite que mais empresas possam se ajustar ao cumprimento das novas obrigações tributárias”."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "documento",
+     "dono": "Tribunal de Contas da União",
+     "afirmacao": "O TCU viu risco de o Orçamento de 2027 ficar R$ 13,1 bi abaixo do piso da meta, porque os R$ 42 bi do Imposto Seletivo podem não vir (notícia de 3/12; relatório não lido).",
+     "numeros": [
+      "R$ 13,1 bi",
+      "R$ 42 bi"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/tcu-ve-risco-de-ploa-2027-deixar-resultado-primario-r-131-bi-abaixo-do-piso-da-meta/",
+      "data": "2026-12-03",
+      "trecho": "Tribunal de Contas vê risco de o Orçamento de 2027 ficar R$ 13,1 bi abaixo do piso da meta"
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "documento",
+     "dono": "Senado / TCU",
+     "afirmacao": "O TCU calculou a alíquota de referência da CBS em 11,35% e o Senado a fixou em 10,5% (resolução de 11/12).",
+     "numeros": [
+      "11,35%",
+      "10,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney",
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+      "data": "2026-12-19",
+      "trecho": "O Tribunal de Contas da União (TCU) calculou a alíquota de referência em 11,35% no fim de outubro, e o Senado a fixou em 10,5%"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "Dia calmo: Focus espera alta de 0,7% do PIB em 2027 e inflação de 5,5% em 12 meses, acima do teto de 4,5%.",
+     "numeros": [
+      "0,7%",
+      "5,5%",
+      "4,5%"
+     ],
+     "comando": "",
+     "saida": "Os bancos (Focus) esperam 0,7% de janeiro de 2027 a dezembro de 2027.",
+     "fonte": {
+      "quem": "dados do site",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c105",
+     "tipo": "documento",
+     "dono": "Receita Federal",
+     "afirmacao": "Em cálculos entregues a Toffoli (notícia de 9/12), a Receita estimou impacto de R$ 65,5 bi na arrecadação por adiar 12 meses e de R$ 24,1 bi por adiar 90 dias. O acordo prevê cerca de 60 dias; a Receita não publicou conta para esse prazo.",
+     "numeros": [
+      "R$ 65,5 bilhões",
+      "R$ 24,1 bilhões",
+      "90 dias",
+      "12 meses"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Jornal do Comércio (Agências)",
+      "url": "https://www.jornaldocomercio.com/economia/2026/12/1273452-receita-diz-ao-stf-que-adiamento-da-reforma-tem-impacto-de-rs-655-bi-na-arrecadacao.html",
+      "data": "2026-12-09",
+      "trecho": "O adiamento da implementação da reforma tributária em 12 meses tem impacto de R$ 65,5 bilhões na arrecadação , segundo cálculos atualizados entregues pela Receita Federal ao ministro do Supremo Tribunal Federal (STF) Dias Toffoli. [...] Outra questão levantada nas ações é qual seria o custo da postergação por um prazo de 90 dias, o que a Receita estima em R$ 24,1 bilhões ."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Presidência da República (MP 1.408/2026); notícia do Globo no InfoMoney",
+     "afirmacao": "Lula publicou a MP que autoriza a Caixa a conceder R$ 3 bilhões ao BRB, em 10 anos e com juros limitados a 100% do CDI; o acordo foi homologado por Fux, do STF.",
+     "numeros": [
+      "R$ 3 bilhões",
+      "10 anos",
+      "100% do CDI"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Agência O Globo)",
+      "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
+      "data": "2026-12-19",
+      "trecho": "a MP autoriza a Caixa Econômica Federal a conceder uma linha de crédito de R$ 3 bilhões ao BRB, com prazo de dez anos para pagamento e juros limitados a 100% do CDI. A medida provisória entra em vigor imediatamente, mas precisará ser aprovada pelo Congresso Nacional para se tornar definitiva."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Presidência da República (MP 1.408/2026)",
+     "afirmacao": "A MP diz que a União não assume dívidas nem dá garantias; a implementação depende da adesão integral dos tribunais.",
+     "numeros": [
+      "15 anos"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Agência O Globo)",
+      "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
+      "data": "2026-12-19",
+      "trecho": "O texto estabelece expressamente que a União não assumirá obrigações financeiras, patrimoniais ou creditícias nem oferecerá garantias às operações. A implementação do acordo permanece condicionada à adesão integral dos tribunais envolvidos, que deverão firmar novos contratos com a Caixa para a administração dos depósitos judiciais, com prazo mínimo de 15 anos."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Presidência da República (MP 1.408/2026)",
+     "afirmacao": "O número da MP é 1.408/2026; se o fundo de reserva não bastar, o DF toma novo crédito da Caixa e deve destinar recursos próprios.",
+     "numeros": [
+      "1.408 de 2026"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/",
+      "data": "2026-12-19",
+      "trecho": "editou neste sábado (19.dez.2026) a MP (medida provisória) 1.408 de 2026, que autoriza a Caixa Econômica Federal a conceder uma linha de crédito de R$ 3 bilhões ao BRB"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "BTG Pactual (analista Luiz Guanais)",
+     "afirmacao": "O BTG Pactual estima que, sem compensação, o custo da 5x2 equivaleria a 10,7% do Ebitda somado das varejistas analisadas, e que com 30% de compensação cairia a cerca de 7,5%.",
+     "numeros": [
+      "10,7%",
+      "7,5%",
+      "31 mil"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/",
+      "data": "2026-12-19",
+      "trecho": "O analista Luiz Guanais, do BTG Pactual, estima que, para preservar o horário de funcionamento das lojas e o nível de atendimento, as varejistas precisariam contratar cerca de 31 mil funcionários adicionais ao fim da transição. Sem medidas de compensação, o custo adicional equivaleria a 10,7% da soma do Ebitda das varejistas analisadas."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "documento",
+     "dono": "Lei da jornada 5x2, como o Estadão Conteúdo a resume",
+     "afirmacao": "A jornada máxima passou de 44 para 42 horas em 16/12 e cai para 40 em dezembro de 2027; a hora trabalhada sobe 4,8% agora e 10% no fim.",
+     "numeros": [
+      "44",
+      "42",
+      "40 horas",
+      "4,8%",
+      "10%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/",
+      "data": "2026-12-19",
+      "trecho": "Desde o dia 16 de dezembro, a jornada semanal máxima passou de 44 para 42 horas, com dois dias de descanso remunerado e sem redução salarial. Em dezembro de 2027, o limite cairá para 40 horas. A mudança eleva o custo da hora trabalhada em 4,8% neste primeiro momento e em 10% ao fim da transição."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "documento",
+     "dono": "Associação Paulista de Supermercados (Apas)",
+     "afirmacao": "A Apas, entidade do setor, projeta alta real de 3,4% nas vendas de fim de ano e conta 39 mil vagas abertas em SP; 95% dos supermercados pesquisados tiveram dificuldade de contratar.",
+     "numeros": [
+      "3,4%",
+      "39 mil",
+      "95%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/business/varejo-corre-para-se-adaptar-a-escala-5x2-que-pode-custar-r-17-bi-a-varejistas/",
+      "data": "2026-12-19",
+      "trecho": "A Associação Paulista de Supermercados (Apas) projeta crescimento real de 3,4% nas vendas de fim de ano, mas o setor tem 39 mil vagas abertas no estado de São Paulo. Neste ano, 95% dos supermercados pesquisados pela entidade enfrentaram dificuldades para contratar"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "documento",
+     "dono": "Escritório de Controle de Ativos Estrangeiros (OFAC), Tesouro dos EUA",
+     "afirmacao": "O OFAC retirou da lista de sanções a Babylon Navigation DMCC e outras cinco empresas e 9 navios-tanque, sem dar justificativa. A notícia não traz preço do petróleo.",
+     "numeros": [
+      "9 navios-tanque",
+      "seis empresas"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "InfoMoney (Estadão Conteúdo)",
+      "url": "https://www.infomoney.com.br/mercados/tesouro-dos-eua-retira-sancoes-contra-seis-empresas-e-nove-petroleiras-ligadas-ao-ira/",
+      "data": "2026-12-19",
+      "trecho": "O escritório não apresentou justificativas para a retirada da lista de sancionados relacionados ao “contraterrorismo, Cuba, Irã e organizações criminosas transnacionais”. Todas as organizações e embarcações estavam sob sanções relacionadas à ordem executiva 13902"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "o texto tem 159 palavras e 0 intertítulos (o tipo do dia pede de 120 a 200 palavras)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "reforma_tributaria_2027",
+     "lente": "quem_decide"
+    },
+    {
+     "historia": "crise_do_brb",
+     "lente": "o_que_mudaria"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-19",
+     "titulo": "Arábia Saudita confirma ataque a estação elétrica"
+    },
+    {
+     "data": "2026-12-16",
+     "titulo": "STF confirma início da escala 5x2 nesta quarta-feira"
+    }
+   ],
+   "titulo": "Fazenda propõe adiar novos tributos para março",
+   "texto": "No sábado, a Fazenda propôs prolongar os testes dos novos tributos sobre consumo por dois meses, adiando a cobrança plena para março [c1, c4]. A nota não quantifica o efeito fiscal da proposta [c2]. A mudança abrange CBS, IBS e Imposto Seletivo e depende do STF, que manteve na sexta-feira o início em janeiro [c1, c3]. Segundo a nota conjunta, o prazo serviria para as empresas “concluírem os ajustes nos seus sistemas operacionais” [c2]. Se aprovado, PIS, Cofins, IPI e IOF-Seguros continuariam até 28 de fevereiro, sem intervalo livre de impostos [c2]. Cabe ao Supremo aprovar a proposta [c1]. Por ora, vale 1º de janeiro de 2027 [c1].\n\nLula também publicou no sábado a medida provisória que autoriza o empréstimo da Caixa ao BRB, avançando no socorro ao banco [c601, c603]. A União não assume obrigações nem oferece garantias, limitando o alcance da medida sobre as contas federais [c602]. A execução depende de todos os tribunais envolvidos assinarem contratos com a Caixa para administrar depósitos judiciais por pelo menos 15 anos [c602].",
+   "argumento": "A proposta tributária oferece tempo de adaptação, não uma pausa nos impostos, enquanto o socorro ao BRB avança sem obrigações ou garantias da União.",
+   "porque": "Segundo a nota conjunta da Fazenda, AGU e Comitê Gestor do IBS, a prorrogação proposta atende aos setores econômicos para permitir a adaptação das empresas e os ajustes de seus sistemas.",
+   "pressao": "ritmo",
+   "duracao_s": 347
+  },
+  "termina_em": "ritmo"
+ },
+ "avisos_ao_pedro": [
+  "6 fatos do dia nos últimos 30 dias foram sobre Ritmo da economia, que não tem página própria (26/11, 3/12, 4/12, 14/12, 16/12, 21/12). Vale uma página?"
+ ]
+}
