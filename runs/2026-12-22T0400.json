@@ -1,0 +1,4526 @@
+{
+ "id": "2026-12-22T0400",
+ "gerado_em": "2026-12-22T04:00:05-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-22T04:00:52-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 1.6949,
+     "numeroRespondentes": 125
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 0.6,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 1.97,
+     "numeroRespondentes": 81
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 80
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 5.2028,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 5.3765,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 4.0728,
+     "numeroRespondentes": 133
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 123
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 3.95,
+     "numeroRespondentes": 118
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 12.75,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 134
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 113
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2031",
+     "Mediana": 10.0,
+     "numeroRespondentes": 55
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 5.68,
+     "numeroRespondentes": 121
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 5.55,
+     "numeroRespondentes": 122
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 5.6,
+     "numeroRespondentes": 96
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 5.61,
+     "numeroRespondentes": 91
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 5.6971,
+     "numeroRespondentes": 89
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-18",
+    "Mediana": 5.5211,
+    "numeroRespondentes": 140
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-22T07:00:05+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Poder360": 39,
+    "Estadão": 9,
+    "Valor": 40,
+    "Gazeta do Povo": 12,
+    "g1": 19,
+    "Folha": 40,
+    "InfoMoney": 40,
+    "Agência Brasil": 4
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 4
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 65
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 16
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 100
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 18
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 26
+    },
+    "GDELT": {
+     "erro": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=40)"
+    }
+   },
+   "n_itens": 203
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-21"
+  ],
+  "no_acervo": 284,
+  "na_cesta": 203,
+  "coletas_24h": 25
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "274f6cfaa5a0425e457dd4e6883be6e484e70d2259d47700f5b6f5b1f8fbeb72",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.3417226,
+   "turnos": 3,
+   "duracao_s": 73,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "9fd71a4e-cc44-4d51-a419-6f594e333d4e"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n072",
+      "n065",
+      "n016",
+      "n004",
+      "n003",
+      "n109"
+     ],
+     "outras_ids": [
+      "n008",
+      "n017",
+      "n025",
+      "n055",
+      "n068",
+      "n074",
+      "n077",
+      "n119",
+      "n094",
+      "n157",
+      "n168",
+      "n066",
+      "n153",
+      "n043",
+      "n046",
+      "n080",
+      "n131",
+      "n114"
+     ],
+     "titulo_evento": "STF analisa adiar a cobrança da reforma tributária para 1º de março",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.7,
+     "origem": "politica",
+     "decisor": "tribunal",
+     "instrumento": "imposto",
+     "objetivo": "Ampliar o prazo de adaptação das empresas à cobrança dos novos tributos",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "reforma_tributaria_2027",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Toffoli e Fux aceitaram o acordo entre governo e empresas, que dá dois meses a mais para a adaptação. A Fazenda calcula perda de até R$ 16,9 bi em impostos, e Dino pediu destaque, o que leva o caso ao plenário físico."
+    },
+    {
+     "noticia_ids": [
+      "n148",
+      "n150",
+      "n162",
+      "n179"
+     ],
+     "outras_ids": [
+      "n129",
+      "n149"
+     ],
+     "titulo_evento": "Focus mantém inflação de 2026 em 5,20% e corta de novo o PIB de 2027",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "juro_inflacao",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os economistas do mercado subiram a previsão de inflação para 2027 e baixaram as de PIB e de Selic, pela décima semana seguida no caso do PIB. Preços mais altos e crescimento menor tiram fôlego da economia."
+    },
+    {
+     "noticia_ids": [
+      "n045"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "STF aprova súmula que barra aumento de gasto sem indicar o impacto nas contas",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "tribunal",
+     "instrumento": "regra_fiscal",
+     "objetivo": "Conter as pautas-bomba, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A súmula vale para União, estados e municípios e dificulta que o Congresso aprove despesas sem mostrar como pagar. Isso protege as contas do governo e ajuda a segurar a dívida."
+    },
+    {
+     "noticia_ids": [
+      "n053"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Câmara deixa a ampliação do Simples para 2027 e cobra compensação",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "congresso",
+     "instrumento": "imposto",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O presidente da Câmara adiou o projeto, que a Fazenda estima custar até R$ 100 bi por ano. Sem a votação agora, a perda de arrecadação não entra nas contas de 2027."
+    },
+    {
+     "noticia_ids": [
+      "n019"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Fazenda prepara estudo para Trabuco reorganizar programas sociais",
+     "estagio": "rumor",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "gasto",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O levantamento aponta benefícios que se sobrepõem, e o governo avalia juntar programas para gastar menos. Se virar medida, ajuda as contas, mas ainda não há decisão."
+    },
+    {
+     "noticia_ids": [
+      "n113",
+      "n122",
+      "n110",
+      "n147"
+     ],
+     "outras_ids": [
+      "n057"
+     ],
+     "titulo_evento": "Governo fixa regras para limitar importações que prejudiquem a indústria",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "preco_regulacao",
+     "objetivo": "Dar previsibilidade, transparência e segurança jurídica ao uso de salvaguardas bilaterais",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "defesa-comercial",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A portaria define critérios e prazos para restrições temporárias a produtos importados com tarifa reduzida. A indústria ganha proteção contra alta forte de importação, mas o produto importado pode ficar mais caro."
+    },
+    {
+     "noticia_ids": [
+      "n007"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "União Europeia oficializa veto à carne brasileira a partir de setembro",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "veto-ue-carne",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A União Europeia vai barrar a carne do Brasil, e frigoríficos e pecuaristas perdem um comprador. O presidente do Senado já defende reação do país."
+    },
+    {
+     "noticia_ids": [
+      "n108"
+     ],
+     "outras_ids": [
+      "n142"
+     ],
+     "titulo_evento": "Verão deve ter calor intenso e chuva acima da média no Sul e Sudeste",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "natureza",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "safra_2026_27",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Com o El Niño, a previsão é de mais estiagem na Amazônia e mais temporais onde já chove demais. Isso pode atrapalhar lavouras e transporte."
+    },
+    {
+     "noticia_ids": [
+      "n097"
+     ],
+     "outras_ids": [
+      "n180"
+     ],
+     "titulo_evento": "Mercado vê 83% de chance de nova alta de juros nos EUA em janeiro",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Investidores esperam que o banco central dos Estados Unidos suba os juros de novo. Juro alto lá fora puxa capital para os EUA e limita a margem do Brasil para baixar a Selic."
+    },
+    {
+     "noticia_ids": [
+      "n023",
+      "n027",
+      "n035"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Petróleo oscila com ataques no Oriente Médio e fecha o dia em alta",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os ataques reivindicados pelos houthis sustentam o petróleo lá fora, enquanto a expectativa de oferta maior em 2027 segura a alta. Combustível caro aqui pesa nos preços e nas contas do governo."
+    },
+    {
+     "noticia_ids": [
+      "n013"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Datafolha: só 16% dizem que a economia melhorou, o pior número do atual mandato",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Com pouca gente vendo melhora, o consumo das famílias tende a ficar contido nos próximos meses."
+    },
+    {
+     "noticia_ids": [
+      "n020",
+      "n010",
+      "n190"
+     ],
+     "outras_ids": [
+      "n090",
+      "n104"
+     ],
+     "titulo_evento": "Varejo chega ao Natal pressionado por dívidas das famílias e vendas fracas",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Famílias endividadas e a concorrência das lojas digitais seguram as vendas na data mais forte do ano. Um Natal fraco indica início difícil de 2027 para o comércio."
+    },
+    {
+     "noticia_ids": [
+      "n061",
+      "n047"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Presidente do conselho do Bradesco prevê 2027 mais difícil para crescimento e crédito",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": true,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O novo presidente do conselho do Bradesco disse que 2027 será mais difícil que 2026 em crescimento e crédito, o que sugere crédito mais restrito para empresas e famílias."
+    },
+    {
+     "noticia_ids": [
+      "n135"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Capital de giro custou em média 24,41% ao ano em outubro, diz o Banco Central",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O empréstimo que as empresas usam para pagar o dia a dia segue caro, o que pesa no caixa e no investimento delas."
+    },
+    {
+     "noticia_ids": [
+      "n140"
+     ],
+     "outras_ids": [
+      "n133"
+     ],
+     "titulo_evento": "BRB confirma adesão de 5 tribunais a acordo de reestruturação",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "estados_municipios",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "crise_do_brb",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Distrito Federal vai criar uma estatal para assumir os depósitos judiciais do banco e receber ativos ligados ao Banco Master. O passo avança o acordo que busca evitar a quebra do BRB."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261222-01",
+  "ev-20261222-02",
+  "ev-20261222-03",
+  "ev-20261222-04",
+  "ev-20261222-05",
+  "ev-20261222-06",
+  "ev-20261222-07",
+  "ev-20261222-08",
+  "ev-20261222-09",
+  "ev-20261222-10",
+  "ev-20261222-11",
+  "ev-20261222-12",
+  "ev-20261222-13",
+  "ev-20261222-14",
+  "ev-20261222-15"
+ ],
+ "eventos_descartados": [],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.038595922433982,
+     "ref": "2026-10",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.22606708330511885
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-22",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": 0.3600000000000003,
+     "ref": "2026-11",
+     "nivel": 4.82,
+     "antes": 4.46,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.053126004545759505
+    }
+   ],
+   "ruim": -0.7113597669769809,
+   "cenario_ruim": -2.000626350855672,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.43474147930363527,
+    "ref": "2026-10"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.6,
+    "ref": "2026-12-18",
+    "ano": 1.6949,
+    "ano_seguinte": 0.6
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.7983455441613225,
+    "ref": "2026-12-22",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5211,
+    "focus_data": "2026-12-18"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.09999999999999964,
+    "ref": "2026-12-18",
+    "nivel": 7.54,
+    "mediana": 7.44,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 11.037423948979797,
+    "ref": "2026-12-21",
+    "nivel": 5.6759
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.390000000000001,
+    "ref": "2026-10",
+    "nivel": 83.28
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": -2.7801166500194707,
+    "ref": "2026-11",
+    "nivel": 208.509068928
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.28,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 81.97,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.3100000000000023,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.28,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6759,
+       "dia": "2026-12-21",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.55432453820766,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.54,
+       "dia": "2026-12-18",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": -0.009999999999999787,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.54,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 81,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5211,
+       "dia": "2026-12-18",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9216999999999995,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5211,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 72,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-22",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.7983455441613225,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.94936,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 109.95302,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.43474147930364637,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "atividade": {
+    "saldo": -0.03750000000000009,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261222-06",
+     "ev-20261222-12",
+     "ev-20261222-01",
+     "ev-20261222-11",
+     "ev-20261222-08"
+    ]
+   },
+   "juro": {
+    "saldo": 0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261222-02"
+    ]
+   },
+   "contas": {
+    "saldo": -0.5875,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261222-03",
+     "ev-20261222-04",
+     "ev-20261222-05"
+    ]
+   },
+   "externo": {
+    "saldo": 0.875,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261222-07",
+     "ev-20261222-09",
+     "ev-20261222-10"
+    ]
+   },
+   "credito": {
+    "saldo": 0.125,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261222-13",
+     "ev-20261222-15",
+     "ev-20261222-14"
+    ]
+   }
+  },
+  "saldo": 0.8749999999999999,
+  "sentido": "igual",
+  "n": 15
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,0% em um ano (prévia do PIB, de agosto a outubro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,6% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,8% em um ano até novembro (IPCA). Um ano antes, a alta era de 4,5%: os preços sobem mais rápido.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,5% ao ano acima da inflação para pegar dinheiro até 2035 (18/12). É 0,1 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,68 em 21/12, 11,0% mais caro que no fim de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,3% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 2,8% mais baratos em 6 meses até novembro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-21T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "título com 85 caracteres: Presidente do conselho do Bradesco prevê 2027 mais difícil p",
+   "sigla que a leitora não conhece (BRB): escreva o nome por extenso, se ele explica: BRB confirma adesão de 5 tribunais a acordo de reestruturaçã"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261222-01",
+    "titulo": "STF analisa adiar a cobrança da reforma tributária para 1º de março",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Toffoli e Fux aceitaram o acordo entre governo e empresas, que dá dois meses a mais para a adaptação. A Fazenda calcula perda de até R$ 16,9 bi em impostos, e Dino pediu destaque, o que leva o caso ao plenário físico.",
+    "historia": "reforma_tributaria_2027",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 24,
+    "jornais": [
+     "Agência Brasil",
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Toffoli homologa acordo e adia início da reforma tributária para março",
+      "url": "https://www.poder360.com.br/poder-economia/toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco/",
+      "publicado_em": "2026-12-21T17:27+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Toffoli homologa acordo que adia reforma tributária para 1º de março de 2027",
+      "url": "https://www.estadao.com.br/economia/toffoli-homologa-acordo-que-adia-reforma-tributaria/",
+      "publicado_em": "2026-12-21T17:46+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+      "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
+      "publicado_em": "2026-12-21T22:05+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Dino pede destaque e suspende julgamento sobre adiar reforma tributária para março",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/21/dino-pede-destaque-e-suspende-julgamento-sobre-adiar-reforma-tributria-para-maro.ghtml",
+      "publicado_em": "2026-12-22T00:41+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Flávio Dino leva caso da reforma tributária ao plenário físico do STF",
+      "url": "https://www.poder360.com.br/poder-justica/flavio-dino-leva-caso-da-reforma-tributaria-ao-plenario-fisico-do-stf/",
+      "publicado_em": "2026-12-22T00:41+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "publicado_em": "2026-12-21T14:46-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261222-02",
+    "titulo": "Focus mantém inflação de 2026 em 5,20% e corta de novo o PIB de 2027",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Os economistas do mercado subiram a previsão de inflação para 2027 e baixaram as de PIB e de Selic, pela décima semana seguida no caso do PIB. Preços mais altos e crescimento menor tiram fôlego da economia.",
+    "historia": "juro_inflacao",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 6,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Mercado mantém projeção de inflação em 5,20% em 2026",
+      "url": "https://www.poder360.com.br/poder-economia/mercado-mantem-projecao-de-inflacao-em-520-em-2026/",
+      "publicado_em": "2026-12-21T11:44+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+      "publicado_em": "2026-12-21T11:34+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+      "publicado_em": "2026-12-21T10:45-03:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-inflacao-mais-alta-e-pib-e-selic-menores-no-proximo-ano.shtml",
+      "publicado_em": "2026-12-21T08:51-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261222-03",
+    "titulo": "STF aprova súmula que barra aumento de gasto sem indicar o impacto nas contas",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A súmula vale para União, estados e municípios e dificulta que o Congresso aprove despesas sem mostrar como pagar. Isso protege as contas do governo e ajuda a segurar a dívida.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Agência Brasil"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+      "publicado_em": "2026-12-21T19:34-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261222-04",
+    "titulo": "Câmara deixa a ampliação do Simples para 2027 e cobra compensação",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O presidente da Câmara adiou o projeto, que a Fazenda estima custar até R$ 100 bi por ano. Sem a votação agora, a perda de arrecadação não entra nas contas de 2027.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Motta confirma que Simples Nacional e PL da misoginia ficam para 2027",
+      "url": "https://www.poder360.com.br/poder-congresso/motta-confirma-que-simples-nacional-e-pl-da-misoginia-ficam-para-2027/",
+      "publicado_em": "2026-12-21T18:39+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261222-05",
+    "titulo": "Fazenda prepara estudo para Trabuco reorganizar programas sociais",
+    "estagio": "rumor",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O levantamento aponta benefícios que se sobrepõem, e o governo avalia juntar programas para gastar menos. Se virar medida, ajuda as contas, mas ainda não há decisão.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Fazenda entregará estudo a Trabuco para reorganizar programas sociais",
+      "url": "https://www.poder360.com.br/poder-economia/fazenda-entregara-estudo-a-trabuco-para-reorganizar-programas-sociais/",
+      "publicado_em": "2026-12-21T21:54+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261222-06",
+    "titulo": "Governo fixa regras para limitar importações que prejudiquem a indústria",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A portaria define critérios e prazos para restrições temporárias a produtos importados com tarifa reduzida. A indústria ganha proteção contra alta forte de importação, mas o produto importado pode ficar mais caro.",
+    "historia": "nova",
+    "tema_novo": "defesa-comercial",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Estadão",
+      "titulo": "Governo publica portaria com regras para proteger indústria de alta expressiva de importação",
+      "url": "https://www.estadao.com.br/economia/portaria-regras-proteger-industria-alta-expressiva-importacao/",
+      "publicado_em": "2026-12-21T14:32+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo fixa regras para limitar importações que prejudiquem indústria",
+      "url": "https://www.poder360.com.br/poder-economia/governo-fixa-regras-para-limitar-importacoes-que-prejudiquem-industria/",
+      "publicado_em": "2026-12-21T13:55+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Governo cria regras para dar segurança jurídica no uso de salvaguardas bilaterais",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/21/governo-cria-regras-para-dar-segurana-jurdica-no-uso-de-salvaguardas-bilaterais.ghtml",
+      "publicado_em": "2026-12-21T14:42+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo Lula abre consulta a setores sobre medidas de proteção à indústria brasileira",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-abre-consulta-a-setores-sobre-medidas-de-protecao-a-industria-brasileira.shtml",
+      "publicado_em": "2026-12-21T11:45-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261222-07",
+    "titulo": "União Europeia oficializa veto à carne brasileira a partir de setembro",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A União Europeia vai barrar a carne do Brasil, e frigoríficos e pecuaristas perdem um comprador. O presidente do Senado já defende reação do país.",
+    "historia": "nova",
+    "tema_novo": "veto-ue-carne",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "g1",
+      "titulo": "Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml",
+      "publicado_em": "2026-12-21T23:47+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261222-08",
+    "titulo": "Verão deve ter calor intenso e chuva acima da média no Sul e Sudeste",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "natureza",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Com o El Niño, a previsão é de mais estiagem na Amazônia e mais temporais onde já chove demais. Isso pode atrapalhar lavouras e transporte.",
+    "historia": "safra_2026_27",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Verão começa com previsão de calor intenso e chuvas acima da média no Sul e Sudeste",
+      "url": "https://www.infomoney.com.br/brasil/verao-comeca-com-previsao-de-calor-intenso-e-chuvas-acima-da-media-no-sul-e-sudeste/",
+      "publicado_em": "2026-12-21T14:47+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20261222-09",
+    "titulo": "Mercado vê 83% de chance de nova alta de juros nos EUA em janeiro",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Investidores esperam que o banco central dos Estados Unidos suba os juros de novo. Juro alto lá fora puxa capital para os EUA e limita a margem do Brasil para baixar a Selic.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Gazeta do Povo",
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Bolsas de NY sobem, e mercado já vê 83% de chance de nova alta de juros nos EUA em janeiro",
+      "url": "https://www.gazetadopovo.com.br/economia/bolsas-de-ny-sobem-e-mercado-ja-ve-83-de-chance-de-nova-alta-de-juros-nos-eua-em-janeiro/",
+      "publicado_em": "2026-12-21T15:31+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20261222-10",
+    "titulo": "Petróleo oscila com ataques no Oriente Médio e fecha o dia em alta",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Os ataques reivindicados pelos houthis sustentam o petróleo lá fora, enquanto a expectativa de oferta maior em 2027 segura a alta. Combustível caro aqui pesa nos preços e nas contas do governo.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Gazeta do Povo",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Ataques no Oriente Médio mexem com o petróleo; na Argentina, Merval sobe 2,44% com YPF à frente",
+      "url": "https://www.gazetadopovo.com.br/economia/ataques-no-oriente-medio-mexem-com-o-petroleo-na-argentina-merval-sobe-244-com-ypf-a-frente/",
+      "publicado_em": "2026-12-21T21:30+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml",
+      "publicado_em": "2026-12-21T21:04+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Por que o barril de petróleo insiste em rondar os US$ 90 em meio a ataques no Oriente Médio",
+      "url": "https://www.gazetadopovo.com.br/economia/por-que-o-barril-de-petroleo-insiste-em-rondar-os-us-90-em-meio-a-ataques-no-oriente-medio/",
+      "publicado_em": "2026-12-21T20:35+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E11",
+    "ordem": 11,
+    "evento": "ev-20261222-11",
+    "titulo": "Datafolha: só 16% dizem que a economia melhorou, o pior número do atual mandato",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Com pouca gente vendo melhora, o consumo das famílias tende a ficar contido nos próximos meses.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Só 16% dizem que economia melhorou nos últimos meses, pior marca do Lula 3, diz Datafolha",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml",
+      "publicado_em": "2026-12-21T23:00-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E12",
+    "ordem": 12,
+    "evento": "ev-20261222-12",
+    "titulo": "Varejo chega ao Natal pressionado por dívidas das famílias e vendas fracas",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Famílias endividadas e a concorrência das lojas digitais seguram as vendas na data mais forte do ano. Um Natal fraco indica início difícil de 2027 para o comércio.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "O brasileiro chega ao Natal sem dinheiro e sem confiança",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/o-brasileiro-chega-ao-natal-sem-dinheiro-e-sem-confianca-1.ghtml",
+      "publicado_em": "2026-12-21T21:50+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Varejo chega ao Natal pressionado por gigantes digitais e dívidas",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/varejo-chega-ao-natal-pressionado-por-gigantes-digitais-e-dividas.shtml",
+      "publicado_em": "2026-12-21T23:12-03:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Natal fraco abre difícil temporada no varejo em 2027",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/21/natal-fraco-abre-dificil-temporada-no-varejo-em-2027.ghtml",
+      "publicado_em": "2026-12-21T08:00+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E13",
+    "ordem": 13,
+    "evento": "ev-20261222-13",
+    "titulo": "Presidente do conselho do Bradesco prevê 2027 mais difícil para crescimento e crédito",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O novo presidente do conselho do Bradesco disse que 2027 será mais difícil que 2026 em crescimento e crédito, o que sugere crédito mais restrito para empresas e famílias.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": true,
+    "n_manchetes": 2,
+    "jornais": [
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "2027 será mais desafiador em crescimento econômico e crédito, novo presidente do conselho do Bradesco",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/21/2027-sera-mais-desafiador-em-crescimento-economico-e-credito-novo-presidente-do-conselho-do-bradesco.ghtml",
+      "publicado_em": "2026-12-21T18:11+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "publicado_em": "2026-12-21T19:25+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E14",
+    "ordem": 14,
+    "evento": "ev-20261222-14",
+    "titulo": "Capital de giro custou em média 24,41% ao ano em outubro, diz o Banco Central",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O empréstimo que as empresas usam para pagar o dia a dia segue caro, o que pesa no caixa e no investimento delas.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Lucro no balanço nem sempre vira caixa para pagar bancos",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/21/lucro-no-balanco-nem-sempre-vira-caixa-para-pagar-bancos-1.ghtml",
+      "publicado_em": "2026-12-21T12:39+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E15",
+    "ordem": 15,
+    "evento": "ev-20261222-15",
+    "titulo": "BRB confirma adesão de 5 tribunais a acordo de reestruturação",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O Distrito Federal vai criar uma estatal para assumir os depósitos judiciais do banco e receber ativos ligados ao Banco Master. O passo avança o acordo que busca evitar a quebra do BRB.",
+    "historia": "crise_do_brb",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "BRB confirma adesão de 5 tribunais a acordo de reestruturação",
+      "url": "https://www.poder360.com.br/poder-economia/brb-confirma-adesao-de-5-tribunais-a-acordo-de-reestruturacao/",
+      "publicado_em": "2026-12-21T12:25+00:00"
+     }
+    ]
+   }
+  ],
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E12",
+     "E11"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   },
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.75,
+    "candidatos": [
+     "E3",
+     "E4",
+     "E5"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.25,
+    "candidatos": [
+     "E14",
+     "E13"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "reforma_tributaria_2027",
+    "titulo": "Reforma tributária em 2027: adiar a CBS e o Imposto Seletivo?",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "contas",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E1"
+    ],
+    "jornais": 8,
+    "fato_grande": false
+   },
+   {
+    "id": "juro_inflacao",
+    "titulo": "Juro e inflação: a Selic parada, a inflação acima do teto e a pressão política",
+    "pressao": "juro",
+    "pressoes": [
+     "juro",
+     "inflacao",
+     "parcelas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E2"
+    ],
+    "jornais": 6,
+    "fato_grande": false
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E10"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "crise_do_brb",
+    "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "mercado",
+     "parcelas"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E15"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "safra_2026_27",
+    "titulo": "Safra 2026/27 e El Niño: o clima corta o PIB?",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "renda",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E8"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E9"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "defesa-comercial",
+    "titulo": "Governo fixa regras para limitar importações que prejudiquem a indústria",
+    "candidatos": [
+     "E6"
+    ],
+    "dias": 1
+   },
+   {
+    "tema": "veto-ue-carne",
+    "titulo": "União Europeia oficializa veto à carne brasileira a partir de setembro",
+    "candidatos": [
+     "E7"
+    ],
+    "dias": 1
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "ritmo_emprego",
+   "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+   "pontos": 2.0,
+   "motivo": "a história que mais andou",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": "contas_governo",
+   "novidade": []
+  },
+  "final": "E12",
+  "mesma_historia": [
+   "E11"
+  ],
+  "segunda_historia": [
+   "E3",
+   "E4",
+   "E5"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Varejo prevê estagnação ou queda real nas vendas de Natal [c4]",
+  "paragrafos": [
+   "As projeções reunidas pelo Valor apontam vendas de Natal entre queda e estabilidade, descontada a inflação. O sinal preocupa, mas pouco muda o quadro de atividade fraca. No Datafolha de 16 e 17 de dezembro, só 16% disseram que a economia melhorou. Foi o menor percentual do atual mandato. Sobre o futuro, aumentaram tanto os que esperam melhora quanto os que esperam piora. São percepções e projeções, não novos dados de produção.",
+   "Toffoli homologou ontem o acordo que adia para 1º de março de 2027 o início de CBS, IBS e Imposto Seletivo. Dino suspendeu o julgamento virtual, que só poderá ser retomado pelo plenário em fevereiro. A decisão continua valendo. O prazo adicional tem um custo para as contas públicas: a AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro.",
+   "Nas empresas, o Banco Central mediu juros de 24,41% ao ano em outubro no capital de giro, empréstimo usado para pagar o dia a dia. A taxa estava 0,98 ponto abaixo de outubro de 2025, portanto não indica agravamento do custo nessa comparação. Alexandre Glüher, presidente do conselho do Bradesco, prevê crescimento mais lento do crédito em 2027, mas afirma: “O crédito não para”."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "As projeções reunidas pelo Valor apontam vendas de Natal entre queda e estabilidade, descontada a inflação. O sinal preocupa, mas pouco muda o quadro de atividade fraca. No Datafolha de 16 e 17 de dezembro, só 16% disseram que a economia melhorou. Foi o menor percentual do atual mandato. Sobre o futuro, aumentaram tanto os que esperam melhora quanto os que esperam piora. São percepções e projeções, não novos dados de produção.",
+     "Toffoli homologou ontem o acordo que adia para 1º de março de 2027 o início de CBS, IBS e Imposto Seletivo. Dino suspendeu o julgamento virtual, que só poderá ser retomado pelo plenário em fevereiro. A decisão continua valendo. O prazo adicional tem um custo para as contas públicas: a AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro.",
+     "Nas empresas, o Banco Central mediu juros de 24,41% ao ano em outubro no capital de giro, empréstimo usado para pagar o dia a dia. A taxa estava 0,98 ponto abaixo de outubro de 2025, portanto não indica agravamento do custo nessa comparação. Alexandre Glüher, presidente do conselho do Bradesco, prevê crescimento mais lento do crédito em 2027, mas afirma: “O crédito não para”."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-22T04:03:12-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "1cc29713f2de30d41c011f80bb888bb8d335c6c2ea606b3ffc819ec99f722beb",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 1.0385558000000001,
+     "turnos": 13,
+     "duracao_s": 77,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "e6b67bbe-f451-4e7d-b9ee-7e4ab44ac8fe"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "25a5f458393c14a61dab9e3cdf1bbbe7abefe6c51ea3cb2de0ff5cb648fd4c2f",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.4815646,
+     "turnos": 10,
+     "duracao_s": 48,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "4cdffaf4-4706-4360-b96b-8954107655ab"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "cdc1de2c733bd0f1dcfba68914acedd7c87128dab9126b55a65ab20d4d3df3d6",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.2027986,
+     "turnos": 12,
+     "duracao_s": 37,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "4142bd2a-3429-48b9-bc45-d884252e62b1"
+    }
+   ],
+   "offline": false,
+   "historia": "ritmo_emprego",
+   "segunda": "contas_governo",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "ritmo_emprego",
+     "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+     "pontos": 2.0,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "contas_governo",
+     "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+     "pontos": 1.75,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "credito_inadimplencia",
+     "titulo": "Crédito caro e inadimplência recorde",
+     "pontos": 1.25,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "reforma_tributaria_2027",
+     "titulo": "Reforma tributária em 2027: adiar a CBS e o Imposto Seletivo?",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Dado: o Banco Central mediu o juro médio do capital de giro das empresas em 24,41% ao ano em outubro de 2026 (série 20725). A notícia do Valor é conteúdo patrocinado de um escritório de advocacia e só serve de pista; vale o número do BC. Além disso, o presidente do conselho do Bradesco, Alexandre Glüher, disse que 2027 deve ser mais desafiador que 2026, com crédito crescendo mais devagar e inadimplência em alta. É previsão sem número, de parte interessada (banco).",
+      "pressao": "Dívidas das famílias",
+      "efeito": "O capital de giro de 24,41% está 0,98 ponto abaixo de um ano antes (25,39% em out/2025): é alto, mas não piorou. Por isso não mexe sozinho na pressão. Quem pesa é a fala do Bradesco, que aponta mais inadimplência e crédito menor, em cima de uma pressão que já está no recorde: 29,0% da renda das famílias vai para dívidas, o maior valor da série desde 2005. Mexe no Ritmo da economia só se o crédito de fato desacelerar. No Juro, não mexe: a Selic segue em 13,75%.",
+      "quem_decide_e_quando": "Os próximos dados são do Banco Central (juros e crédito de novembro, e o comprometimento da renda de outubro). Não achei data marcada nos documentos abertos.",
+      "o_que_mudaria": "O capital de giro voltar acima de 25,39%, ou a inadimplência e o comprometimento da renda passarem de 29,0%, confirmariam a fala do Bradesco. Juro caindo com a Selic e crédito crescendo a enfraqueceriam.",
+      "vezes": "O comprometimento da renda de setembro (29,02%) é o maior da série: nenhum dos 258 meses anteriores teve valor igual ou maior.",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Decisão tomada, ainda sem confirmação do plenário: Toffoli homologou o acordo que adia de 1º de janeiro para 1º de março de 2027 o início operacional de CBS, IBS e Imposto Seletivo. Fux e Mendonça votaram a favor no plenário virtual (3 votos). Dino pediu destaque, o que leva o caso ao plenário físico só a partir de fevereiro, mas a decisão de Toffoli continua valendo. Diferença: a notícia resumida fala em perda de até R$ 16,9 bi, mas o Estadão traz que o documento da AGU ao STF estima até R$ 11,3 bi em 2027, estimativa preliminar. Não achei os R$ 16,9 bi em fonte aberta, então vale o R$ 11,3 bi.",
+      "pressao": "Contas do governo",
+      "efeito": "Mexe pouco na pressão das contas do governo: o custo é de até R$ 11,3 bi, e a Receita e o Tesouro ainda vão calcular o ajuste do Orçamento de 2027. É um adiamento de dois meses, em que valem as regras de 2026 (PIS e Cofins), não um corte de imposto. Para o Ritmo da economia, alivia a transição das empresas em janeiro. Na Inflação esperada, não mexe nada achado. A dívida está em 83,3% do PIB e o déficit primário em 0,4% do PIB, então a conta só pesa se o adiamento virar mais do que dois meses.",
+      "quem_decide_e_quando": "O plenário físico do STF, a partir de fevereiro, depois do recesso. A Receita Federal e o Tesouro calculam o impacto e os ajustes no Orçamento de 2027, segundo o acordo.",
+      "o_que_mudaria": "O plenário derrubar a homologação em fevereiro, o que recolocaria o calendário original já em andamento, ou a conta da Receita e do Tesouro passar muito de R$ 11,3 bi.",
+      "vezes": "",
+      "caderno": [
+       "c606",
+       "c607",
+       "c608"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que os passos de ontem (Natal fraco no varejo e Datafolha) mudam na pergunta aberta: a economia entra em recessão técnica no início de 2027?",
+      "resposta": "Pouco, e na direção de reforçar o que já se sabia. São dois sinais de ânimo e de consumo, não dados de produção. O PIB do 3º trimestre caiu 0,4% (BC, RPM de 17/12), e o que decide a recessão técnica é o PIB do 4º trimestre, em 2/3/2027. O Valor (21/12) traz projeções de Natal de crescimento de um dígito a retração em reais correntes, e de queda a estabilidade em termos reais. O Datafolha (16 e 17/12) mostra 16% dizendo que a economia melhorou, o pior número do 3º mandato, contra 22% em junho.",
+      "caderno": [
+       "c1",
+       "c3",
+       "c4",
+       "c5",
+       "c9"
+      ]
+     },
+     {
+      "pergunta": "O Datafolha diz que o consumo vai cair?",
+      "resposta": "Não diretamente. Mede percepção do passado, não gasto. A mesma pesquisa mostra expectativa para os próximos meses melhor: os que esperam melhora subiram de 36% para 41%, e 55% veem a própria situação melhorando (51% em junho). Os que esperam piora também subiram (26% para 33%). A leitura 'consumo contido' é do jornal, não da pesquisa. O principal problema citado é preço alto (inflação no topo da lista).",
+      "caderno": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "pergunta": "O BC cortou o PIB de 2027 para 0,7% 'com 33% de chance de queda'. De quem é esse 33%?",
+      "resposta": "Atenção: o RPM mostra que os 33% não são do BC. São a média das probabilidades que os 92 participantes do Questionário Pré-Copom (analistas de mercado) dão a PIB negativo em 2027, contra 23% no Copom anterior. A projeção do BC é 0,7% (antes 1,4%), pelo menor carregamento estatístico de 2026, crescimento trimestral médio mais moderado e condições financeiras mais restritivas. A mediana dos analistas no mesmo questionário é 0,6%.",
+      "caderno": [
+       "c5",
+       "c6",
+       "c7"
+      ]
+     },
+     {
+      "pergunta": "Quem mais prevê queda ou estagnação, e o quadro é de consenso?",
+      "resposta": "O Focus (mediana) para o PIB de 2027 foi de 0,71% (4/12) para 0,60% (18/12). Pela memória do momento, o Itaú reduziu a 0,5% em 30/10 e viu 50% de chance de queda (25/11); a XP vê 0,3%; CNI 0,5% (15/12); Santander admite dois trimestres de queda no início de 2027 (14/12). São previsões, não fatos; ainda não abri os relatórios das casas.",
+      "caderno": [
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "Se a atividade enfraquece, por que o emprego e a renda ainda estão fortes?",
+      "resposta": "O desemprego (5,1%) está no menor valor da série, que começa em 2012, e a renda real de R$ 3.812 está 3,5% acima de um ano antes, perto do recorde de R$ 3.819. Mas o BC diz que a população ocupada está estável e a geração de empregos com carteira desacelerou: média de 33 mil por mês no trimestre até outubro. Nas quedas do PIB de 2014 a 2016, o desemprego subiu 7,0 pontos, depois do início da recessão: o desemprego costuma reagir com atraso.",
+      "caderno": [
+       "c8",
+       "c12",
+       "c13",
+       "c14"
+      ]
+     },
+     {
+      "pergunta": "O recuo do 3º trimestre é robusto ao método?",
+      "resposta": "Pelo ajuste direto do IBGE: 1,0% no 1º trimestre, 0,3% no 2º, -0,4% no 3º. Pelo ajuste indireto: 0,7%, 0,3% e 0,0%. Ou seja, o BC diz que a perda de força é robusta ao método, mas a queda de 0,4% depende do método: pelo indireto seria estagnação.",
+      "caderno": [
+       "c9"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Trocar c1 e c2: a página do próprio Datafolha com a pesquisa de 16 e 17/12/2026 sobre a percepção da economia (16% dizem que melhorou) (procurado em: Busca: 'Datafolha dezembro 2026 economia melhorou 16% avaliação situação econômica'. O leitor abriu https://datafolha.folha.uol.com.br/ e https://datafolha.folha.uol.com.br/opiniao-e-sociedade/. A última nota de economia listada é de 24/06/2026, e as de dezembro tratam só de professores (15 e 17/12). Além disso, o leitor classifica o site do Datafolha como Folha (mesmo domínio).); Trocar c3: a fonte original das projeções de vendas do Natal de 2026 (entidades do varejo, como CNC e CNDL) (procurado em: Buscas: 'projeção vendas Natal 2026 varejo CNC Stone Cielo estimativa'; 'portaldocomercio.org.br Natal 2026 R$ 103,7 bilhões alta real 0,4%'; 'CNC Natal 2026 vendas R$ 103,7 bilhões emprego temporár",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 0,
+     "nao_achou": 2,
+     "muda_o_argumento": ""
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "d6e1f3c9725787b117c9b85691b7a3998beec82301d50dfac9039d4ac7221af7",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 64,
+      "tokens_entrada": 44314,
+      "tokens_saida": 2679,
+      "tokens_raciocinio": 1552
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "49b366923849f232be7a6b9a73aad174339f9e396b219aad956b6d7ae0310d17",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 16,
+      "tokens_entrada": 7000,
+      "tokens_saida": 653,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "ee51d45fff1ee19a787afd6e1973280fcbff7577cf280398348e378066d860c3",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 108,
+      "tokens_entrada": 45877,
+      "tokens_saida": 3689,
+      "tokens_raciocinio": 3106
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "ffca5c6e5b71255da1ad541a40b2f9592235d0d265f81131de2ce1ade4bd8855",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 44,
+      "tokens_entrada": 45369,
+      "tokens_saida": 1987,
+      "tokens_raciocinio": 788
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "9c24be3d75b555a49ab92a519370d22c0aea6df6ae7c029c9bdfa4b2c67acbf2",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 17,
+      "tokens_entrada": 6982,
+      "tokens_saida": 748,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "0ab079a277c242122057ad1e50cfea10e98aad7feeab7135cb9ab46164886b8f",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 13,
+      "tokens_entrada": 46965,
+      "tokens_saida": 342,
+      "tokens_raciocinio": 180
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "7f6b655c61890190",
+      "artigo": {
+       "titulo": "Varejo prevê estagnação ou queda real nas vendas de Natal [c4]",
+       "pergunta_semana": "",
+       "texto": "As projeções reunidas pelo Valor apontam vendas de Natal entre queda e estabilidade, descontada a inflação, reforçando a preocupação com o consumo [c4]. O Datafolha encontrou apenas 16% dizendo que a economia melhorou, o menor percentual do atual mandato, nas entrevistas de 16 e 17 de dezembro [c1]. Mas a expectativa para o futuro não segue uma direção única: aumentaram tanto os que esperam melhora quanto os que esperam piora [c2]. A confirmação de um Natal fraco depende das vendas realizadas: as projeções do varejo e a pesquisa de percepção ainda não medem esse resultado [c1, c4].\n\nToffoli homologou ontem o acordo que adia para 1º de março de 2027 o início de CBS, IBS e Imposto Seletivo [c606]. A decisão continua valendo após Dino suspender o julgamento virtual, cuja retomada pelo plenário só será possível em fevereiro [c607]. O prazo adicional tem um custo para as contas públicas: a AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro [c608].\n\nNas empresas, o Banco Central mediu juros de 24,41% ao ano em outubro no capital de giro, empréstimo usado para pagar o dia a dia [c601]. A taxa estava 0,98 ponto abaixo de outubro de 2025, portanto não indica agravamento do custo nessa comparação [c602]. Alexandre Glüher, presidente do conselho do Bradesco, prevê crescimento mais lento do crédito em 2027, mas afirma: “O crédito não para” [c603, c604].",
+       "argumento": "As projeções de Natal reforçam a fragilidade do consumo sem confirmar nova queda, enquanto o adiamento tributário passa a valer e o crédito empresarial segue caro, mas abaixo de um ano antes.",
+       "porque": "Segundo as reportagens sobre o varejo, as dívidas das famílias e a concorrência das grandes lojas digitais seguram as vendas.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 4,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 3,
+         "lente": "tamanho"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (pelo Valor); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 224 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne três sinais distintos: o varejo projeta vendas de Natal entre queda e estabilidade real; o início de três tributos foi adiado para março de 2027, com possível custo fiscal; e, embora os juros do capital de giro tenham caído na comparação anual citada, o presidente do conselho do Bradesco espera crédito crescendo mais devagar em 2027. O assunto que mais pesa é o Natal, tema do título e apresentado como preocupação com o consumo.",
+        "por_que": "A previsão de vendas fracas se apoia nas projeções do varejo e no dado de que só 16% disseram que a economia melhorou. Mas as expectativas futuras estão divididas: cresceram tanto os que esperam melhora como os que esperam piora. Nos outros assuntos, o texto atribui o custo do adiamento à estimativa da AGU e a previsão de crédito mais lento a Glüher; informa também que a taxa de capital de giro caiu 0,98 ponto ante outubro de 2025.",
+        "consequencia": "Se as vendas de Natal se confirmarem fracas, isso reforçará a preocupação com o consumo, mas o texto ainda não apresenta o resultado efetivo. O adiamento tributário pode custar até R$ 11,3 bilhões em 2027, valor ainda sujeito a cálculo. Para o crédito, a consequência indicada é crescimento mais lento em 2027, não interrupção.",
+        "limite": "A previsão de Natal e a pesquisa de percepção não comprovam como foram as vendas realizadas. O custo fiscal é uma estimativa ainda pendente de cálculo, e a perspectiva de crédito é uma previsão atribuída a um executivo. O dado de juros só permite a comparação anual indicada; não esclarece outros períodos ou modalidades de crédito."
+       },
+       "dificuldades": [],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Quais foram as vendas de Natal efetivamente realizadas?",
+         "trecho_que_a_provocou": "“A confirmação de um Natal fraco depende das vendas realizadas”",
+         "por_que_importa_para_entender_a_resposta": "Sem esse resultado, não é possível saber se a previsão central do texto se confirmou."
+        },
+        {
+         "pergunta": "Como se chega ao custo estimado de até R$ 11,3 bilhões em 2027 e qual valor será confirmado após o cálculo da Receita e do Tesouro?",
+         "trecho_que_a_provocou": "“A AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro.”",
+         "por_que_importa_para_entender_a_resposta": "O texto apresenta uma consequência fiscal relevante, mas não explica o mecanismo do custo nem informa o valor final."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Varejo prevê estagnação ou queda real nas vendas de Natal",
+         "como_li": "Entendi que o título resume projeções do setor, não um resultado já observado. “Real” significa que a comparação desconta a inflação; “estagnação ou queda” abrange vendas sem crescimento real ou em retração."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "profundidade",
+         "local": "Primeiro parágrafo",
+         "trecho": "reforçando a preocupação com o consumo",
+         "problema": "O texto informa a direção dos sinais, mas não preserva a conclusão da análise sobre seu peso: acrescentam pouco ao diagnóstico de atividade fraca, pois são projeções e percepções, não novos dados de produção.",
+         "efeito_para_a_leitora": "Ela entende corretamente a preocupação com o consumo, mas não consegue pesar quanto as notícias mudam o quadro econômico.",
+         "evidencias": [
+          "c1: o Datafolha mede a percepção sobre a situação econômica.",
+          "c4: as estimativas reunidas pelo Valor projetam queda a estabilidade real nas vendas.",
+          "Pesquisa, primeira resposta, apoiada em c1, c3, c4, c5 e c9: os passos mudam pouco, reforçando o quadro já conhecido; não são dados de produção."
+         ],
+         "correcao_necessaria": "Substituir parte da ressalva final por uma frase que explicite esse efeito limitado sobre o diagnóstico de atividade, preservando a distinção entre projeção e resultado. Não alongar o texto."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Artigo inteiro",
+         "trecho": "A confirmação de um Natal fraco depende das vendas realizadas: as projeções do varejo e a pesquisa de percepção ainda não medem esse resultado.",
+         "problema": "Procede o diagnóstico de frases quase todas do mesmo tamanho: faltam frases curtas que fechem as ideias depois das mais longas.",
+         "efeito_para_a_leitora": "A cadência uniforme dificulta destacar os fatos e limites principais na leitura pelo celular.",
+         "evidencias": [
+          "O diagnóstico do código aponta a uniformidade do tamanho das frases.",
+          "O trecho reúne condição de confirmação, projeções e pesquisa numa única frase longa.",
+          "c1 e c4 permitem separar claramente percepção, projeção e resultado."
+         ],
+         "correcao_necessaria": "Dividir algumas frases longas e fechar os argumentos com frases curtas, sem acrescentar conteúdo. Por exemplo, depois de identificar as estimativas: “As vendas realizadas ainda vão confirmar o resultado.”"
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2"
+      ],
+      "pronta": true,
+      "concentrada": false
+     },
+     {
+      "sha": "d07c0d58530cc4d3",
+      "artigo": {
+       "titulo": "Varejo prevê estagnação ou queda real nas vendas de Natal [c4]",
+       "pergunta_semana": "",
+       "texto": "As projeções reunidas pelo Valor apontam vendas de Natal entre queda e estabilidade, descontada a inflação [c4]. O sinal preocupa, mas pouco muda o quadro de atividade fraca [c4, c5]. No Datafolha de 16 e 17 de dezembro, só 16% disseram que a economia melhorou [c1]. Foi o menor percentual do atual mandato [c1]. Sobre o futuro, aumentaram tanto os que esperam melhora quanto os que esperam piora [c2]. São percepções e projeções, não novos dados de produção [c1, c4].\n\nToffoli homologou ontem o acordo que adia para 1º de março de 2027 o início de CBS, IBS e Imposto Seletivo [c606]. Dino suspendeu o julgamento virtual, que só poderá ser retomado pelo plenário em fevereiro [c607]. A decisão continua valendo [c607]. O prazo adicional tem um custo para as contas públicas: a AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro [c608].\n\nNas empresas, o Banco Central mediu juros de 24,41% ao ano em outubro no capital de giro, empréstimo usado para pagar o dia a dia [c601]. A taxa estava 0,98 ponto abaixo de outubro de 2025, portanto não indica agravamento do custo nessa comparação [c602]. Alexandre Glüher, presidente do conselho do Bradesco, prevê crescimento mais lento do crédito em 2027, mas afirma: “O crédito não para” [c603, c604].",
+       "argumento": "As projeções de Natal e a percepção da economia acrescentam pouco ao diagnóstico de atividade fraca, enquanto o adiamento tributário passa a valer e o crédito segue caro, embora abaixo de um ano antes.",
+       "porque": "As estimativas reunidas pelo Valor variam de crescimento de um dígito a retração nominal, mas, descontada a inflação, todas apontam queda ou estabilidade.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "tamanho"
+        },
+        {
+         "item": 4,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 3,
+         "lente": "tamanho"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: o jornal dentro da frase (pelo Valor); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+        "o texto tem 203 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne três sinais: o varejo espera Natal com vendas reais estáveis ou em queda; a reforma tributária teve o início de CBS, IBS e Imposto Seletivo adiado para março de 2027, com custo fiscal estimado em até R$ 11,3 bilhões; e o crédito para empresas não mostra alta de custo na comparação anual citada, embora o Bradesco espere crescimento mais lento em 2027. O alerta mais forte é a fraqueza percebida na economia e a perspectiva de vendas de Natal sem crescimento real.",
+        "por_que": "As projeções do varejo ficam entre queda e estabilidade após descontar a inflação. No Datafolha, apenas 16% disseram que a economia melhorou, enquanto as expectativas para o futuro se dividiram mais entre melhora e piora. No crédito, os juros de capital de giro estavam 0,98 ponto percentual abaixo do nível de outubro de 2025; a previsão de desaceleração trata do ritmo de expansão do crédito, não de uma interrupção.",
+        "consequencia": "O adiamento tributário posterga o início das novas cobranças até 1º de março de 2027 e, segundo estimativa da AGU, pode custar até R$ 11,3 bilhões às contas públicas naquele ano. Para o varejo, a projeção indica pouco ou nenhum avanço real nas vendas de Natal. Para o crédito, a expectativa é de crescimento mais lento, mas não de paralisação.",
+        "limite": "O texto apresenta projeções, percepções e uma estimativa fiscal, não dados novos de produção nem resultado efetivo das vendas de Natal. O valor de R$ 11,3 bilhões ainda depende de cálculo da Receita e do Tesouro. A fala sobre crédito é uma previsão do presidente do conselho do Bradesco; o texto não explica o que sustentaria a desaceleração nem detalha suas consequências para empresas."
+       },
+       "dificuldades": [],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Qual é a condição ou o mecanismo que levaria ao custo de até R$ 11,3 bilhões em 2027?",
+         "trecho_que_a_provocou": "“O prazo adicional tem um custo para as contas públicas: a AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro.”",
+         "por_que_importa_para_entender_a_resposta": "Sem explicar como o adiamento produz esse custo, a estimativa aparece sem o caminho que liga a mudança tributária ao impacto fiscal."
+        },
+        {
+         "pergunta": "O que explica a previsão de crescimento mais lento do crédito em 2027?",
+         "trecho_que_a_provocou": "“Alexandre Glüher, presidente do conselho do Bradesco, prevê crescimento mais lento do crédito em 2027, mas afirma: ‘O crédito não para’.”",
+         "por_que_importa_para_entender_a_resposta": "O motivo é necessário para entender a previsão; a frase de que o crédito não para apenas delimita que a atividade continuaria."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Varejo prevê estagnação ou queda real nas vendas de Natal [c4]",
+         "como_li": "O título anuncia a previsão sobre vendas de Natal, mas lido sozinho não esclarece que são projeções reunidas pelo Valor nem que o texto também aborda percepções sobre a economia, adiamento tributário e crédito. “Real” significa descontada a inflação, como o primeiro parágrafo esclarece."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O primeiro parágrafo afirma que o sinal “pouco muda o quadro de atividade fraca” e distingue “percepções e projeções” de novos dados de produção."
+        },
+        {
+         "id": "R2",
+         "prova": "A versão divide as frases longas e introduz fechamentos curtos, como “Foi o menor percentual do atual mandato” e “A decisão continua valendo”, preservando datas, atribuições e limites."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "profundidade",
+      "local": "Primeiro parágrafo",
+      "trecho": "reforçando a preocupação com o consumo",
+      "problema": "O texto informa a direção dos sinais, mas não preserva a conclusão da análise sobre seu peso: acrescentam pouco ao diagnóstico de atividade fraca, pois são projeções e percepções, não novos dados de produção.",
+      "efeito_para_a_leitora": "Ela entende corretamente a preocupação com o consumo, mas não consegue pesar quanto as notícias mudam o quadro econômico.",
+      "evidencias": [
+       "c1: o Datafolha mede a percepção sobre a situação econômica.",
+       "c4: as estimativas reunidas pelo Valor projetam queda a estabilidade real nas vendas.",
+       "Pesquisa, primeira resposta, apoiada em c1, c3, c4, c5 e c9: os passos mudam pouco, reforçando o quadro já conhecido; não são dados de produção."
+      ],
+      "correcao_necessaria": "Substituir parte da ressalva final por uma frase que explicite esse efeito limitado sobre o diagnóstico de atividade, preservando a distinção entre projeção e resultado. Não alongar o texto.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O primeiro parágrafo afirma que o sinal “pouco muda o quadro de atividade fraca” e distingue “percepções e projeções” de novos dados de produção."
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Artigo inteiro",
+      "trecho": "A confirmação de um Natal fraco depende das vendas realizadas: as projeções do varejo e a pesquisa de percepção ainda não medem esse resultado.",
+      "problema": "Procede o diagnóstico de frases quase todas do mesmo tamanho: faltam frases curtas que fechem as ideias depois das mais longas.",
+      "efeito_para_a_leitora": "A cadência uniforme dificulta destacar os fatos e limites principais na leitura pelo celular.",
+      "evidencias": [
+       "O diagnóstico do código aponta a uniformidade do tamanho das frases.",
+       "O trecho reúne condição de confirmação, projeções e pesquisa numa única frase longa.",
+       "c1 e c4 permitem separar claramente percepção, projeção e resultado."
+      ],
+      "correcao_necessaria": "Dividir algumas frases longas e fechar os argumentos com frases curtas, sem acrescentar conteúdo. Por exemplo, depois de identificar as estimativas: “As vendas realizadas ainda vão confirmar o resultado.”",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "A versão divide as frases longas e introduz fechamentos curtos, como “Foi o menor percentual do atual mandato” e “A decisão continua valendo”, preservando datas, atribuições e limites."
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "As notícias sobre o Natal confirmam uma nova piora do consumo?",
+     "resposta_central": "As projeções reforçam a preocupação com as vendas, mas ainda não medem o resultado do Natal; a pesquisa de percepção também não permite prever queda do consumo.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "O pessimismo sobre a economia significa que as famílias vão comprar menos?",
+       "por_que_e_necessaria": "Evita transformar percepção em gasto observado.",
+       "resposta_que_o_texto_da": "A avaliação recente piorou, mas aumentaram tanto as expectativas de melhora quanto as de piora.",
+       "evidencias": [
+        "c1",
+        "c2",
+        "c4"
+       ]
+      },
+      {
+       "pergunta": "O adiamento tributário já está valendo?",
+       "por_que_e_necessaria": "A suspensão do julgamento poderia ser confundida com suspensão da decisão.",
+       "resposta_que_o_texto_da": "A decisão de Toffoli continua válida, com revisão pelo plenário possível a partir de fevereiro e custo fiscal ainda preliminar.",
+       "evidencias": [
+        "c606",
+        "c607",
+        "c608"
+       ]
+      },
+      {
+       "pergunta": "O crédito das empresas ficou mais caro?",
+       "por_que_e_necessaria": "Uma taxa elevada não significa aumento em relação ao ano anterior.",
+       "resposta_que_o_texto_da": "O capital de giro custava menos que um ano antes; a desaceleração futura do crédito é previsão do presidente do conselho do Bradesco.",
+       "evidencias": [
+        "c601",
+        "c602",
+        "c603",
+        "c604"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "As notícias do varejo trazem estimativas, não vendas realizadas, e o Datafolha mede percepção, não consumo.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto a súmula do STF e o adiamento do Simples aliviam as contas?",
+       "motivo": "O resumo relata os avanços, mas faltam linhas documentadas no caderno para sustentar seu alcance jurídico e fiscal com as referências exigidas."
+      },
+      {
+       "pergunta": "A economia entrará em recessão e o desemprego aumentará?",
+       "motivo": "As notícias de ontem não resolvem essas perguntas; aprofundar projeções e mecanismos repetiria o contexto anterior e desviaria do consumo."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "A abertura explicita que os sinais pouco mudam o quadro de atividade fraca e distingue percepções e projeções de novos dados de produção, com apoio em c1, c4 e c5."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "Frases curtas destacam o mínimo da avaliação econômica e a validade da decisão de Toffoli. A revisão preserva o conteúdo e reduz a extensão total."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Datafolha",
+     "afirmacao": "Pesquisa Datafolha de 16 e 17/12: 16% dizem que a economia melhorou, o menor índice do 3º mandato de Lula, contra 22% em junho e 24% em março.",
+     "numeros": [
+      "16%",
+      "22%",
+      "24%",
+      "2.002 pessoas"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml",
+      "data": "2026-12-21",
+      "trecho": "Segundo o levantamento, 16% dos brasileiros afirmam que a situação econômica do país ficou melhor, resultado inferior aos 22% registrados em junho e 24% em março."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Datafolha",
+     "afirmacao": "A expectativa para o futuro melhorou: 41% esperam melhora da economia (36% em junho), mas 33% esperam piora (26%); 55% veem a própria situação melhorando.",
+     "numeros": [
+      "41%",
+      "36%",
+      "33%",
+      "26%",
+      "55%",
+      "51%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml",
+      "data": "2026-12-21",
+      "trecho": "O índice dos que esperam melhora subiu de 36% para 41% enquanto os que vislumbram estabilidade desceram de 32% para 24%, e o grupo que espera piora saltou de 26% para 33%."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Valor Econômico (reportagem de Adriana Mattos com estimativas do varejo)",
+     "afirmacao": "As projeções para o Natal de 2026 vão de crescimento de um dígito a retração nominal das vendas do varejo; o on-line é só 15% a 20% do total.",
+     "numeros": [
+      "15% a 20%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/21/natal-fraco-abre-dificil-temporada-no-varejo-em-2027.ghtml",
+      "data": "2026-12-21",
+      "trecho": "As projeções para o Natal de 2026 são de crescimento de um dígito a retração nas vendas do varejo, em termos nominais, na comparação com o ano anterior."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "Valor Econômico (reportagem de Adriana Mattos)",
+     "afirmacao": "Em termos reais, todas as estimativas para o Natal são de queda a estabilidade nas vendas.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/21/natal-fraco-abre-dificil-temporada-no-varejo-em-2027.ghtml",
+      "data": "2026-12-21",
+      "trecho": "Em termos reais, todas as estimativas são de queda a estabilidade nas vendas na data"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil",
+     "afirmacao": "O BC cortou a projeção do PIB de 2027 de 1,4% para 0,7%, citando menor carregamento estatístico de 2026, crescimento trimestral médio mais moderado e condições financeiras mais restritivas; o PIB do 3º trimestre contraiu 0,4%.",
+     "numeros": [
+      "1,4%",
+      "0,7%",
+      "1,8%",
+      "1,7%",
+      "0,4%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+      "data": "2026-12-17",
+      "trecho": "Para 2027, a revisão da projeção de 1,4% para 0,7% resulta do menor carregamento estatístico proveniente de 2026 e da expectativa de crescimento trimestral médio mais moderado, em contexto de condições financeiras mais restritivas."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil (Questionário Pré-Copom, respondido por analistas)",
+     "afirmacao": "Os 33% de chance de PIB negativo em 2027 são a média das probabilidades individuais dos participantes do Questionário Pré-Copom, e não do próprio BC; eram 23% no Copom anterior.",
+     "numeros": [
+      "33%",
+      "23%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+      "data": "2026-12-17",
+      "trecho": "A probabilidade agregada de variação negativa do PIB, correspondente à média das probabilidades individuais, é de 33%, piorando em relação ao Copom passado, quando era 23%"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil (Questionário Pré-Copom)",
+     "afirmacao": "A mediana das projeções centrais dos participantes do QPC para o PIB de 2027 é 0,6%.",
+     "numeros": [
+      "0,6%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+      "data": "2026-12-17",
+      "trecho": "Os participantes projetam diminuição do crescimento do PIB em 2027, com mediana das projeções centrais de 0,6% (Tabela 2)."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil (dados do Novo Caged, dessazonalizados pelo BC)",
+     "afirmacao": "A geração de empregos com carteira desacelerou: média de 33 mil por mês no trimestre até outubro.",
+     "numeros": [
+      "33 mil"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+      "data": "2026-12-17",
+      "trecho": "foram gerados, em média, 33 mil empregos por mês no trimestre encerrado em outubro, abaixo dos trimestres anteriores"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil",
+     "afirmacao": "Pelo ajuste sazonal direto do IBGE, o PIB foi de 1,0% no 1º trimestre, 0,3% no 2º e -0,4% no 3º; pelo ajuste indireto, 0,7%, 0,3% e 0,0%.",
+     "numeros": [
+      "1,0%",
+      "0,3%",
+      "-0,4%",
+      "0,7%",
+      "0,0%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf",
+      "data": "2026-12-17",
+      "trecho": "Pelo ajuste direto, adotado nas estatísticas oficiais do IBGE, o crescimento passou de 1,0% no primeiro trimestre, para 0,3% no segundo e -0,4% no terceiro. Já pelo ajuste indireto, o PIB avançou 0,7% no primeiro trimestre, desacelerou para 0,3% no segundo e para 0,0% no terceiro."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O Focus guardado pelo site: PIB de 2027 em 0,71% (4/12) e 0,60% (18/12).",
+     "numeros": [
+      "0,71",
+      "0,60"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-11-30",
+     "saida": "2026-12-04: PIB Total 2027: 0,71 ... 2026-12-18: PIB Total 2027: 0,60",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-12-04: Câmbio 2026: 5,60\n2026-12-04: Câmbio 2027: 5,50\n2026-12-04: Câmbio 2028: 5,59\n2026-12-04: Câmbio 2029: 5,60\n2026-12-04: Câmbio 2030: 5,60\n2026-12-04: IPCA 2026: 5,18\n2026-12-04: IPCA 2027: 5,32\n2026-12-04: IPCA 2028: 4,02\n2026-12-04: IPCA 2029: 4,00\n2026-12-04: IPCA 2030: 4,00\n2026-12-04: IPCA 12m: 5,52\n2026-12-04: PIB Total 2026: 1,70\n2026-12-04: PIB Total 2027: 0,71\n2026-12-04: PIB Total 2028: 1,60\n2026-12-04: PIB Total 2029: 2,00\n2026-12-04: PIB Total 2030: 2,00\n2026-12-04: Selic 2026: 13,75\n2026-12-04: Selic 2027: 13,00\n2026-12-04: Selic 2028: 11,00\n2026-12-04: Selic 2029: 10,50\n2026-12-04: Selic 2030: 10,00\n2026-12-11: Câmbio 2026: 5,60\n2026-12-11: Câmbio 2027: 5,50\n2026-12-11: Câmbio 2028: 5,60\n2026-12-11: Câmbio 2029: 5,60\n2026-12-11: Câmbio 2030: 5,64\n2026-12-11: IPCA 2026: 5,20\n2026-12-11: IPCA 2027: 5,32\n2026-12-11: IPCA 2028: 4,02\n2026-12-11: IPCA 2029: 4,00\n2026-12-11: IPCA 2030: 3,92\n2026-12-11: IPCA 12m: 5,51\n2026-12-11: PIB Total 2026: 1,70\n2026-12-11: PIB Total 2027: 0,70\n2026-12-11: PIB Total 2028: 1,58\n2026-12-11: PIB Total 2029: 2,00\n2026-12-11: PIB Total 2030: 2,00\n2026-12-11: Selic 2027: 13,00\n2026-12-11: Selic 2028: 11,00\n2026-12-11: Selic 2029: 10,50\n2026-12-11: Selic 2030: 10,00\n2026-12-11: Selic 2031: 10,00\n2026-12-18: Câmbio 2026: 5,68\n2026-12-18: Câmbio 2027: 5,55\n2026-12-18: Câmbio 2028: 5,60\n2026-12-18: Câmbio 2029: 5,61\n2026-12-18: Câmbio 2030: 5,70\n2026-12-18: IPCA 2026: 5,20\n2026-12-18: IPCA 2027: 5,38\n2026-12-18: IPCA 2028: 4,07\n2026-12-18: IPCA 2029: 4,00\n2026-12-18: IPCA 2030: 3,95\n2026-12-18: IPCA 12m: 5,52\n2026-12-18: PIB Total 2026: 1,69\n2026-12-18: PIB Total 2027: 0,60\n2026-12-18: PIB Total 2028: 1,60\n2026-12-18: PIB Total 2029: 1,97\n2026-12-18: PIB Total 2030: 2,00\n2026-12-18: Selic 2027: 12,75\n2026-12-18: Selic 2028: 11,00\n2026-12-18: Selic 2029: 10,50\n2026-12-18: Selic 2030: 10,00\n2026-12-18: Selic 2031: 10,00\n"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Recessão técnica, na régua do site, é 2 trimestres seguidos de queda do PIB; desde 2001 o site lista 7 episódios.",
+     "numeros": [],
+     "comando": ".venv/bin/python src/conta.py recessoes",
+     "saida": "Recessões, contadas como 2 ou mais trimestres seguidos de queda: de 2T2001 a 4T2001 ... de 1T2020 a 2T2020: quedas de -2,3%, -8,9%",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "PIB contra o trimestre anterior, com ajuste sazonal (IBGE, tabela 5932, variável 6564: PIB dessazonalizado contra o trimestre imediatamente anterior, uma casa decimal.). Último: 2T2026 (0,5%).\nRecessões, contadas como 2 ou mais trimestres seguidos de queda:\nde 2T2001 a 4T2001: quedas de -0,5%, -0,5%, -0,3%\nde 1T2003 a 2T2003: quedas de -0,4%, -0,8%\nde 4T2008 a 1T2009: quedas de -3,8%, -1,4%\nde 2T2014 a 3T2014: quedas de -1,5%, -0,1%\nde 1T2015 a 1T2016: quedas de -0,8%, -2,4%, -1,6%, -0,8%, -1,4%\nde 3T2016 a 4T2016: quedas de -0,5%, -0,1%\nde 1T2020 a 2T2020: quedas de -2,3%, -8,9%\nÚltimos 8 trimestres: 3T2024 0,9%, 4T2024 0,1%, 1T2025 1,3%, 2T2025 0,4%, 3T2025 0,1%, 4T2025 0,2%, 1T2026 1,1%, 2T2026 0,5%\n"
+     }
+    },
+    {
+     "id": "c12",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A renda real do trabalho está 3,5% acima de um ano antes, perto do recorde.",
+     "numeros": [
+      "R$ 3.812",
+      "3,5%",
+      "R$ 3.819"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz renda",
+     "saida": "No trimestre até outubro de 2025, ela foi de R$ 3.684, nos mesmos reais de hoje: alta de 3,5% em um ano, já descontada a inflação. A série começa em março de 2012. O maior valor da série é de R$ 3.819, no trimestre até março de 2026.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "A renda média do trabalho foi de R$ 3.812 por mês no trimestre até outubro de 2026, já descontada a inflação (PNAD Contínua, do IBGE, em reais do último trimestre).\nNo trimestre até outubro de 2025, ela foi de R$ 3.684, nos mesmos reais de hoje: alta de 3,5% em um ano, já descontada a inflação.\nA série começa em março de 2012. O maior valor da série é de R$ 3.819, no trimestre até março de 2026.\nÉ uma média: quando quem ganha menos perde o emprego, ela pode subir mesmo com a vida piorando, como em 2020.\n"
+     }
+    },
+    {
+     "id": "c13",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O desemprego de 5,1% é o menor da série, que começa em 2012.",
+     "numeros": [
+      "5,10"
+     ],
+     "comando": ".venv/bin/python src/conta.py recorde desocupacao 2026-10",
+     "saida": "desocupacao em 2026-10: 5,10. A série começa em 2012-03. Dos 175 meses antes de 2026-10, 0 tiveram valor menor (0%).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "desocupacao em 2026-10: 5,10. A série começa em 2012-03.\nÉ o menor valor desde 2025-12, quando foi 5,10.\nDos 175 meses antes de 2026-10, 0 tiveram valor menor (0%).\n"
+     }
+    },
+    {
+     "id": "c14",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Nas quedas do PIB de 2014 a 2016, o desemprego subiu 7,0 pontos.",
+     "numeros": [
+      "6,9%",
+      "13,9%",
+      "7,0 pontos"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz emprego",
+     "saida": "Nas quedas do PIB de 2T2014 a 4T2016, o desemprego foi de 6,9% no trimestre até junho de 2014 para 13,9% no trimestre até março de 2017, o maior até 12 meses depois do fim da recessão: 7,0 pontos a mais.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "O desemprego foi de 5,1% no trimestre até outubro de 2026 (PNAD Contínua, do IBGE).\nA força de trabalho (quem trabalha ou procura trabalho) era de 109,2 milhões de pessoas no trimestre até outubro de 2026: cada ponto de desemprego são cerca de 1,1 milhão de pessoas sem trabalho, e o desemprego de hoje são cerca de 5,6 milhões de pessoas.\nNas quedas do PIB de 2T2014 a 4T2016, o desemprego foi de 6,9% no trimestre até junho de 2014 para 13,9% no trimestre até março de 2017, o maior até 12 meses depois do fim da recessão: 7,0 pontos a mais.\nNas quedas do PIB de 1T2020 a 2T2020, o desemprego foi de 12,4% no trimestre até março de 2020 para 14,9% no trimestre até setembro de 2020, o maior até 12 meses depois do fim da recessão: 2,5 pontos a mais.\nA série começa em março de 2012. O desemprego costuma subir depois que a recessão começa e cair devagar depois que ela acaba.\n"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Banco Central",
+     "afirmacao": "O Banco Central mediu em 24,41% ao ano o juro médio do capital de giro das empresas em outubro de 2026 (série 20725).",
+     "numeros": [
+      "24.41"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central (API SGS)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20725/dados?formato=json&dataInicial=01/09/2025&dataFinal=22/12/2026",
+      "data": "2026-11-27",
+      "trecho": "01/10/2025 25.39 01/11/2025 24.73 01/12/2025 23.43 01/01/2026 24.56 01/02/2026 24.07 01/03/2026 24.86 01/04/2026 23.18 01/05/2026 23.10 01/06/2026 22.93 01/07/2026 24.49 01/08/2026 22.78 01/09/2026 24.30 01/10/2026 24.41"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O capital de giro está 0,98 ponto abaixo de outubro de 2025.",
+     "numeros": [
+      "-0,98"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"24.41-25.39\"",
+     "saida": "24.41-25.39 = -0,9800 (com 3 casas: -0,980; com 2 casas: -0,98; com 1 casa: -1,0)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "24.41-25.39 = -0,9800 (com 3 casas: -0,980; com 2 casas: -0,98; com 1 casa: -1,0)\n"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Alexandre Glüher, presidente do conselho do Bradesco",
+     "afirmacao": "Segundo a Reuters no g1, Glüher disse que 2027 deve ser mais desafiador que 2026 para o setor bancário, com desaceleração do crédito e alta da inadimplência.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1 (Reuters)",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "data": "2026-12-21",
+      "trecho": "afirmou nesta segunda-feira que 2027 deverá ser mais desafiador do que 2026 para o setor bancário , diante da expectativa de desaceleração do crédito e de continuidade da alta da inadimplência."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Alexandre Glüher, presidente do conselho do Bradesco",
+     "afirmacao": "Glüher afirmou que o crédito segue, só que mais devagar, e que o banco vai preferir operações com garantia.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "g1 (Reuters)",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "data": "2026-12-21",
+      "trecho": "\"O crédito não para, o crédito vai continuar acontecendo. Ele só vai acontecer provavelmente numa velocidade menor ou numa capacidade de crescer menor do que ele cresceu no passado. Porém, vamos continuar fazendo crédito\", afirmou."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A parte da renda das famílias que vai para dívidas (29,02% em setembro) é o maior valor da série desde 2005: nenhum dos 258 meses anteriores teve valor igual ou maior.",
+     "numeros": [
+      "29,02",
+      "258"
+     ],
+     "comando": ".venv/bin/python src/conta.py recorde comprometimento_renda 2026-09",
+     "saida": "comprometimento_renda em 2026-09: 29,02. A série começa em 2005-03. É o maior valor da série: nenhum mês antes teve valor igual ou maior. Dos 258 meses antes de 2026-09, 258 tiveram valor menor (100%).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "nao_confere",
+      "por_que": "número que não está nos dados do site nem num fato da memória com fonte"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "documento",
+     "dono": "Toffoli (STF)",
+     "afirmacao": "Segundo o Estadão, Toffoli homologou o acordo que adia de 1º de janeiro para 1º de março de 2027 o início de CBS, IBS e Imposto Seletivo; Fux e Mendonça votaram a favor.",
+     "numeros": [
+      "1º de março de 2027",
+      "3 votos"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
+      "data": "2026-12-21",
+      "trecho": "Até a suspensão, haviam três votos para confirmar o adiamento da reforma. Além do próprio Toffoli, votaram nesse sentido os ministros Luiz Fux e André Mendonça."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "documento",
+     "dono": "Ministro Flávio Dino (STF)",
+     "afirmacao": "Dino pediu destaque e suspendeu o julgamento virtual; a retomada só é possível em fevereiro, e a decisão de Toffoli continua válida.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
+      "data": "2026-12-21",
+      "trecho": "A retomada do julgamento, portanto, só será possível em fevereiro, após o fim do recesso do Judiciário. A decisão do ministro Dias Toffoli que homologou o acordo para o adiamento continua válida."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c608",
+     "tipo": "documento",
+     "dono": "AGU (documento enviado ao STF)",
+     "afirmacao": "Segundo o Estadão, documento da AGU ao STF diz que o adiamento pode custar até R$ 11,3 bi ao governo federal em 2027, estimativa preliminar; Receita e Tesouro calcularão o impacto. A notícia resumida falava em R$ 16,9 bi, que não achei.",
+     "numeros": [
+      "11,3 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Estadão",
+      "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
+      "data": "2026-12-21",
+      "trecho": "Em um documento enviado pela AGU ao STF, consta que adiamento por dois meses da cobrança dos novos tributos criados pela reforma tributária pode custar até R$ 11,3 bilhões aos cofres do governo federal em 2027 . As estimativas são preliminares."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: o jornal dentro da frase (pelo Valor); na frase vai quem disse, decidiu ou mediu, e o jornal só quando a apuração é dele",
+      "o texto tem 203 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "ritmo_emprego",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "reforma_tributaria_2027",
+     "lente": "quem_decide"
+    },
+    {
+     "historia": "credito_inadimplencia",
+     "lente": "tamanho"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-21",
+     "titulo": "Fazenda propõe adiar novos tributos para março"
+    },
+    {
+     "data": "2026-12-20",
+     "titulo": "Congresso amplia folga prevista com revisão da receita"
+    },
+    {
+     "data": "2026-12-14",
+     "titulo": "Instituições projetam crescimento de 0,6% do PIB em 2027"
+    }
+   ],
+   "titulo": "Varejo prevê estagnação ou queda real nas vendas de Natal [c4]",
+   "texto": "As projeções reunidas pelo Valor apontam vendas de Natal entre queda e estabilidade, descontada a inflação [c4]. O sinal preocupa, mas pouco muda o quadro de atividade fraca [c4, c5]. No Datafolha de 16 e 17 de dezembro, só 16% disseram que a economia melhorou [c1]. Foi o menor percentual do atual mandato [c1]. Sobre o futuro, aumentaram tanto os que esperam melhora quanto os que esperam piora [c2]. São percepções e projeções, não novos dados de produção [c1, c4].\n\nToffoli homologou ontem o acordo que adia para 1º de março de 2027 o início de CBS, IBS e Imposto Seletivo [c606]. Dino suspendeu o julgamento virtual, que só poderá ser retomado pelo plenário em fevereiro [c607]. A decisão continua valendo [c607]. O prazo adicional tem um custo para as contas públicas: a AGU estima até R$ 11,3 bilhões em 2027, ainda sujeito ao cálculo da Receita e do Tesouro [c608].\n\nNas empresas, o Banco Central mediu juros de 24,41% ao ano em outubro no capital de giro, empréstimo usado para pagar o dia a dia [c601]. A taxa estava 0,98 ponto abaixo de outubro de 2025, portanto não indica agravamento do custo nessa comparação [c602]. Alexandre Glüher, presidente do conselho do Bradesco, prevê crescimento mais lento do crédito em 2027, mas afirma: “O crédito não para” [c603, c604].",
+   "argumento": "As projeções de Natal e a percepção da economia acrescentam pouco ao diagnóstico de atividade fraca, enquanto o adiamento tributário passa a valer e o crédito segue caro, embora abaixo de um ano antes.",
+   "porque": "As estimativas reunidas pelo Valor variam de crescimento de um dígito a retração nominal, mas, descontada a inflação, todas apontam queda ou estabilidade.",
+   "pressao": "ritmo",
+   "duracao_s": 389
+  },
+  "termina_em": "ritmo"
+ },
+ "avisos_ao_pedro": [
+  "7 fatos do dia nos últimos 30 dias foram sobre Ritmo da economia, que não tem página própria (26/11, 3/12, 4/12, 14/12, 16/12, 21/12, 22/12). Vale uma página?"
+ ]
+}
