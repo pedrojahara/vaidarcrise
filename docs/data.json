@@ -2,9 +2,9 @@
  "direcao": "subindo",
  "desde": "2026-06",
  "pergunta": "Para que lado anda o risco de recessão no Brasil: as pressões que costumam vir antes de uma recessão estão piorando ou melhorando?",
- "atualizado_em": "2026-12-23T04:00:02-03:00",
- "soma": 4,
- "pioraram": 4,
+ "atualizado_em": "2026-12-24T04:00:05-03:00",
+ "soma": 3,
+ "pioraram": 3,
  "melhoraram": 0,
  "partes": [
   {
@@ -14,37 +14,37 @@
    "lado": "piorou",
    "medidas": {
     "divida": {
-     "agora": 82.87,
-     "dia": "2026-08-01",
-     "ref": "2026-08",
-     "antes": 81.04,
-     "dia_antes": "2026-05-01",
-     "ref_antes": "2026-05",
-     "mudanca": 1.83,
+     "agora": 83.28,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 81.97,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": 1.31,
      "corte": 0.9451,
      "lado": 1,
      "como": "pontos"
     },
     "primario": {
-     "agora": 0.62,
-     "dia": "2026-08-01",
-     "ref": "2026-08",
-     "antes": 1.14,
-     "dia_antes": "2026-05-01",
-     "ref_antes": "2026-05",
-     "mudanca": -0.52,
+     "agora": 0.4,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 0.67,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": -0.27,
      "corte": 0.3113,
-     "lado": -1,
+     "lado": 0,
      "como": "pontos"
     }
    },
    "folga": {
     "serie": "divida_bruta",
-    "valor": 82.87,
-    "ref": "2026-08",
+    "valor": 83.28,
+    "ref": "2026-10",
     "desde": "2006",
-    "meses": 237,
-    "pior_que_pct": 95,
+    "meses": 239,
+    "pior_que_pct": 96,
     "recorde_ruim": false,
     "recorde_bom": false
    }
@@ -53,27 +53,27 @@
    "id": "parcelas",
    "nome": "Dívidas das famílias",
    "na_soma": true,
-   "lado": "piorou",
+   "lado": "igual",
    "medidas": {
     "parcelas": {
-     "agora": 28.99,
-     "dia": "2026-08-01",
-     "ref": "2026-08",
-     "antes": 28.47,
-     "dia_antes": "2026-05-01",
-     "ref_antes": "2026-05",
-     "mudanca": 0.52,
+     "agora": 29.02,
+     "dia": "2026-09-01",
+     "ref": "2026-09",
+     "antes": 28.68,
+     "dia_antes": "2026-06-01",
+     "ref_antes": "2026-06",
+     "mudanca": 0.34,
      "corte": 0.3781,
-     "lado": 1,
+     "lado": 0,
      "como": "pontos"
     }
    },
    "folga": {
     "serie": "comprometimento_renda",
-    "valor": 28.99,
-    "ref": "2026-08",
+    "valor": 29.02,
+    "ref": "2026-09",
     "desde": "2005",
-    "meses": 258,
+    "meses": 259,
     "pior_que_pct": 100,
     "recorde_ruim": true,
     "recorde_bom": false
@@ -86,13 +86,13 @@
    "lado": "piorou",
    "medidas": {
     "dolar": {
-     "agora": 5.342,
-     "dia": "2026-10-28",
-     "ref": "2026-10",
-     "antes": 5.0773,
-     "dia_antes": "2026-07-31",
-     "ref_antes": "2026-07",
-     "mudanca": 5.2134,
+     "agora": 5.6568,
+     "dia": "2026-12-23",
+     "ref": "2026-12",
+     "antes": 5.1809,
+     "dia_antes": "2026-09-30",
+     "ref_antes": "2026-09",
+     "mudanca": 9.1857,
      "corte": 4.7657,
      "lado": 1,
      "como": "pct",
@@ -101,13 +101,13 @@
      "persiste_dias": 3
     },
     "juro_longo": {
-     "agora": 7.54,
-     "dia": "2026-12-18",
+     "agora": 7.55,
+     "dia": "2026-12-22",
      "ref": "2026-12",
      "antes": 7.55,
      "dia_antes": "2026-09-30",
      "ref_antes": "2026-09",
-     "mudanca": -0.01,
+     "mudanca": 0.0,
      "corte": 0.4114,
      "lado": 0,
      "como": "pontos",
@@ -118,11 +118,11 @@
    },
    "folga": {
     "serie": "juro_real_longo",
-    "valor": 8.0,
-    "ref": "2026-10",
+    "valor": 7.55,
+    "ref": "2026-12",
     "desde": "2005",
-    "meses": 256,
-    "pior_que_pct": 91,
+    "meses": 258,
+    "pior_que_pct": 81,
     "recorde_ruim": false,
     "recorde_bom": false
    }
@@ -165,12 +165,12 @@
    "medidas": {
     "juro": {
      "agora": 13.75,
-     "dia": "2026-10-29",
-     "ref": "2026-10",
-     "antes": 14.25,
-     "dia_antes": "2026-07-31",
-     "ref_antes": "2026-07",
-     "mudanca": -0.5,
+     "dia": "2026-12-24",
+     "ref": "2026-12",
+     "antes": 13.75,
+     "dia_antes": "2026-09-30",
+     "ref_antes": "2026-09",
+     "mudanca": 0.0,
      "corte": 0.8339,
      "lado": 0,
      "como": "pontos"
@@ -178,11 +178,11 @@
    },
    "folga": {
     "serie": "juro_real",
-    "valor": 8.37947202285163,
-    "ref": "2026-10",
+    "valor": 7.7983455441613225,
+    "ref": "2026-12",
     "desde": "2002",
-    "meses": 298,
-    "pior_que_pct": 68,
+    "meses": 300,
+    "pior_que_pct": 61,
     "recorde_ruim": false,
     "recorde_bom": false
    }
@@ -194,13 +194,13 @@
    "lado": "igual",
    "medidas": {
     "ritmo": {
-     "agora": 110.4062,
-     "dia": "2026-08-01",
-     "ref": "2026-08",
-     "antes": 111.2506,
-     "dia_antes": "2026-05-01",
-     "ref_antes": "2026-05",
-     "mudanca": -0.6425,
+     "agora": 109.9494,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 109.953,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": -0.4347,
      "corte": 0.8891,
      "lado": 0,
      "como": "media"
@@ -215,13 +215,13 @@
    "lado": "igual",
    "medidas": {
     "emprego": {
-     "agora": 5.3,
-     "dia": "2026-08-01",
-     "ref": "2026-08",
-     "antes": 5.6,
-     "dia_antes": "2026-05-01",
-     "ref_antes": "2026-05",
-     "mudanca": -0.3,
+     "agora": 5.1,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 5.3,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": -0.2,
      "corte": 0.556,
      "lado": 0,
      "como": "pontos"
@@ -229,13 +229,13 @@
    },
    "folga": {
     "serie": "desocupacao",
-    "valor": 5.3,
-    "ref": "2026-08",
+    "valor": 5.1,
+    "ref": "2026-10",
     "desde": "2012",
-    "meses": 174,
-    "pior_que_pct": 1,
+    "meses": 176,
+    "pior_que_pct": 0,
     "recorde_ruim": false,
-    "recorde_bom": false
+    "recorde_bom": true
    }
   },
   {
@@ -245,24 +245,24 @@
    "lado": "melhorou",
    "medidas": {
     "renda": {
-     "agora": 3790.0,
-     "dia": "2026-09-01",
-     "ref": "2026-09",
-     "antes": 3753.0,
-     "dia_antes": "2026-06-01",
-     "ref_antes": "2026-06",
-     "mudanca": 0.9859,
-     "corte": 0.8883,
+     "agora": 3812.0,
+     "dia": "2026-10-01",
+     "ref": "2026-10",
+     "antes": 3775.0,
+     "dia_antes": "2026-07-01",
+     "ref_antes": "2026-07",
+     "mudanca": 0.9801,
+     "corte": 0.8602,
      "lado": -1,
      "como": "pct"
     }
    },
    "folga": {
     "serie": "rendimento_real",
-    "valor": 3790.0,
-    "ref": "2026-09",
+    "valor": 3812.0,
+    "ref": "2026-10",
     "desde": "2012",
-    "meses": 175,
+    "meses": 176,
     "pior_que_pct": 1,
     "recorde_ruim": false,
     "recorde_bom": false
@@ -272,18 +272,18 @@
    "id": "reservas",
    "nome": "Reservas em dólar",
    "na_soma": false,
-   "lado": "igual",
+   "lado": "piorou",
    "medidas": {
     "reservas": {
-     "agora": 365019.0,
-     "dia": "2026-10-01",
-     "ref": "2026-10",
-     "antes": 369742.0,
-     "dia_antes": "2026-07-01",
-     "ref_antes": "2026-07",
-     "mudanca": -1.2774,
-     "corte": 2.9764,
-     "lado": 0,
+     "agora": 359797.0,
+     "dia": "2026-11-01",
+     "ref": "2026-11",
+     "antes": 372616.0,
+     "dia_antes": "2026-08-01",
+     "ref_antes": "2026-08",
+     "mudanca": -3.4403,
+     "corte": 2.9882,
+     "lado": 1,
      "como": "pct"
     }
    },
@@ -291,18 +291,25 @@
   }
  ],
  "pib_num_ano_ruim_12_meses": {
-  "pct": -1.98,
+  "pct": -2.0,
   "em_tempos_normais_pct": -1.89,
   "o_que_e": "Crescimento do PIB nos 4 trimestres seguintes ao último divulgado que tem 1 chance em 10 de ser pior (conta dos 44 países)."
  },
  "pressao_noticias": {
   "sentido": "igual",
-  "fatores": {}
+  "fatores": {
+   "atividade": "igual",
+   "mercado": "melhora",
+   "juro": "igual",
+   "externo": "melhora",
+   "credito": "igual",
+   "contas": "igual"
+  }
  },
  "post_do_dia": {
   "tipo": "Fato do dia",
-  "titulo": "O risco de recessão está subindo",
-  "url": "https://vaidarcrise.com.br/2026-12-23/",
-  "escrito_por_llm": false
+  "titulo": "Dívidas consomem parcela recorde da renda das famílias [c1]",
+  "url": "https://vaidarcrise.com.br/2026-12-24/",
+  "escrito_por_llm": true
  }
 }
