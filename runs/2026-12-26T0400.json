@@ -1,0 +1,3387 @@
+{
+ "id": "2026-12-26T0400",
+ "gerado_em": "2026-12-26T04:00:05-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-26T04:00:36-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 1.6949,
+     "numeroRespondentes": 125
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 0.6,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 1.97,
+     "numeroRespondentes": 81
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 80
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 5.2028,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 5.3765,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 4.0728,
+     "numeroRespondentes": 133
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 123
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 3.95,
+     "numeroRespondentes": 118
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 12.75,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 134
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 113
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2031",
+     "Mediana": 10.0,
+     "numeroRespondentes": 55
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 5.68,
+     "numeroRespondentes": 121
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 5.55,
+     "numeroRespondentes": 122
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 5.6,
+     "numeroRespondentes": 96
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 5.61,
+     "numeroRespondentes": 91
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 5.6971,
+     "numeroRespondentes": 89
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-18",
+    "Mediana": 5.5211,
+    "numeroRespondentes": 140
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-26T07:00:05+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Poder360": 36,
+    "Estadão": 6,
+    "Folha": 38,
+    "Gazeta do Povo": 9,
+    "InfoMoney": 40,
+    "Valor": 40,
+    "Agência Brasil": 4,
+    "g1": 7
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 2
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 30
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 10
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 32
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 4
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 4
+    },
+    "GDELT": {
+     "http": 429,
+     "erro": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+    }
+   },
+   "n_itens": 180
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-24",
+   "2026-12-25"
+  ],
+  "no_acervo": 216,
+  "na_cesta": 180,
+  "coletas_24h": 26
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "5cb349137f49ea43208e5ff090e73321a954a7f0828ab61c1a3ab930ef3ba8c3",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.207596,
+   "turnos": 2,
+   "duracao_s": 35,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "5a473d9c-ee7c-48a0-b951-aa28ab3bcf16"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n003"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Caged de outubro mostra desaceleração do emprego formal em 2026",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "emprego",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os dados do Caged de outubro mostram menos vagas abertas ao longo de 2026, e menos gente pedindo demissão. Com menos emprego, a renda das famílias cresce mais devagar e o consumo perde fôlego."
+    },
+    {
+     "noticia_ids": [
+      "n059"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Governo renova por 30 dias o auxílio a importadores de diesel",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "preco_regulacao",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O governo federal publicou a renovação, que vale a partir de 27 de dezembro. O auxílio segura o preço do diesel importado, e o frete e os alimentos sofrem menos com o petróleo caro lá fora."
+    },
+    {
+     "noticia_ids": [
+      "n098",
+      "n152",
+      "n149",
+      "n173"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Governo oficializa por mais 60 dias o imposto de 12% sobre exportação de petróleo",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "conter os efeitos da alta do petróleo com a guerra no Irã",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261217-03",
+     "porque": "A resolução publicada no Diário Oficial confirma a decisão da Camex, e o governo segue arrecadando com a exportação de petróleo. A receita ajuda as contas e financia o subsídio aos combustíveis."
+    },
+    {
+     "noticia_ids": [
+      "n064",
+      "n061",
+      "n071",
+      "n063",
+      "n011"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Lula promete tarifa zero nos fins de semana e mais gastos sociais em 2027",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "gasto",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "No pronunciamento de Natal, o presidente prometeu tarifa zero no transporte público nos fins de semana e o Pé-de-Meia universitário em 2027, sem dizer como reduz a dívida. Mais gasto pressiona as contas do governo."
+    },
+    {
+     "noticia_ids": [
+      "n168"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Lula fixa o salário mínimo em R$ 1.743 a partir de janeiro de 2027",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "preco_regulacao",
+     "objetivo": "",
+     "fator": "emprego",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O decreto reajusta o piso de salários e de benefícios do INSS, o que dá mais renda para consumo. O reajuste também aumenta os gastos do governo com benefícios."
+    },
+    {
+     "noticia_ids": [
+      "n001",
+      "n021"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Perdão de dívidas previdenciárias de MEI começa em janeiro, para 4 milhões",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O cancelamento dos débitos será automático e gratuito a partir de 1º de janeiro, para cerca de 4 milhões de microempreendedores. Com menos dívida, esses pequenos negócios ganham fôlego para vender e investir."
+    },
+    {
+     "noticia_ids": [
+      "n062",
+      "n137",
+      "n143"
+     ],
+     "outras_ids": [
+      "n103",
+      "n111"
+     ],
+     "titulo_evento": "Governadora do DF sanciona lei que cria estatal para assumir obrigações do BRB",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "estados_municipios",
+     "instrumento": "outro",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "crise_do_brb",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A nova estatal assume cerca de R$ 24 bi em obrigações do banco, com empréstimo de até R$ 3 bi da Caixa. A saída reduz o risco de o problema do BRB se espalhar pelo sistema financeiro."
+    },
+    {
+     "noticia_ids": [
+      "n130"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "AGU e governador eleito de Minas fecham acordo de R$ 19 bi para aliviar dívida",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "regra_fiscal",
+     "objetivo": "",
+     "fator": "contas",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "contas_governo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O acordo usa créditos do Fundef e compensação previdenciária para abater parte dos R$ 189 bi que Minas deve à União. O estado ganha folga no caixa, e a União abre mão de receber parte da dívida."
+    },
+    {
+     "noticia_ids": [
+      "n053",
+      "n097",
+      "n107",
+      "n162"
+     ],
+     "outras_ids": [
+      "n013",
+      "n024"
+     ],
+     "titulo_evento": "Trump diz que vai sancionar lei que restringe exportação de chips para a China",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "guerra-dos-chips",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A China ameaça responder com contramedidas, o que pode azedar a trégua comercial com os EUA, prorrogada até julho de 2027. Uma nova disputa entre as duas maiores economias pesa no comércio mundial e nas ações da China."
+    },
+    {
+     "noticia_ids": [
+      "n133",
+      "n046"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "GMO e Neuberger veem real mais dependente do juro alto em 2027",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Os dois veem a diferença entre o juro daqui e o dos EUA diminuir em 2027, e investidores ficam cautelosos depois do prejuízo de 2026. Com menos atrativo, o dólar pode subir e encarecer o que o país importa."
+    },
+    {
+     "noticia_ids": [
+      "n144"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Gecex aplica antidumping integral sobre polietileno dos EUA e do Canadá até 2031",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "preco_regulacao",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "defesa-comercial",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A taxa sobre a resina importada protege a produção da Braskem contra o produto de fora. A indústria nacional vende mais, mas o plástico fica mais caro para quem o usa."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261226-01",
+  "ev-20261226-02",
+  "ev-20261226-03",
+  "ev-20261226-04",
+  "ev-20261226-05",
+  "ev-20261226-06",
+  "ev-20261226-07",
+  "ev-20261226-08",
+  "ev-20261226-09",
+  "ev-20261226-10"
+ ],
+ "eventos_descartados": [
+  {
+   "noticia_ids": [
+    "n098",
+    "n152",
+    "n149",
+    "n173"
+   ],
+   "outras_ids": [],
+   "titulo_evento": "Governo oficializa por mais 60 dias o imposto de 12% sobre exportação de petróleo",
+   "estagio": "decidido",
+   "chance_aprovacao": null,
+   "origem": "politica",
+   "decisor": "governo_federal",
+   "instrumento": "imposto",
+   "objetivo": "conter os efeitos da alta do petróleo com a guerra no Irã",
+   "fator": "contas",
+   "direcao": -1,
+   "magnitude": 1,
+   "historia": "guerra_petroleo",
+   "tema_novo": "",
+   "marco": true,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261217-03",
+   "porque": "A resolução publicada no Diário Oficial confirma a decisão da Camex, e o governo segue arrecadando com a exportação de petróleo. A receita ajuda as contas e financia o subsídio aos combustíveis.",
+   "motivo": "mesmo fato do evento ev-20261217-03",
+   "fontes": [
+    {
+     "veiculo": "Valor",
+     "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
+     "publicado_em": "2026-12-24T17:00+00:00"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+     "publicado_em": "2026-12-24T11:23-03:00"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "DOU oficializa prorrogação por mais 60 dias imposto de 12% de exportações de petróleo",
+     "url": "https://www.infomoney.com.br/mercados/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-de-exportacoes-de-petroleo/",
+     "publicado_em": "2026-12-24T11:43+00:00"
+    },
+    {
+     "veiculo": "Poder360",
+     "titulo": "Governo oficializa prorrogação de imposto sobre exportação de petróleo",
+     "url": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo/",
+     "publicado_em": "2026-12-24T07:46+00:00"
+    }
+   ]
+  }
+ ],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.038595922433982,
+     "ref": "2026-10",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.22606708330511885
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-26",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": 0.3600000000000003,
+     "ref": "2026-11",
+     "nivel": 4.82,
+     "antes": 4.46,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.053126004545759505
+    }
+   ],
+   "ruim": -0.7113597669769809,
+   "cenario_ruim": -2.000626350855672,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.43474147930363527,
+    "ref": "2026-10"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.6,
+    "ref": "2026-12-18",
+    "ano": 1.6949,
+    "ano_seguinte": 0.6
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.7983455441613225,
+    "ref": "2026-12-26",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5211,
+    "focus_data": "2026-12-18"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.040000000000000036,
+    "ref": "2026-12-23",
+    "nivel": 7.49,
+    "mediana": 7.45,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 9.622550439231592,
+    "ref": "2026-12-24",
+    "nivel": 5.6779
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.390000000000001,
+    "ref": "2026-10",
+    "nivel": 83.28
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": -2.7801166500194707,
+    "ref": "2026-11",
+    "nivel": 208.509068928
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.28,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 81.97,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.3100000000000023,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.28,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6779,
+       "dia": "2026-12-24",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.592927869675162,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.49,
+       "dia": "2026-12-23",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": -0.05999999999999961,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.49,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 79,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5211,
+       "dia": "2026-12-18",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9216999999999995,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5211,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 72,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-26",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.7983455441613225,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.94936,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 109.95302,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.43474147930364637,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3812.0,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 3775.0,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.9801324503311282,
+       "corte": 0.86025,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3812.0,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "emprego": {
+    "saldo": 0.25,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-01",
+     "ev-20261226-04"
+    ]
+   },
+   "juro": {
+    "saldo": -0.25,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-02"
+    ]
+   },
+   "contas": {
+    "saldo": 0.15,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-03",
+     "ev-20261226-07"
+    ]
+   },
+   "credito": {
+    "saldo": -0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-05",
+     "ev-20261226-06"
+    ]
+   },
+   "externo": {
+    "saldo": 0.3,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-08"
+    ]
+   },
+   "mercado": {
+    "saldo": 0.25,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-09"
+    ]
+   },
+   "atividade": {
+    "saldo": -0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261226-10"
+    ]
+   }
+  },
+  "saldo": -0.55,
+  "sentido": "igual",
+  "n": 10
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,0% em um ano (prévia do PIB, de agosto a outubro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,6% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,8% em um ano até novembro (IPCA). Um ano antes, a alta era de 4,5%: os preços sobem mais rápido.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,5% ao ano acima da inflação para pegar dinheiro até 2035 (23/12). É 0,0 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,68 em 24/12, 9,6% mais caro que no fim de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,3% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 2,8% mais baratos em 6 meses até novembro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-25T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "título com 81 caracteres: Governo oficializa por mais 60 dias o imposto de 12% sobre e",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Lula promete tarifa zero nos fins de semana e mais gastos so",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Lula fixa o salário mínimo em R$ 1.743 a partir de janeiro d",
+   "sigla que a leitora não conhece (BRB, DF): escreva o nome por extenso, se ele explica: Governadora do DF sanciona lei que cria estatal para assumir",
+   "palavra que o site trocou: cada pressão piorou, ficou igual ou melhorou: AGU e governador eleito de Minas fecham acordo de R$ 19 bi p",
+   "sigla que a leitora não conhece (AGU): escreva o nome por extenso, se ele explica: AGU e governador eleito de Minas fecham acordo de R$ 19 bi p",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Trump diz que vai sancionar lei que restringe exportação de ",
+   "sigla que a leitora não conhece (GMO): escreva o nome por extenso, se ele explica: GMO e Neuberger veem real mais dependente do juro alto em 20"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20261226-01",
+    "titulo": "Caged de outubro mostra desaceleração do emprego formal em 2026",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "emprego",
+    "origem": "dados",
+    "assunto": "Emprego",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Os dados do Caged de outubro mostram menos vagas abertas ao longo de 2026, e menos gente pedindo demissão. Com menos emprego, a renda das famílias cresce mais devagar e o consumo perde fôlego.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+      "publicado_em": "2026-12-25T23:00-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261226-02",
+    "titulo": "Governo renova por 30 dias o auxílio a importadores de diesel",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "politica",
+    "assunto": "Juro e inflação",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O governo federal publicou a renovação, que vale a partir de 27 de dezembro. O auxílio segura o preço do diesel importado, e o frete e os alimentos sofrem menos com o petróleo caro lá fora.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo renova auxílio a importadores de diesel por mais 30 dias",
+      "url": "https://www.poder360.com.br/poder-economia/governo-renova-auxilio-a-importadores-de-diesel-por-mais-30-dias/",
+      "publicado_em": "2026-12-25T03:17+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": null,
+    "titulo": "Governo oficializa por mais 60 dias o imposto de 12% sobre exportação de petróleo",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A resolução publicada no Diário Oficial confirma a decisão da Camex, e o governo segue arrecadando com a exportação de petróleo. A receita ajuda as contas e financia o subsídio aos combustíveis.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": "mesmo fato do evento ev-20261217-03",
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml",
+      "publicado_em": "2026-12-24T17:00+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+      "publicado_em": "2026-12-24T11:23-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "DOU oficializa prorrogação por mais 60 dias imposto de 12% de exportações de petróleo",
+      "url": "https://www.infomoney.com.br/mercados/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-de-exportacoes-de-petroleo/",
+      "publicado_em": "2026-12-24T11:43+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Governo oficializa prorrogação de imposto sobre exportação de petróleo",
+      "url": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo/",
+      "publicado_em": "2026-12-24T07:46+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261226-03",
+    "titulo": "Lula promete tarifa zero nos fins de semana e mais gastos sociais em 2027",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "No pronunciamento de Natal, o presidente prometeu tarifa zero no transporte público nos fins de semana e o Pé-de-Meia universitário em 2027, sem dizer como reduz a dívida. Mais gasto pressiona as contas do governo.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Folha",
+     "Gazeta do Povo",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-promete-tarifa-zero-no-transporte-publico-e-reducao-do-preco-dos-alimentos.ghtml",
+      "publicado_em": "2026-12-24T23:45+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Lula usa fala de Natal para reafirmar promessa de mais gastos sociais",
+      "url": "https://www.poder360.com.br/poder-governo/no-natal-lula-celebra-fim-da-6-x-1-das-bets-e-promete-tarifa-zero-em-2027/",
+      "publicado_em": "2026-12-25T00:07+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+      "publicado_em": "2026-12-24T20:37-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Leia e assista à íntegra do pronunciamento de Natal de Lula",
+      "url": "https://www.poder360.com.br/poder-governo/leia-e-assista-a-integra-do-pronunciamento-de-natal-de-lula/",
+      "publicado_em": "2026-12-24T23:51+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Lula reafirma promessa de ampliar gastos sociais em pronunciamento de Natal",
+      "url": "https://www.gazetadopovo.com.br/economia/lula-reafirma-promessa-de-ampliar-gastos-sociais-em-pronunciamento-de-natal/",
+      "publicado_em": "2026-12-25T19:30+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261226-04",
+    "titulo": "Lula fixa o salário mínimo em R$ 1.743 a partir de janeiro de 2027",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "emprego",
+    "origem": "politica",
+    "assunto": "Emprego",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O decreto reajusta o piso de salários e de benefícios do INSS, o que dá mais renda para consumo. O reajuste também aumenta os gastos do governo com benefícios.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
+      "publicado_em": "2026-12-24T08:56-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261226-05",
+    "titulo": "Perdão de dívidas previdenciárias de MEI começa em janeiro, para 4 milhões",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "O cancelamento dos débitos será automático e gratuito a partir de 1º de janeiro, para cerca de 4 milhões de microempreendedores. Com menos dívida, esses pequenos negócios ganham fôlego para vender e investir.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Agência Brasil",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Perdão de dívidas do MEI começa em janeiro; entenda as regras",
+      "url": "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/",
+      "publicado_em": "2026-12-26T01:23+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "publicado_em": "2026-12-25T17:05-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261226-06",
+    "titulo": "Governadora do DF sanciona lei que cria estatal para assumir obrigações do BRB",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A nova estatal assume cerca de R$ 24 bi em obrigações do banco, com empréstimo de até R$ 3 bi da Caixa. A saída reduz o risco de o problema do BRB se espalhar pelo sistema financeiro.",
+    "historia": "crise_do_brb",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/24/governadora-do-df-sanciona-lei-que-cria-de-estatal-para-assumir-obrigaes-do-brb.ghtml",
+      "publicado_em": "2026-12-24T23:59+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Câmara do Distrito Federal aprova criação de estatal para socorrer BRB",
+      "url": "https://www.poder360.com.br/poder-economia/camara-do-distrito-federal-aprova-criacao-de-estatal-para-socorrer-brb/",
+      "publicado_em": "2026-12-24T12:39+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Celina diz que BRB vai encolher R$ 20 bi após operação para salvar banco de rombo do Master",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/celina-diz-que-brb-vai-encolher-r-20-bi-apos-operacao-para-salvar-banco-de-rombo-do-master.shtml",
+      "publicado_em": "2026-12-24T12:18-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20261226-07",
+    "titulo": "AGU e governador eleito de Minas fecham acordo de R$ 19 bi para aliviar dívida",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "contas",
+    "origem": "politica",
+    "assunto": "Contas do governo",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O acordo usa créditos do Fundef e compensação previdenciária para abater parte dos R$ 189 bi que Minas deve à União. O estado ganha folga no caixa, e a União abre mão de receber parte da dívida.",
+    "historia": "contas_governo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Cleitinho e AGU anunciam acordo de R$ 19 bi para aliviar dívida de MG",
+      "url": "https://www.poder360.com.br/poder-brasil/cleitinho-e-agu-anunciam-acordo-de-r-19-bi-para-aliviar-divida-de-mg/",
+      "publicado_em": "2026-12-24T13:35+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20261226-08",
+    "titulo": "Trump diz que vai sancionar lei que restringe exportação de chips para a China",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A China ameaça responder com contramedidas, o que pode azedar a trégua comercial com os EUA, prorrogada até julho de 2027. Uma nova disputa entre as duas maiores economias pesa no comércio mundial e nas ações da China.",
+    "historia": "nova",
+    "tema_novo": "guerra-dos-chips",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 6,
+    "jornais": [
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Trump diz que sancionará projeto que restringe exportação de chips",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-sancionara-projeto-que-restringe-exportacao-de-chips/",
+      "publicado_em": "2026-12-25T08:14+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Trump diz que sancionará novas restrições à exportação de chips",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
+      "publicado_em": "2026-12-24T17:00-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "China fala em resposta firme se lei dos EUA sobre chips entrar em vigor",
+      "url": "https://www.poder360.com.br/poder-china/china-fala-em-resposta-firme-se-lei-dos-eua-sobre-chips-entrar-em-vigor/",
+      "publicado_em": "2026-12-24T16:03+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "China ameaça com “contramedidas” se EUA avançarem com lei de chips de IA; Taiwan vê impacto limitado",
+      "url": "https://www.gazetadopovo.com.br/economia/china-ameaca-com-contramedidas-se-eua-avancarem-com-lei-de-chips-de-ia-taiwan-ve-impacto-limitado/",
+      "publicado_em": "2026-12-24T09:30+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20261226-09",
+    "titulo": "GMO e Neuberger veem real mais dependente do juro alto em 2027",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Os dois veem a diferença entre o juro daqui e o dos EUA diminuir em 2027, e investidores ficam cautelosos depois do prejuízo de 2026. Com menos atrativo, o dólar pode subir e encarecer o que o país importa.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Real entra em 2027 mais dependente dos juros elevados, avalia GMO",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/real-entra-em-2027-mais-dependente-dos-juros-elevados-avalia-gmo.ghtml",
+      "publicado_em": "2026-12-24T13:01+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Neuberger: prejuízo em 2026 deixa investidor cauteloso com ‘carry trade’ do real",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/neuberger-prejuizo-em-2026-deixa-investidor-cauteloso-com-carry-trade-do-real.ghtml",
+      "publicado_em": "2026-12-25T11:02+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E11",
+    "ordem": 11,
+    "evento": "ev-20261226-10",
+    "titulo": "Gecex aplica antidumping integral sobre polietileno dos EUA e do Canadá até 2031",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "A taxa sobre a resina importada protege a produção da Braskem contra o produto de fora. A indústria nacional vende mais, mas o plástico fica mais caro para quem o usa.",
+    "historia": "nova",
+    "tema_novo": "defesa-comercial",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Braskem obtém antidumping integral sobre polietileno dos EUA e Canadá até 2031",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/24/braskem-obtm-antidumping-integral-sobre-polietileno-dos-eua-e-canad-at-2031.ghtml",
+      "publicado_em": "2026-12-24T12:17+00:00"
+     }
+    ]
+   }
+  ],
+  "datas": [],
+  "pressoes_mudaram": [
+   {
+    "id": "parcelas",
+    "nome": "Dívidas das famílias",
+    "antes": 1,
+    "agora": 0
+   }
+  ],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E1",
+     "E5"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   },
+   {
+    "id": "contas_governo",
+    "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "divida_reais",
+     "mercado",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E4",
+     "E8"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   },
+   {
+    "id": "crise_do_brb",
+    "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+    "pressao": "contas",
+    "pressoes": [
+     "contas",
+     "mercado",
+     "parcelas"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E7"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E6"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E2"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E10"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "guerra-dos-chips",
+    "titulo": "Trump diz que vai sancionar lei que restringe exportação de chips para a China",
+    "candidatos": [
+     "E9"
+    ],
+    "dias": 1
+   },
+   {
+    "tema": "defesa-comercial",
+    "titulo": "Gecex aplica antidumping integral sobre polietileno dos EUA e do Canadá até 2031",
+    "candidatos": [
+     "E11"
+    ],
+    "dias": 2
+   }
+  ],
+  "dados_novos": [
+   {
+    "pressao": "contas",
+    "medidas": [
+     "divida",
+     "primario"
+    ],
+    "ref": "2026-10",
+    "ref_antes": "2026-08"
+   },
+   {
+    "pressao": "emprego",
+    "medidas": [
+     "emprego"
+    ],
+    "ref": "2026-10",
+    "ref_antes": "2026-08"
+   },
+   {
+    "pressao": "parcelas",
+    "medidas": [
+     "parcelas"
+    ],
+    "ref": "2026-09",
+    "ref_antes": "2026-08"
+   },
+   {
+    "pressao": "ritmo",
+    "medidas": [
+     "ritmo"
+    ],
+    "ref": "2026-10",
+    "ref_antes": "2026-08"
+   }
+  ],
+  "novidades": [
+   {
+    "tipo": "dado",
+    "o_que": "o número de outubro de contas do governo",
+    "pressao": "contas",
+    "candidato": null,
+    "historia": "contas_governo"
+   },
+   {
+    "tipo": "dado",
+    "o_que": "o número de outubro de emprego",
+    "pressao": "emprego",
+    "candidato": "E1",
+    "historia": "ritmo_emprego"
+   },
+   {
+    "tipo": "dado",
+    "o_que": "o número de setembro de dívidas das famílias",
+    "pressao": "parcelas",
+    "candidato": null,
+    "historia": "credito_inadimplencia"
+   },
+   {
+    "tipo": "dado",
+    "o_que": "o número de outubro de ritmo da economia",
+    "pressao": "ritmo",
+    "candidato": null,
+    "historia": "ritmo_emprego"
+   }
+  ],
+  "escolha": {
+   "historia": "credito_inadimplencia",
+   "titulo": "Crédito caro e inadimplência recorde",
+   "pontos": 1.0,
+   "motivo": "uma pressão mudou de lado: a história é a da pressão que mudou",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": "ritmo_emprego",
+   "novidade": [
+    {
+     "tipo": "dado",
+     "o_que": "o número de setembro de dívidas das famílias",
+     "pressao": "parcelas",
+     "candidato": null,
+     "historia": "credito_inadimplencia"
+    }
+   ]
+  },
+  "final": "E6",
+  "mesma_historia": [],
+  "segunda_historia": [
+   "E1",
+   "E5"
+  ]
+ },
+ "post": {
+  "ok": false,
+  "tipo": "dia",
+  "formato": "historia",
+  "erro": "escrita: redação: claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
+  "pesquisa": {
+   "versao": 5,
+   "ok": false,
+   "em": "2026-12-26T04:01:43-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "1ec8bfc768c8d246ed92761fcfd2f01d8d5d66a2f05798d25cc65596f6922d7e",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 1,
+     "is_error": true,
+     "custo_usd": 1.1910286,
+     "turnos": 22,
+     "duracao_s": 269,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "455c484a-40f1-4cc8-b213-ccf1d9a96c9f",
+     "erro": "claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "ec92dae20bbf8f4b623c408fb1a3636bccd56854fc1f549a1ed2ef0061ce1614",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 1,
+     "is_error": true,
+     "custo_usd": 0.2465868,
+     "turnos": 8,
+     "duracao_s": 274,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "7c96ffe3-cb04-4502-9cb6-75984ac6da9a",
+     "erro": "claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+    }
+   ],
+   "offline": false,
+   "historia": "credito_inadimplencia",
+   "segunda": "ritmo_emprego",
+   "modo": "aprofundar",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "credito_inadimplencia",
+     "titulo": "Crédito caro e inadimplência recorde",
+     "pontos": 1.0,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "ritmo_emprego",
+     "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+     "pontos": 2.0,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "contas_governo",
+     "titulo": "Contas do governo: a meta, a PEC do ajuste e a dívida",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "crise_do_brb",
+     "titulo": "Crise do BRB: quem paga o resgate do banco de Brasília",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": false,
+    "erro": "claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+   },
+   "pesquisa": {},
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "53bfc2ab78689b340243f079d00500e953dd6b6742559a6726898d4cbdb77354",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 1,
+      "duracao_s": 19,
+      "erro": "codex devolveu erro ou nenhuma saída: Reconnecting... 2/5 (workspace routing discovery failed); Reconnecting... 3/5 (workspace routing discovery failed); Reconnecting... 4/5 (workspace routing discovery failed); Reconnecting... 5/5 (workspace routing discovery failed); Reconnecting... 1/5 (workspace routing discovery failed); Reconnecting... 2/5 (workspace routing discovery failed); Reconnecting.."
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "53bfc2ab78689b340243f079d00500e953dd6b6742559a6726898d4cbdb77354",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 1,
+      "duracao_s": 19,
+      "erro": "codex devolveu erro ou nenhuma saída: Reconnecting... 2/5 (workspace routing discovery failed); Reconnecting... 3/5 (workspace routing discovery failed); Reconnecting... 4/5 (workspace routing discovery failed); Reconnecting... 5/5 (workspace routing discovery failed); Reconnecting... 1/5 (workspace routing discovery failed); Reconnecting... 2/5 (workspace routing discovery failed); Reconnecting.."
+     },
+     {
+      "etapa": "redator",
+      "motor": "claude",
+      "modelo_pedido": "opus",
+      "prompt_sha256": "53bfc2ab78689b340243f079d00500e953dd6b6742559a6726898d4cbdb77354",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 1,
+      "is_error": true,
+      "custo_usd": 0,
+      "turnos": 1,
+      "duracao_s": 174,
+      "modelos": [],
+      "permission_denials": [],
+      "session_id": "3e8d40f4-0ecf-4b15-ae8e-6c71c9ccbea3",
+      "erro": "claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+     }
+    ],
+    "versoes": [],
+    "objecoes": [],
+    "correcoes": 0,
+    "provedor": "claude",
+    "trocas": [
+     {
+      "de": "openai",
+      "para": "claude",
+      "motivo": "acesso",
+      "papel": "redator",
+      "erro": "codex devolveu erro ou nenhuma saída: Reconnecting... 2/5 (workspace routing discovery failed); Reconnecting... 3/5 (workspace routing discovery failed); Reconnecting... 4/5 (workspace routing discovery failed); Reconnecting... 5/5 (workspace routing discovery failed); Reconnecting... 1/5 (workspace",
+      "em": "04:06:55"
+     }
+    ],
+    "estado": "falhou",
+    "erro": "redação: claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+   },
+   "caderno": [],
+   "erro": "escrita: redação: claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
+   "duracao_s": 486
+  },
+  "meta": [
+   {
+    "etapa": "pesquisa",
+    "motor": "claude",
+    "modelo_pedido": "sonnet",
+    "prompt_sha256": "1ec8bfc768c8d246ed92761fcfd2f01d8d5d66a2f05798d25cc65596f6922d7e",
+    "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+    "returncode": 1,
+    "is_error": true,
+    "custo_usd": 1.1910286,
+    "turnos": 22,
+    "duracao_s": 269,
+    "modelos": [
+     "claude-sonnet-5-5",
+     "claude-haiku-5-5"
+    ],
+    "permission_denials": [],
+    "session_id": "455c484a-40f1-4cc8-b213-ccf1d9a96c9f",
+    "erro": "claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+   },
+   {
+    "etapa": "apanhado",
+    "motor": "claude",
+    "modelo_pedido": "sonnet",
+    "prompt_sha256": "ec92dae20bbf8f4b623c408fb1a3636bccd56854fc1f549a1ed2ef0061ce1614",
+    "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+    "returncode": 1,
+    "is_error": true,
+    "custo_usd": 0.2465868,
+    "turnos": 8,
+    "duracao_s": 274,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ],
+    "permission_denials": [],
+    "session_id": "7c96ffe3-cb04-4502-9cb6-75984ac6da9a",
+    "erro": "claude devolveu erro ou nenhuma saída estruturada: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)"
+   }
+  ]
+ }
+}
