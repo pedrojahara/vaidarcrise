@@ -1,0 +1,4589 @@
+{
+ "id": "2026-12-28T0400",
+ "gerado_em": "2026-12-28T04:00:04-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2026-12-28T04:00:48-03:00",
+  "erros_coleta": [
+   "IBGE PIB: falha ao buscar https://servicodados.ibge.gov.br/api/v3/agregados/5932/periodos/202301|202302|202303|202304|202401|202402|202403|202404|202501|202502|202503|202504|202601|202602|202603|202604/variaveis/6564?localidades=N1[all]&classificacao=11255[90707]: HTTPSConnectionPool(host='servicodados.ibge.gov.br', port=443): Read timed out. (read timeout=40)"
+  ],
+  "pib": [],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 1.6949,
+     "numeroRespondentes": 125
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 0.6,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 1.97,
+     "numeroRespondentes": 81
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 80
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 5.2028,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 5.3765,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 4.0728,
+     "numeroRespondentes": 133
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 123
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 3.95,
+     "numeroRespondentes": 118
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 12.75,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 134
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 115
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 113
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2031",
+     "Mediana": 10.0,
+     "numeroRespondentes": 55
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2026",
+     "Mediana": 5.68,
+     "numeroRespondentes": 121
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2027",
+     "Mediana": 5.55,
+     "numeroRespondentes": 122
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2028",
+     "Mediana": 5.6,
+     "numeroRespondentes": 96
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2029",
+     "Mediana": 5.61,
+     "numeroRespondentes": 91
+    },
+    {
+     "Data": "2026-12-18",
+     "DataReferencia": "2030",
+     "Mediana": 5.6971,
+     "numeroRespondentes": 89
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-18",
+    "Mediana": 5.5211,
+    "numeroRespondentes": 140
+   }
+  },
+  "noticias": {
+   "coletado_em": "2026-12-28T07:00:04+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Poder360": 18,
+    "g1": 3,
+    "Valor": 24,
+    "Gazeta do Povo": 5,
+    "InfoMoney": 16,
+    "Folha": 13,
+    "Estadão": 2,
+    "Agência Brasil": 2
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 2
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 23
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 9
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 47
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 5
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 10
+    },
+    "GDELT": {
+     "erro": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%28recess%C3%A3o+OR+%22PIB%22+OR+Selic+OR+%22arcabou%C3%A7o+fiscal%22+OR+%22d%C3%ADvida"
+    }
+   },
+   "n_itens": 83
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-27"
+  ],
+  "no_acervo": 83,
+  "na_cesta": 83,
+  "coletas_24h": 24
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "70e61f66a7fb467169b4f110da04b751434b055474f175f053324f30a8f9c08c",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.1960944,
+   "turnos": 3,
+   "duracao_s": 41,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "a95c88b5-291f-45c7-b88f-e80d48462b73"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n003",
+      "n015",
+      "n018",
+      "n019",
+      "n027",
+      "n008"
+     ],
+     "outras_ids": [
+      "n001"
+     ],
+     "titulo_evento": "Trump deixa virar lei a restrição de chips à China, sem assinar",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "guerra-dos-chips",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261226-08",
+     "porque": "A lei dos EUA entra em vigor sem a assinatura de Trump, e a China prometeu contramedidas. Um novo atrito entre as duas maiores economias pode encarecer o comércio e enfraquecer o crescimento mundial, o que chega ao Brasil."
+    },
+    {
+     "noticia_ids": [
+      "n022",
+      "n002",
+      "n014"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Trump chama o banco central dos EUA de maior inimigo do país",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": true,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Trump cobra do banco central americano juros menores, e a pressão sobre o órgão aumenta a incerteza nos mercados lá fora. Isso pesa no dólar e na entrada de capital aqui."
+    },
+    {
+     "noticia_ids": [
+      "n005"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Regra do Mover pode encarecer carros importados em até 45%, diz associação",
+     "estagio": "em_votacao",
+     "chance_aprovacao": 0.6,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "preco_regulacao",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "nova",
+     "tema_novo": "regra-mover-importados",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A associação do setor calcula que a regra proposta pelo governo eleve o preço dos importados em até 45% em 2027. Carro mais caro tende a reduzir as vendas do setor, ainda que proteja a produção nacional."
+    },
+    {
+     "noticia_ids": [
+      "n021"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "EUA propuseram negociação direta ao Irã, diz funcionário iraniano",
+     "estagio": "rumor",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "fora",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Uma saída negociada entre EUA e Irã reduziria o risco de novos ataques e de alta do petróleo, que encarece combustíveis e frete no Brasil. A informação vem de uma fonte iraniana."
+    },
+    {
+     "noticia_ids": [
+      "n069",
+      "n063"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Pimco e BNP Paribas pedem mais que anúncios nas contas do Brasil",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Pimco vê a equipe econômica nova como crível, mas quer reformas além dos anúncios. O BNP Paribas deixa o Brasil fora das preferências para 2027 por causa das contas. Sem entrega, o juro longo segue alto."
+    },
+    {
+     "noticia_ids": [
+      "n062"
+     ],
+     "outras_ids": [
+      "n064"
+     ],
+     "titulo_evento": "Abrasel prevê comida mais cara em 2027 com fim da 6x1, reforma e juros",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fim_da_escala_6x1",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A associação de bares e restaurantes espera custo maior com a escala 5x2, a reforma tributária e o juro alto, repassado ao cardápio. Com preços mais altos, o consumo fora de casa tende a perder ritmo."
+    },
+    {
+     "noticia_ids": [
+      "n024"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Custo de seguro contra calote de empresas de IA bate recorde",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Morgan Stanley estima dívida de empresas de IA de US$ 940 bilhões em 2027, e o seguro contra calote está no maior valor. Se a queda das ações de tecnologia se espalhar, o dólar e a Bolsa daqui sentem."
+    },
+    {
+     "noticia_ids": [
+      "n011"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "LCI e LCA emitidas a partir de janeiro perdem a isenção do imposto de renda",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": "ev-20261221-03",
+     "porque": "Os títulos novos passam a pagar imposto de renda, e isso reduz o interesse por eles. Os bancos têm menos dinheiro barato para financiar imóveis e o campo, e o crédito fica mais caro."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20261228-01",
+  "ev-20261228-02",
+  "ev-20261228-03",
+  "ev-20261228-04",
+  "ev-20261228-05",
+  "ev-20261228-06"
+ ],
+ "eventos_descartados": [
+  {
+   "noticia_ids": [
+    "n003",
+    "n015",
+    "n018",
+    "n019",
+    "n027",
+    "n008"
+   ],
+   "outras_ids": [
+    "n001"
+   ],
+   "titulo_evento": "Trump deixa virar lei a restrição de chips à China, sem assinar",
+   "estagio": "decidido",
+   "chance_aprovacao": null,
+   "origem": "mundo",
+   "decisor": "fora",
+   "instrumento": "nenhum",
+   "objetivo": "",
+   "fator": "externo",
+   "direcao": 1,
+   "magnitude": 1,
+   "historia": "nova",
+   "tema_novo": "guerra-dos-chips",
+   "marco": false,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": false,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261226-08",
+   "porque": "A lei dos EUA entra em vigor sem a assinatura de Trump, e a China prometeu contramedidas. Um novo atrito entre as duas maiores economias pode encarecer o comércio e enfraquecer o crescimento mundial, o que chega ao Brasil.",
+   "motivo": "mesmo fato do evento ev-20261226-08",
+   "fontes": [
+    {
+     "veiculo": "Poder360",
+     "titulo": "Trump deixará virarem lei restrições à exportação de chips à China",
+     "url": "https://www.poder360.com.br/poder-internacional/trump-deixara-restricoes-a-exportacao-de-chips-a-china-virarem-lei/",
+     "publicado_em": "2026-12-28T00:12+00:00"
+    },
+    {
+     "veiculo": "Valor",
+     "titulo": "Trump sinaliza que permitirá reforço de controle de exportações de chips de IA, mas afirma que não assinará lei",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/27/nao-vou-assinar-diz-trump-sobre-projeto-de-lei-que-reforca-controle-de-exportacao-de-chips-de-ia.ghtml",
+     "publicado_em": "2026-12-27T22:13+00:00"
+    },
+    {
+     "veiculo": "Gazeta do Povo",
+     "titulo": "Trump desiste de sancionar lei que restringe exportação de chips avançados",
+     "url": "https://www.gazetadopovo.com.br/economia/trump-desiste-de-sancionar-lei-que-restringe-exportacao-de-chips-avancados/",
+     "publicado_em": "2026-12-27T22:00+00:00"
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+     "publicado_em": "2026-12-27T21:56+00:00"
+    },
+    {
+     "veiculo": "Folha",
+     "titulo": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-permitira-que-projeto-de-lei-sobre-controle-de-exportacoes-se-torne-lei-sem-sua-assinatura.shtml",
+     "publicado_em": "2026-12-27T19:29-03:00"
+    },
+    {
+     "veiculo": "InfoMoney",
+     "titulo": "Trump não assina lei de controle de chips para preservar relação com China",
+     "url": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/",
+     "publicado_em": "2026-12-27T23:03+00:00"
+    }
+   ]
+  },
+  {
+   "noticia_ids": [
+    "n011"
+   ],
+   "outras_ids": [],
+   "titulo_evento": "LCI e LCA emitidas a partir de janeiro perdem a isenção do imposto de renda",
+   "estagio": "decidido",
+   "chance_aprovacao": null,
+   "origem": "politica",
+   "decisor": "governo_federal",
+   "instrumento": "imposto",
+   "objetivo": "",
+   "fator": "credito",
+   "direcao": 1,
+   "magnitude": 1,
+   "historia": "credito_inadimplencia",
+   "tema_novo": "",
+   "marco": true,
+   "previsao_virou": false,
+   "sem_medida": false,
+   "ja_no_preco": true,
+   "ja_nos_indicadores": false,
+   "duplicata_de": "ev-20261221-03",
+   "porque": "Os títulos novos passam a pagar imposto de renda, e isso reduz o interesse por eles. Os bancos têm menos dinheiro barato para financiar imóveis e o campo, e o crédito fica mais caro.",
+   "motivo": "mesmo fato do evento ev-20261221-03",
+   "fontes": [
+    {
+     "veiculo": "Folha",
+     "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lcis-e-lcas-emitidas-ou-adquiridas-neste-ano-garantem-isencao-do-imposto-de-renda-entenda.shtml",
+     "publicado_em": "2026-12-27T23:00-03:00"
+    }
+   ]
+  }
+ ],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.7328366710913756,
+     "ref": "2T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.15038932228003635
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.038595922433982,
+     "ref": "2026-10",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.22606708330511885
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2026-12-28",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": 0.3600000000000003,
+     "ref": "2026-11",
+     "nivel": 4.82,
+     "antes": 4.46,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.053126004545759505
+    }
+   ],
+   "ruim": -0.6913714270990758,
+   "cenario_ruim": -1.9810359451392534,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "2T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.43474147930363527,
+    "ref": "2026-10"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.6,
+    "ref": "2026-12-18",
+    "ano": 1.6949,
+    "ano_seguinte": 0.6
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.7983455441613225,
+    "ref": "2026-12-28",
+    "selic": 13.75,
+    "inflacao_esperada": 5.5211,
+    "focus_data": "2026-12-18"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.8533333333333317,
+    "ref": "2026-09",
+    "nivel": 29.02
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.040000000000000036,
+    "ref": "2026-12-23",
+    "nivel": 7.49,
+    "mediana": 7.45,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 9.622550439231592,
+    "ref": "2026-12-24",
+    "nivel": 5.6779
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.390000000000001,
+    "ref": "2026-10",
+    "nivel": 83.28
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.033333333333333215,
+    "ref": "2026-10",
+    "nivel": 5.1
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": -2.7801166500194707,
+    "ref": "2026-11",
+    "nivel": 208.509068928
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.28,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 81.97,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 1.3100000000000023,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.4,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 0.67,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.27,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.28,
+      "ref": "2026-10",
+      "desde": "2006",
+      "meses": 239,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 29.02,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 28.68,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.33999999999999986,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 29.02,
+      "ref": "2026-09",
+      "desde": "2005",
+      "meses": 259,
+      "pior_que_pct": 100,
+      "recorde_ruim": true,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6779,
+       "dia": "2026-12-24",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.592927869675162,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.49,
+       "dia": "2026-12-23",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": -0.05999999999999961,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.49,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 79,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.5211,
+       "dia": "2026-12-18",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.9216999999999995,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.5211,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 72,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2026-12-28",
+       "ref": "2026-12",
+       "antes": 13.75,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.7983455441613225,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.94936,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 109.95302,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.43474147930364637,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.1,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 5.3,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.20000000000000018,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.1,
+      "ref": "2026-10",
+      "desde": "2012",
+      "meses": 176,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3790.0,
+       "dia": "2026-09-01",
+       "ref": "2026-09",
+       "antes": 3753.0,
+       "dia_antes": "2026-06-01",
+       "ref_antes": "2026-06",
+       "mudanca": 0.9858779642952342,
+       "corte": 0.8882999999999999,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3790.0,
+      "ref": "2026-09",
+      "desde": "2012",
+      "meses": 175,
+      "pior_que_pct": 1,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2026-12",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "externo": {
+    "saldo": 0.6,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261228-06",
+     "ev-20261228-01",
+     "ev-20261228-03"
+    ]
+   },
+   "atividade": {
+    "saldo": 0.3,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261228-02"
+    ]
+   },
+   "mercado": {
+    "saldo": 0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261228-04"
+    ]
+   },
+   "juro": {
+    "saldo": 0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20261228-05"
+    ]
+   }
+  },
+  "saldo": 1.9,
+  "sentido": "igual",
+  "n": 6
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,0% em um ano (prévia do PIB, de agosto a outubro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,6% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,8% em um ano até novembro (IPCA). Um ano antes, a alta era de 4,5%: os preços sobem mais rápido.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "29% da renda das famílias vai para parcelas e juros (setembro), o maior desde o início da série, em 2005. Um ano antes, eram 27,8%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,5% ao ano acima da inflação para pegar dinheiro até 2035 (23/12). É 0,0 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,68 em 24/12, 9,6% mais caro que no fim de setembro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,3% do PIB (outubro). Subiu 5,4 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até outubro, sem contar juros. Um ano antes, eram 0,3%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,1% no trimestre até outubro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está igual ao menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 2,8% mais baratos em 6 meses até novembro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-27T0400",
+ "revisao_texto": {
+  "classificacao": [
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Trump deixa virar lei a restrição de chips à China, sem assi",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Trump chama o banco central dos EUA de maior inimigo do país",
+   "palavra que o site trocou: diga o juro de 10 anos (o que o governo paga, acima da inflação, para pegar dinheiro emprestado por uns 10 anos) e, para a pressão, Desconfiança de quem investe: Pimco e BNP Paribas pedem mais que anúncios nas contas do Br",
+   "sigla que a leitora não conhece (BNP): escreva o nome por extenso, se ele explica: Pimco e BNP Paribas pedem mais que anúncios nas contas do Br",
+   "sigla que a leitora não conhece (IA): escreva o nome por extenso, se ele explica: Custo de seguro contra calote de empresas de IA bate recorde",
+   "sigla que a leitora não conhece (LCA, LCI): escreva o nome por extenso, se ele explica: LCI e LCA emitidas a partir de janeiro perdem a isenção do i"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "2026-12-27:E1",
+    "ordem": 1,
+    "evento": null,
+    "titulo": "Perdão de dívidas previdenciárias de MEI começa em 1º de janeiro",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "A Procuradoria-Geral da Fazenda Nacional informa que o cancelamento zera débitos de cerca de 4 milhões de MEIs, o que alivia o caixa dessas pequenas empresas.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "InfoMoney"
+    ],
+    "descartado": "mesmo fato do evento ev-20261226-05",
+    "fontes": [
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Perdão de dívidas do MEI: veja quais débitos serão zerados em 2027",
+      "url": "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/",
+      "publicado_em": "2026-12-26T18:20+00:00"
+     }
+    ],
+    "dia": "2026-12-26",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-27:E2",
+    "ordem": 2,
+    "evento": "ev-20261227-01",
+    "titulo": "Onda de calor acima de 40°C no Natal pode elevar a conta de luz e gerar perdas",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "natureza",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O calor extremo aumenta o consumo de energia e reduz as horas trabalhadas ao ar livre, e isso pesa sobre a produção e os custos das empresas no início do verão.",
+    "historia": "nova",
+    "tema_novo": "onda-de-calor",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Folha",
+     "Gazeta do Povo",
+     "Poder360",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Onda de calor extremo no Natal pode elevar conta de luz e gerar perdas à economia",
+      "url": "https://www.gazetadopovo.com.br/economia/onda-calor-extremo-natal-conta-de-luz-perdas-a-economia/",
+      "publicado_em": "2026-12-26T20:06+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia brasileira",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia-brasileira.shtml",
+      "publicado_em": "2026-12-26T10:09-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
+      "publicado_em": "2026-12-26T07:00+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Passagem de frente fria aumenta risco de tempestades no RS",
+      "url": "https://www.poder360.com.br/poder-brasil/passagem-de-frente-fria-aumenta-risco-de-tempestades-no-rs/",
+      "publicado_em": "2026-12-26T10:54+00:00"
+     }
+    ],
+    "dia": "2026-12-26",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-27:E3",
+    "ordem": 3,
+    "evento": "ev-20261227-02",
+    "titulo": "Bancos de Wall Street esperam petróleo mais barato em 2027",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Bancos de Wall Street, segundo o Financial Times, preveem que o fim do conflito no Oriente Médio traga mais petróleo ao mercado, o que baixaria combustíveis e custos de transporte aqui.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/ft-preos-do-petrleo-devem-cair-em-2027-com-retomada-de-exportaes-do-oriente-mdio.ghtml",
+      "publicado_em": "2026-12-26T11:59+00:00"
+     }
+    ],
+    "dia": "2026-12-26",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-27:E4",
+    "ordem": 4,
+    "evento": "ev-20261227-03",
+    "titulo": "Morgan Stanley aposta no real em 2027, mas alerta para a fragilidade das contas",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O Morgan Stanley vê o real barato depois da alta do dólar no segundo semestre e espera valorização em 2027, mas avisa que o risco das contas do governo segue como ponto fraco.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+      "publicado_em": "2026-12-26T13:03+00:00"
+     }
+    ],
+    "dia": "2026-12-26",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-27:E5",
+    "ordem": 5,
+    "evento": "ev-20261227-04",
+    "titulo": "Crédito imobiliário segue caro e compra de imóvel exige mais planejamento em 2027",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "dados",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Com juros altos, famílias endividadas e estoque recorde de imóveis, as vendas na classe média ficam fracas, e a construção e o setor de materiais sentem menos demanda.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "InfoMoney"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml",
+      "publicado_em": "2026-12-26T23:00-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+      "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/",
+      "publicado_em": "2026-12-26T08:00+00:00"
+     }
+    ],
+    "dia": "2026-12-26",
+    "herdado": true
+   },
+   {
+    "id": "2026-12-27:E6",
+    "ordem": 6,
+    "evento": "ev-20261227-05",
+    "titulo": "S&P rebaixa a nota de crédito da Nvidia",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O corte da nota da Nvidia pela S&P acende um alerta nas ações de tecnologia dos EUA, e uma queda forte lá fora poderia chegar à Bolsa e ao dólar aqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Os recados da S&P ao rebaixar o rating da Nvidia",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/os-recados-da-sandp-ao-rebaixar-o-rating-da-nvidia.ghtml",
+      "publicado_em": "2026-12-26T11:03+00:00"
+     }
+    ],
+    "dia": "2026-12-26",
+    "herdado": true
+   },
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": null,
+    "titulo": "Trump deixa virar lei a restrição de chips à China, sem assinar",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A lei dos EUA entra em vigor sem a assinatura de Trump, e a China prometeu contramedidas. Um novo atrito entre as duas maiores economias pode encarecer o comércio e enfraquecer o crescimento mundial, o que chega ao Brasil.",
+    "historia": "nova",
+    "tema_novo": "guerra-dos-chips",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Folha",
+     "Gazeta do Povo",
+     "InfoMoney",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": "mesmo fato do evento ev-20261226-08",
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Trump deixará virarem lei restrições à exportação de chips à China",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-deixara-restricoes-a-exportacao-de-chips-a-china-virarem-lei/",
+      "publicado_em": "2026-12-28T00:12+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Trump sinaliza que permitirá reforço de controle de exportações de chips de IA, mas afirma que não assinará lei",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/27/nao-vou-assinar-diz-trump-sobre-projeto-de-lei-que-reforca-controle-de-exportacao-de-chips-de-ia.ghtml",
+      "publicado_em": "2026-12-27T22:13+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Trump desiste de sancionar lei que restringe exportação de chips avançados",
+      "url": "https://www.gazetadopovo.com.br/economia/trump-desiste-de-sancionar-lei-que-restringe-exportacao-de-chips-avancados/",
+      "publicado_em": "2026-12-27T22:00+00:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+      "publicado_em": "2026-12-27T21:56+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-permitira-que-projeto-de-lei-sobre-controle-de-exportacoes-se-torne-lei-sem-sua-assinatura.shtml",
+      "publicado_em": "2026-12-27T19:29-03:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Trump não assina lei de controle de chips para preservar relação com China",
+      "url": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/",
+      "publicado_em": "2026-12-27T23:03+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20261228-01",
+    "titulo": "Trump chama o banco central dos EUA de maior inimigo do país",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "Trump cobra do banco central americano juros menores, e a pressão sobre o órgão aumenta a incerteza nos mercados lá fora. Isso pesa no dólar e na entrada de capital aqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": true,
+    "n_manchetes": 3,
+    "jornais": [
+     "Folha",
+     "InfoMoney",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "Trump chama o Fed de 'maior' inimigo dos EUA, à frente da China ou da Rússia",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+      "publicado_em": "2026-12-27T20:53-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+      "publicado_em": "2026-12-28T00:17+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia",
+      "url": "https://www.infomoney.com.br/mundo/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/",
+      "publicado_em": "2026-12-27T22:59+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20261228-02",
+    "titulo": "Regra do Mover pode encarecer carros importados em até 45%, diz associação",
+    "estagio": "em_votacao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "politica",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A associação do setor calcula que a regra proposta pelo governo eleve o preço dos importados em até 45% em 2027. Carro mais caro tende a reduzir as vendas do setor, ainda que proteja a produção nacional.",
+    "historia": "nova",
+    "tema_novo": "regra-mover-importados",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Gazeta do Povo"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Regra do governo Lula pode encarecer carros importados em até 45%, diz associação",
+      "url": "https://www.gazetadopovo.com.br/automoveis/carros-importados-regra-governo-lula-pode-encarecer-abeifa/",
+      "publicado_em": "2026-12-28T00:01+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20261228-03",
+    "titulo": "EUA propuseram negociação direta ao Irã, diz funcionário iraniano",
+    "estagio": "rumor",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Uma saída negociada entre EUA e Irã reduziria o risco de novos ataques e de alta do petróleo, que encarece combustíveis e frete no Brasil. A informação vem de uma fonte iraniana.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "EUA pediram ao Irã negociações diretas, afirma alto funcionário iraniano",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/27/eua-pediram-ao-ir-negociaes-diretas-afirma-alto-funcionrio-iraniano.ghtml",
+      "publicado_em": "2026-12-27T21:26+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20261228-04",
+    "titulo": "Pimco e BNP Paribas pedem mais que anúncios nas contas do Brasil",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A Pimco vê a equipe econômica nova como crível, mas quer reformas além dos anúncios. O BNP Paribas deixa o Brasil fora das preferências para 2027 por causa das contas. Sem entrega, o juro longo segue alto.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Pimco: Brasil precisa ‘ir além dos anúncios’ no campo fiscal",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/pimco-brasil-precisa-ir-alem-dos-anuncios-no-campo-fiscal-1.ghtml",
+      "publicado_em": "2026-12-27T11:34+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "‘Encruzilhada fiscal’ afasta Brasil das apostas preferidas do BNP Paribas",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/encruzilhada-fiscal-afasta-brasil-das-apostas-preferidas-do-bnp-paribas.ghtml",
+      "publicado_em": "2026-12-27T13:04+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20261228-05",
+    "titulo": "Abrasel prevê comida mais cara em 2027 com fim da 6x1, reforma e juros",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "dados",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "A associação de bares e restaurantes espera custo maior com a escala 5x2, a reforma tributária e o juro alto, repassado ao cardápio. Com preços mais altos, o consumo fora de casa tende a perder ritmo.",
+    "historia": "fim_da_escala_6x1",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Presidente da Abrasel diz que “comer vai ficar mais caro” em 2027",
+      "url": "https://www.poder360.com.br/poder-economia/presidente-da-abrasel-diz-que-comer-vai-ficar-mais-caro-em-2027/",
+      "publicado_em": "2026-12-27T13:31+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20261228-06",
+    "titulo": "Custo de seguro contra calote de empresas de IA bate recorde",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O Morgan Stanley estima dívida de empresas de IA de US$ 940 bilhões em 2027, e o seguro contra calote está no maior valor. Se a queda das ações de tecnologia se espalhar, o dólar e a Bolsa daqui sentem.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Custo de proteção contra calote de empresas de IA bate recorde",
+      "url": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
+      "publicado_em": "2026-12-27T20:04+00:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": null,
+    "titulo": "LCI e LCA emitidas a partir de janeiro perdem a isenção do imposto de renda",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "Os títulos novos passam a pagar imposto de renda, e isso reduz o interesse por eles. Os bancos têm menos dinheiro barato para financiar imóveis e o campo, e o crédito fica mais caro.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Folha"
+    ],
+    "descartado": "mesmo fato do evento ev-20261221-03",
+    "fontes": [
+     {
+      "veiculo": "Folha",
+      "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lcis-e-lcas-emitidas-ou-adquiridas-neste-ano-garantem-isencao-do-imposto-de-renda-entenda.shtml",
+      "publicado_em": "2026-12-27T23:00-03:00"
+     }
+    ],
+    "dia": "2026-12-27"
+   }
+  ],
+  "desde": "2026-12-26",
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 2.25,
+    "candidatos": [
+     "2026-12-27:E6",
+     "E7",
+     "E2"
+    ],
+    "jornais": 5,
+    "fato_grande": false,
+    "herdados": 1.0
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E5",
+     "2026-12-27:E4"
+    ],
+    "jornais": 1,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 0.75,
+    "candidatos": [
+     "2026-12-27:E3",
+     "E4"
+    ],
+    "jornais": 1,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "2026-12-27:E5"
+    ],
+    "jornais": 2,
+    "fato_grande": false,
+    "herdados": 0.5
+   },
+   {
+    "id": "fim_da_escala_6x1",
+    "titulo": "Fim da escala 6x1: o STF, a transição e o custo das empresas",
+    "pressao": "emprego",
+    "pressoes": [
+     "emprego",
+     "inflacao",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E6"
+    ],
+    "jornais": 1,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [
+   {
+    "tema": "onda-de-calor",
+    "titulo": "Onda de calor acima de 40°C no Natal pode elevar a conta de luz e gerar perdas",
+    "candidatos": [
+     "2026-12-27:E2"
+    ],
+    "dias": 2
+   },
+   {
+    "tema": "regra-mover-importados",
+    "titulo": "Regra do Mover pode encarecer carros importados em até 45%, diz associação",
+    "candidatos": [
+     "E3"
+    ],
+    "dias": 1
+   }
+  ],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "fed_juros_eua",
+   "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+   "pontos": 2.25,
+   "motivo": "a história que mais andou",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": null,
+   "novidade": []
+  },
+  "final": "2026-12-27:E6",
+  "mesma_historia": [
+   "E7",
+   "E2"
+  ],
+  "segunda_historia": []
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "S&P reduz nota de crédito da Nvidia [c3]",
+  "paragrafos": [
+   "A S&P reduziu a nota da Nvidia, e o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026. O Copom já havia apontado esses riscos. O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança. O recorde do seguro foi relatado ontem, quando Trump também cobrou juros menores do Fed, sem anunciar medida. Ele chamou o banco central americano de “o maior e mais perigoso inimigo do nosso país”.",
+   "O Fed decide os juros dos EUA e os elevou a 4% a 4,25% em 9 de dezembro para conter a inflação. Se o receio sobre empresas de IA endividadas provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA. Juros americanos maiores também podem encarecer o dólar. Uma alta persistente pressiona os preços e dificulta cortar a Selic com a inflação esperada acima do teto da meta. O dólar de R$ 5,68 em 24 de dezembro antecede essas notícias, cujo efeito aqui ainda não foi medido.",
+   "O Morgan Stanley, em avaliação publicada no sábado, espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas. Ontem, o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros. Thiago Carlos, gestor da Pimco, cobrou ontem “ir além dos anúncios e entregar reformas fiscais estruturais”."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "A S&P reduziu a nota da Nvidia, e o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026. O Copom já havia apontado esses riscos. O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança. O recorde do seguro foi relatado ontem, quando Trump também cobrou juros menores do Fed, sem anunciar medida. Ele chamou o banco central americano de “o maior e mais perigoso inimigo do nosso país”.",
+     "O Fed decide os juros dos EUA e os elevou a 4% a 4,25% em 9 de dezembro para conter a inflação. Se o receio sobre empresas de IA endividadas provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA. Juros americanos maiores também podem encarecer o dólar. Uma alta persistente pressiona os preços e dificulta cortar a Selic com a inflação esperada acima do teto da meta. O dólar de R$ 5,68 em 24 de dezembro antecede essas notícias, cujo efeito aqui ainda não foi medido.",
+     "O Morgan Stanley, em avaliação publicada no sábado, espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas. Ontem, o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros. Thiago Carlos, gestor da Pimco, cobrou ontem “ir além dos anúncios e entregar reformas fiscais estruturais”."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2026-12-28T04:08:37-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "59dd4fb7603c3c350b58ad4272d50b659b818879a0e71727dbaca7829455ec53",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 1.4078555000000004,
+     "turnos": 20,
+     "duracao_s": 110,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "026bee68-0916-4ccc-96e6-7b9a32dbf751"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "aed6de05c14aa0673bb97d4cf2d1b7406823c93f7101e2cb9399d0a036d58ec6",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.4100996,
+     "turnos": 11,
+     "duracao_s": 47,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "e36ef386-88a0-4d8e-bcbf-f729c1c012b8"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "f881de4eef4940aac410502c78c147837c02d7acd71946c72621a099494adbcd",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.1572366,
+     "turnos": 7,
+     "duracao_s": 26,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "279e159e-c577-46e2-aa47-6224ed9c6ee3"
+    }
+   ],
+   "offline": false,
+   "historia": "fed_juros_eua",
+   "segunda": null,
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "fed_juros_eua",
+     "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+     "pontos": 2.25,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "desconfianca_eleicao",
+     "titulo": "Desconfiança de quem investe depois da eleição",
+     "pontos": 1.0,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 2,
+      "o_que_mudou": "Três previsões de bancos, todas publicadas pelo Valor, sem decisão nem dado novo. A Pimco, pelo gestor Thiago Carlos, vê a equipe econômica como \"crível\" e as primeiras medidas fiscais como \"encorajadoras\", mas diz que o Brasil precisa ir além dos anúncios e entregar reformas estruturais. O BNP Paribas, segundo o Valor, projeta real pior que o dos pares emergentes e pouco espaço para corte de juros. O Morgan Stanley, pela estrategista Ioana Zamfir, vê o real barato e projeta dólar a R$ 5,25 na mínima de 2027, mas avisa que o risco fiscal pode levar o dólar de novo acima de R$ 6. Estágio: previsão. As páginas do Valor têm acesso restrito, e só o começo do texto abriu.",
+      "pressao": "Desconfiança de quem investe; Juro",
+      "efeito": "Mexe na desconfiança de quem investe, pelo dólar e pelo juro de 10 anos, e não muda a medida. O dólar está em R$ 5,68. A mínima de R$ 5,25 do Morgan Stanley seria 7,6% abaixo, e R$ 6 seria 5,6% acima. Os três bancos dizem a mesma coisa: o câmbio e o juro dependem de o governo entregar reformas. O BNP Paribas ainda vê pouco espaço para corte da Selic (hoje em 13,75%). Previsão de banco não é fato, e as opiniões se anulam. Dívida em reais (96% em agosto) não aparece nas notícias e não muda.",
+      "quem_decide_e_quando": "Não há data marcada. Quem decide é o governo, ao entregar ou não as reformas fiscais, e o Congresso, ao votá-las. Os dados de contas públicas e a reunião do Copom dizem se o juro cede. Não achei data nas páginas.",
+      "o_que_mudaria": "Pesaria mais se o dólar passasse de R$ 6 ou se o juro de 10 anos subisse bem acima de 7,5% sem reforma à vista, o cenário de risco que o Morgan Stanley descreve. Pesaria menos se o governo mandasse reformas estruturais ao Congresso e o dólar caísse rumo a R$ 5,25.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605",
+       "c606"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que mudou na história do Fed e das bolsas de tecnologia com os passos de sábado e domingo, e por quê?",
+      "resposta": "Nada mudou na decisão de juros dos EUA: o último ato do Fed é a alta de 9/12 a 4%-4,25%, votada por 12 a 0, com mediana de 4,6% para o fim de 2027. Os passos de 26 e 27/12 são sinais de risco, não decisões que mexam no juro. A S&P cortou a Nvidia de AA para AA- com perspectiva negativa, por governança (a ação de rating é de 22/12, e o Valor relatou em 26/12). O seguro contra calote (CDS) de empresas de IA bateu recorde segundo o FT, e o Morgan Stanley estima US$ 940 bi de dívida de IA em 2027, contra cerca de US$ 650 bi em 2026. Trump chamou o Fed de maior inimigo dos EUA e pediu a menor taxa de juros do mundo, em post de 27/12.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "c7"
+      ]
+     },
+     {
+      "pergunta": "Esses passos têm tamanho para chegar ao Brasil?",
+      "resposta": "Ainda não há efeito medido. A ata do Copom de 15/12 cita políticas monetárias mais restritivas nas economias avançadas e o risco de reprecificações de ativos ligados a tecnologia, mas não diz o tamanho. O dólar foi de R$ 5,18 em setembro para R$ 5,68 em dezembro (+9,6%), o que, pela conta do Banco Central, equivale a cerca de 1,0 ponto no IPCA em 12 meses se não voltar. Parte dessa alta vem da eleição e das contas, não só do Fed. Em 12 meses, a alta do dólar foi só 2,6%.",
+      "caderno": [
+       "c8",
+       "c9",
+       "c10",
+       "c11"
+      ]
+     },
+     {
+      "pergunta": "Qual a régua: o que o juro americano e a Selic dizem um ao outro?",
+      "resposta": "A Selic está em 13,75% desde setembro, e o Focus (18/12) espera 12,75% no fim de 2027. O Fed vê 4,6% no fim de 2027 contra 4,1% na projeção de setembro. A inflação esperada pelo Focus para 12 meses é 5,52%, contra o teto de 4,5%. Em 'pausas', a distância da expectativa para a meta foi de 1,60 ponto no último corte (setembro), a maior de todos os ciclos listados.",
+      "caderno": [
+       "c12",
+       "c13",
+       "c14",
+       "c15",
+       "c16"
+      ]
+     },
+     {
+      "pergunta": "Quem discorda ou qualifica?",
+      "resposta": "Valor e S&P qualificam o rebaixamento: foi 'essencialmente' por governança, e o mercado já embutia o corte (CDS perto de 130 pontos-base); o recado é para os mais alavancados, como Oracle e CoreWeave. O Fed prevê crescimento de 2,5% e inflação PCE de 2,4% em 2027, sem choque de IA. O Morgan Stanley (26/12) aposta no real em 2027, com ressalva fiscal. Previsão é previsão.",
+      "caderno": [
+       "c3",
+       "c4",
+       "c14",
+       "c18"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Fonte primária dos 3,8% de inflação nos EUA citados na ficha (23/12)",
+      "resposta": "Os 3,8% são do índice PCE em 12 meses até novembro, divulgado pelo BEA em 23/12/2026; o núcleo ficou em 3,4%. O CPI do BLS (10/12) deu 3,7% em 12 meses e caiu 0,1% no mês. O texto deve dizer 'inflação PCE de 3,8%', e não 'CPI'.",
+      "caderno": [
+       "c101",
+       "c102"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: Post original de Trump (para trocar c7) e data",
+      "resposta": "Não há página do dono que o leitor abra (Truth Social). A Folha/AFP confirma o post de domingo, 27/12, e diz que ele repete um de 23/12 ('o maior problema não é a China; é o Fed'). A c103 entra no lugar da c7, como relato de jornal conhecido.",
+      "caderno": [
+       "c103"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Comunicado da S&P sobre a Nvidia (para trocar c3 e sustentar a data de 22/12 e a perspectiva negativa) (procurado em: Busca 'S&P Global Ratings Nvidia downgraded AA- outlook negative rating action December 2026': o spglobal.com barra robô e não apareceu na busca; os resultados (StockAnalysis, Anadolu aa.com.tr, IBTimes, 247wallst) são sites fora da lista. A Anadolu confirma 22/12, AA- e perspectiva negativa, mas só serve de pista. A c3 (Valor) fica como está.); Artigo do FT e nota do Morgan Stanley com os US$ 940 bi (para trocar c5/c6), e os 83% de chance de alta (CME FedWatch) (procurado em: Busca 'Financial Times credit default swaps AI companies record Morgan Stanley $940bn 2027': o FT e o Morgan Stanley não apareceram com esse número, e os resultados eram agregadores fora da lista. Não deu tempo de procurar o CME FedWatch, que é página din",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 2,
+     "nao_achou": 2,
+     "muda_o_argumento": "A ficha diz 'inflação americana de 3,8%', mas esse número é do PCE (BEA, 23/12). O CPI de novembro ficou em 3,7% e caiu 0,1% no mês, puxado pela gasolina. O texto deve dizer que é o PCE e não falar em CPI. O post de Trump de 27/12 repete um de 23/12, e por isso a fala não é nova."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "71d5709a07fdb4c2137f89466f7d8f54702f8120d7f0bea2d9a534ca4c2c1f06",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 69,
+      "tokens_entrada": 40634,
+      "tokens_saida": 2761,
+      "tokens_raciocinio": 1552
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "26f499687d429b0dca320b28294ce13b499866bb1361b9626f38b23fa965a9c0",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 16,
+      "tokens_entrada": 7001,
+      "tokens_saida": 675,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "53400f8ad78f46eb6a6c3d7cfd903511033bd8a55ebcf46b56fbd53cd3c9696c",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 79,
+      "tokens_entrada": 42214,
+      "tokens_saida": 3295,
+      "tokens_raciocinio": 2370
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "e4f93d741ff1ab46b9c5c64110f657752137147c286f1c7cc700a87aa5f8ac3c",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 419,
+      "tokens_entrada": 42061,
+      "tokens_saida": 2037,
+      "tokens_raciocinio": 738
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "2cb60ecb2697c8262bf5dfa75edf9b2d7a54141f7d9f8ba164da2c59b754b3a5",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 28,
+      "tokens_entrada": 6978,
+      "tokens_saida": 1360,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "f46773328e1afc2ba5f6a8e426bc59f01f82952ff153916b72dc98d7b079c701",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 39,
+      "tokens_entrada": 44203,
+      "tokens_saida": 1573,
+      "tokens_raciocinio": 1034
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "dac1b7050ec50eced82b2a437921f4733ec25ea50146d05e30cfd2d9f01edd10",
+      "system_sha256": "2692d5f7aa2d62f8834af16114fb810d2b090001062296a71a92355737ebedda",
+      "returncode": 0,
+      "duracao_s": 48,
+      "tokens_entrada": 41552,
+      "tokens_saida": 1804,
+      "tokens_raciocinio": 650
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "872a09e7fea186617ebde4e93748ef59ce46b218ce34474829f60fa292d9dd22",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 33,
+      "tokens_entrada": 6987,
+      "tokens_saida": 1633,
+      "tokens_raciocinio": 438
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "1ce26e7f6a806b7483b11685f5b9c981cb78c84bf2e86f9367cfb9626e703a7d",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 27,
+      "tokens_entrada": 44458,
+      "tokens_saida": 955,
+      "tokens_raciocinio": 703
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "e4ff41a6f1012b3a",
+      "artigo": {
+       "titulo": "S&P reduz nota de crédito da Nvidia [c3]",
+       "pergunta_semana": "",
+       "texto": "A S&P reduziu a nota da Nvidia, e o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026 [c3, c5]. São alertas externos para o dólar e os juros brasileiros, riscos que o Copom já havia apontado [c8]. O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança [c3]. O recorde do seguro foi relatado ontem, quando Trump também cobrou juros menores do Fed, sem anunciar medida [c5, c103]. Ele chamou o banco central americano de “o maior e mais perigoso inimigo do nosso país” [c7, c103].\n\nO Fed decide os juros dos EUA e os elevou à faixa de 4% a 4,25% em 9 de dezembro para conter a inflação [c1, c2]. Juros maiores e medo lá fora atraem dinheiro para os EUA, podendo encarecer o dólar e dificultar cortes da Selic [c8]. O risco ganharia peso no Brasil se chegasse ao câmbio e aos juros locais, ainda sem efeito medido dessas notícias [c8, c12]. O dólar disponível, de R$ 5,68 em 24 de dezembro, é anterior a elas [c11].\n\nO Morgan Stanley, em avaliação publicada no sábado, espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas [c18]. Ontem, o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros [c602]. São previsões, não uma mudança já observada, e Thiago Carlos, gestor da Pimco, explicitou ontem a condição para melhorar as contas: “ir além dos anúncios e entregar reformas fiscais estruturais” [c601, c602, c603].",
+       "argumento": "Os alertas externos acrescentam risco ao câmbio e aos juros brasileiros, mas ainda não demonstram nova piora medida, enquanto as avaliações sobre o real dependem das contas públicas.",
+       "porque": "Segundo o relato do Valor, a S&P rebaixou a Nvidia principalmente por problemas de governança.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 235 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne alertas externos que podem pressionar o dólar e limitar cortes da Selic, mas diz que ainda não há efeito dessas notícias medido no Brasil. As avaliações sobre o real divergem: Morgan Stanley espera valorização em 2027; BNP Paribas prevê desempenho pior que o de outras moedas emergentes e pouco espaço para reduzir juros. O alerta mais direto para a decisão no Brasil é o risco de pressão sobre câmbio e juros, condicionado a esse risco chegar ao país.",
+        "por_que": "Juros mais altos nos EUA e maior aversão a risco podem atrair dinheiro para os EUA; isso pode encarecer o dólar e dificultar cortes da Selic. O texto associa os alertas à nota reduzida da Nvidia por problemas de governança e ao recorde do seguro contra calote de empresas de IA. Para as contas públicas, cita a fragilidade apontada pelo Morgan Stanley e a necessidade, segundo Thiago Carlos, de reformas fiscais estruturais além de anúncios.",
+        "consequencia": "Se os riscos externos chegarem ao câmbio e aos juros brasileiros, o dólar pode subir e o Banco Central pode ter menos espaço para cortar a Selic. Por enquanto, o texto não atribui às notícias um efeito já observado; o valor citado do dólar é anterior a elas. As projeções para o real são divergentes e não confirmam uma mudança ocorrida.",
+        "limite": "O texto apresenta possibilidades e previsões, não demonstra que os alertas já tenham causado mudanças no Brasil. Não informa como, ou em que medida, os problemas de governança da Nvidia e o recorde do seguro contra calote se traduziriam em pressão sobre o dólar ou os juros locais."
+       },
+       "dificuldades": [],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Por quais canais e em que condições os problemas de governança da Nvidia e o recorde do seguro contra calote de empresas de IA poderiam afetar o dólar ou os juros brasileiros?",
+         "trecho_que_a_provocou": "p1: “São alertas externos para o dólar e os juros brasileiros”",
+         "por_que_importa_para_entender_a_resposta": "O texto identifica os acontecimentos como alertas, mas não explica a ligação entre eles e os mercados brasileiros; essa ligação é central para entender o risco anunciado."
+        },
+        {
+         "pergunta": "Que aspectos das contas públicas explicam a fragilidade apontada pelo Morgan Stanley e por que reformas fiscais estruturais poderiam melhorá-las?",
+         "trecho_que_a_provocou": "p3: “alerta para a fragilidade das contas públicas” e “ir além dos anúncios e entregar reformas fiscais estruturais”",
+         "por_que_importa_para_entender_a_resposta": "O texto apresenta a fragilidade e a condição para melhorar as contas, mas não mostra o problema fiscal concreto nem o caminho pelo qual as reformas produziriam melhora."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "S&P reduz nota de crédito da Nvidia",
+         "como_li": "O título anuncia um rebaixamento de crédito da Nvidia. O texto diz que a S&P reduziu a nota e que o motivo principal foram problemas de governança, mas não especifica a nota anterior, a nova nota ou a classificação envolvida."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Primeiro e segundo parágrafos",
+         "trecho": "São alertas externos para o dólar e os juros brasileiros",
+         "problema": "Falta ligar os acontecimentos nas empresas de tecnologia ao medo que pode deslocar dinheiro para os EUA. A explicação posterior apresenta o canal geral, mas deixa aberta a condição de propagação desses alertas específicos.",
+         "efeito_para_a_leitora": "Ela entende o caminho do medo ao dólar, mas não consegue explicar bem por que um problema de governança da Nvidia poderia ultrapassar a empresa e alcançar o Brasil, como registra o leitor frio.",
+         "evidencias": [
+          "c3: o rebaixamento foi motivado essencialmente por governança.",
+          "c4: o alerta alcança empresas mais endividadas do ecossistema de IA.",
+          "c5 e c6: a proteção contra calote encareceu em empresas desse setor.",
+          "c8: o Copom identifica como risco a reprecificação de ativos de tecnologia, não um efeito brasileiro já medido."
+         ],
+         "correcao_necessaria": "Substituir a frase circular sobre o risco chegar ao câmbio pelo elo que falta: o alerta envolve empresas de IA mais endividadas; se o receio se espalhar e provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA. Manter o motivo de governança e a ausência de efeito medido, sem alongar o texto."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Artigo inteiro, especialmente o fechamento",
+         "trecho": "São previsões, não uma mudança já observada, e Thiago Carlos, gestor da Pimco, explicitou ontem a condição para melhorar as contas",
+         "problema": "O diagnóstico de frases quase todas do mesmo tamanho se confirma: faltam frases curtas que fechem os passos do argumento, e o fechamento reúne ressalva, atribuição e condição numa frase longa.",
+         "efeito_para_a_leitora": "Os fatos e suas consequências chegam com pouca variação de ritmo, dificultando a leitura rápida no celular.",
+         "evidencias": [
+          "Conferência do código: “voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia”.",
+          "c8 permite separar a atribuição numa frase curta: “O Copom já havia apontado esses riscos.”",
+          "c601 sustenta uma frase própria, aberta por Thiago Carlos, para a cobrança de reformas."
+         ],
+         "correcao_necessaria": "Separar a referência ao Copom numa frase curta após os alertas e abrir a última frase diretamente por Thiago Carlos e sua cobrança. Alternar frases curtas e longas sem retirar o mecanismo central."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "Terceiro parágrafo",
+         "trecho": "São previsões, não uma mudança já observada",
+         "problema": "A ressalva repete uma distinção já afirmada pelos verbos “espera” e “projetou”, com os respectivos bancos identificados.",
+         "efeito_para_a_leitora": "O texto interrompe a notícia para negar uma conclusão que as próprias frases anteriores não apresentam como fato.",
+         "evidencias": [
+          "c18: a valorização do real é expectativa do Morgan Stanley.",
+          "c602: o desempenho relativo do real e o espaço para cortes são projeções do BNP Paribas.",
+          "O artigo preserva essas atribuições nas duas frases anteriores."
+         ],
+         "correcao_necessaria": "Excluir essa ressalva e manter o alcance afirmado nas próprias frases, com banco, verbo de previsão e período. Preservar a cobrança da Pimco."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2",
+       "R3"
+      ],
+      "pronta": true,
+      "concentrada": false
+     },
+     {
+      "sha": "b648b6f617ad0421",
+      "artigo": {
+       "titulo": "S&P reduz nota de crédito da Nvidia [c3]",
+       "pergunta_semana": "",
+       "texto": "A S&P reduziu a nota da Nvidia, e o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026 [c3, c5]. O Copom já havia apontado esses riscos [c8]. O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança [c3]. O recorde do seguro foi relatado ontem, quando Trump também cobrou juros menores do Fed, sem anunciar medida [c5, c103]. Ele chamou o banco central americano de “o maior e mais perigoso inimigo do nosso país” [c7, c103].\n\nO Fed decide os juros dos EUA e os elevou à faixa de 4% a 4,25% em 9 de dezembro para conter a inflação [c1, c2]. O alerta envolve também empresas de IA mais endividadas [c4]. Se o receio se espalhar e provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA [c4, c5, c8]. Isso, junto com juros americanos maiores, pode encarecer o dólar e dificultar cortes da Selic [c8]. O dólar de R$ 5,68 em 24 de dezembro antecede essas notícias, cujo efeito aqui ainda não foi medido [c11, c12].\n\nO Morgan Stanley, em avaliação publicada no sábado, espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas [c18]. Ontem, o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros [c602]. Thiago Carlos, gestor da Pimco, cobrou ontem “ir além dos anúncios e entregar reformas fiscais estruturais” [c601].",
+       "argumento": "Os alertas nas empresas de tecnologia podem pressionar o dólar e dificultar cortes da Selic se o medo se espalhar, enquanto as expectativas para o real continuam condicionadas às contas públicas.",
+       "porque": "Segundo o relato do Valor, a S&P rebaixou a Nvidia principalmente por problemas de governança.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 220 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne três sinais de risco: a S&P rebaixou a nota de crédito da Nvidia por problemas de governança; o seguro contra calote de empresas de IA atingiu recorde; e avaliações citadas veem fragilidades para o real e pouco espaço para cortar juros. O sinal que mais pesa para o Brasil é a possibilidade de uma aversão ao risco global, que fortaleça o dólar e dificulte cortes da Selic.",
+        "por_que": "A cadeia apresentada é: receio sobre empresas de IA pode se espalhar e derrubar ações; isso pode aumentar a busca por segurança nos EUA. Com juros americanos maiores, essa busca pode encarecer o dólar e reduzir o espaço para cortar a Selic. As previsões sobre o real acrescentam preocupações fiscais domésticas.",
+        "consequencia": "O texto aponta riscos de dólar mais caro e juros brasileiros mantidos por mais tempo, mas não afirma que esses efeitos já ocorreram. O valor de R$ 5,68 é anterior às notícias, e o impacto delas no Brasil ainda não foi medido.",
+        "limite": "A ligação entre os riscos de IA, o dólar e a Selic é apresentada como possibilidade, não como efeito confirmado. O texto não quantifica o impacto nem detalha como os problemas de governança da Nvidia se conectam ao recorde do seguro contra calote."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "O Copom já havia apontado esses riscos.",
+         "o_que_entendi": "O Copom teria alertado antes sobre riscos mencionados no parágrafo.",
+         "o_que_precisei_adivinhar": "Não fica claro se são riscos de governança, de calote no setor de IA ou de efeitos financeiros mais amplos."
+        },
+        {
+         "local": "p1",
+         "trecho": "O recorde do seguro foi relatado ontem",
+         "o_que_entendi": "O seguro contra calote de empresas de IA teria chegado a um recorde.",
+         "o_que_precisei_adivinhar": "Não é informado qual seguro ou conjunto de empresas está sendo medido, nem o valor do recorde."
+        },
+        {
+         "local": "p1",
+         "trecho": "O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança.",
+         "o_que_entendi": "A S&P atribuiu principalmente a problemas de governança a redução da nota da Nvidia.",
+         "o_que_precisei_adivinhar": "O texto não explica quais problemas de governança foram apontados."
+        },
+        {
+         "local": "p2",
+         "trecho": "Isso, junto com juros americanos maiores, pode encarecer o dólar e dificultar cortes da Selic.",
+         "o_que_entendi": "A busca por segurança nos EUA, somada a juros americanos mais altos, poderia pressionar o dólar e limitar cortes de juros no Brasil.",
+         "o_que_precisei_adivinhar": "A ligação entre esses fatores e a Selic é resumida; não se explica por qual mecanismo a pressão cambial limitaria os cortes."
+        },
+        {
+         "local": "p3",
+         "trecho": "O Morgan Stanley [...] espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas. [...] o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros.",
+         "o_que_entendi": "As duas avaliações divergem sobre o desempenho do real, embora ambas indiquem preocupação com condições fiscais ou monetárias.",
+         "o_que_precisei_adivinhar": "Não são apresentados os fundamentos ou premissas que explicam a diferença entre as projeções."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Que riscos o Copom havia apontado e como eles se relacionam com o rebaixamento da Nvidia e o recorde do seguro contra calote?",
+         "trecho_que_a_provocou": "p1: “O Copom já havia apontado esses riscos.”",
+         "por_que_importa_para_entender_a_resposta": "A referência ao Copom sugere um alerta relevante, mas sem identificar os riscos não é possível saber qual é a conexão central do parágrafo."
+        },
+        {
+         "pergunta": "Que problemas de governança motivaram principalmente o rebaixamento da Nvidia?",
+         "trecho_que_a_provocou": "p1: “teve como motivo principal problemas de governança.”",
+         "por_que_importa_para_entender_a_resposta": "Sem saber quais problemas foram apontados, não dá para compreender o motivo principal da notícia do título."
+        },
+        {
+         "pergunta": "Como a aversão ao risco e os juros americanos maiores poderiam encarecer o dólar e dificultar cortes da Selic?",
+         "trecho_que_a_provocou": "p2: “Isso, junto com juros americanos maiores, pode encarecer o dólar e dificultar cortes da Selic.”",
+         "por_que_importa_para_entender_a_resposta": "O texto apresenta a consequência possível, mas não mostra o caminho que liga esses fatores à decisão sobre a Selic."
+        },
+        {
+         "pergunta": "Quais premissas explicam as projeções diferentes do Morgan Stanley e do BNP Paribas para o real?",
+         "trecho_que_a_provocou": "p3: a expectativa de valorização do real em 2027 e a projeção de desempenho pior que o de outras moedas emergentes.",
+         "por_que_importa_para_entender_a_resposta": "A divergência é relevante para interpretar o panorama cambial, mas o texto não indica por que as instituições chegam a conclusões distintas."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "S&P reduz nota de crédito da Nvidia",
+         "como_li": "O título destaca o rebaixamento da Nvidia, mas não deixa claro sozinho que o motivo principal alegado foi governança, nem que o texto também trata de riscos mais amplos para empresas de IA e possíveis efeitos no Brasil."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": false,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "alto",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "Segundo parágrafo",
+         "trecho": "Isso, junto com juros americanos maiores, pode encarecer o dólar e dificultar cortes da Selic.",
+         "problema": "Falta o elo entre dólar mais caro, inflação e menor espaço para cortar a Selic. O leitor frio identifica expressamente essa lacuna no mecanismo central.",
+         "efeito_para_a_leitora": "Ela consegue repetir a sequência dos riscos externos aos juros brasileiros, mas precisa adivinhar por que a pressão cambial dificultaria os cortes da Selic.",
+         "evidencias": [
+          "c10: uma alta persistente do dólar pressiona o IPCA; a conta fornecida estima cerca de 1 ponto em 12 meses para uma alta de 9,6%.",
+          "c16: a inflação esperada está em 5,5%, acima do teto de 4,5%.",
+          "Leitor frio, dificuldade no segundo parágrafo: “não se explica por qual mecanismo a pressão cambial limitaria os cortes”."
+         ],
+         "correcao_necessaria": "Completar a frase do mecanismo: o dólar mais caro pressiona os preços, dificultando reduzir a Selic enquanto a inflação segue pressionada. Preservar a condição de propagação e a ausência de efeito medido; substituir ou condensar texto lateral para não alongar o artigo."
+        }
+       ],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O segundo parágrafo identifica as empresas de IA mais endividadas e explica que a propagação do receio, com queda mais ampla das ações, pode aumentar a procura por segurança nos EUA."
+        },
+        {
+         "id": "R2",
+         "prova": "A referência ao Copom ganhou frase curta própria, e o fechamento passou a começar diretamente por Thiago Carlos e sua cobrança, conforme a correção solicitada."
+        },
+        {
+         "id": "R3",
+         "prova": "A ressalva “São previsões, não uma mudança já observada” foi retirada, mantendo os bancos identificados e os verbos “espera” e “projetou”."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R4"
+      ],
+      "pronta": false,
+      "concentrada": false
+     },
+     {
+      "sha": "139d8f3dafcd18f6",
+      "artigo": {
+       "titulo": "S&P reduz nota de crédito da Nvidia [c3]",
+       "pergunta_semana": "",
+       "texto": "A S&P reduziu a nota da Nvidia, e o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026 [c3, c5]. O Copom já havia apontado esses riscos [c8]. O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança [c3]. O recorde do seguro foi relatado ontem, quando Trump também cobrou juros menores do Fed, sem anunciar medida [c5, c103]. Ele chamou o banco central americano de “o maior e mais perigoso inimigo do nosso país” [c7, c103].\n\nO Fed decide os juros dos EUA e os elevou a 4% a 4,25% em 9 de dezembro para conter a inflação [c1, c2]. Se o receio sobre empresas de IA endividadas provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA [c4, c5, c8]. Juros americanos maiores também podem encarecer o dólar [c8]. Uma alta persistente pressiona os preços e dificulta cortar a Selic com a inflação esperada acima do teto da meta [c10, c16]. O dólar de R$ 5,68 em 24 de dezembro antecede essas notícias, cujo efeito aqui ainda não foi medido [c11, c12].\n\nO Morgan Stanley, em avaliação publicada no sábado, espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas [c18]. Ontem, o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros [c602]. Thiago Carlos, gestor da Pimco, cobrou ontem “ir além dos anúncios e entregar reformas fiscais estruturais” [c601].",
+       "argumento": "Os sinais de risco nos EUA podem dificultar cortes da Selic se encarecerem persistentemente o dólar e pressionarem os preços, mas seu efeito no Brasil ainda não foi medido.",
+       "porque": "Segundo o relato do Valor, a S&P rebaixou a Nvidia principalmente por problemas de governança.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 2,
+         "lente": "o_que_mudaria"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+        "o texto tem 224 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "A notícia principal é que a S&P rebaixou a nota da Nvidia, atribuindo a decisão sobretudo a problemas de governança. Em paralelo, o seguro contra calote de empresas de IA atingiu um recorde, e Trump pressionou por juros menores nos EUA. O que mais pesa para a leitora brasileira é o risco condicional para dólar e Selic, não um efeito já observado.",
+        "por_que": "O texto relaciona o receio com empresas de IA endividadas a uma possível queda mais ampla das ações e a uma busca por segurança nos EUA. Também diz que juros americanos maiores podem encarecer o dólar e que uma alta persistente pressionaria os preços e dificultaria cortes da Selic.",
+        "consequencia": "Se esses riscos se confirmarem e persistirem, o dólar pode ficar mais caro e o espaço para reduzir a Selic pode diminuir. O artigo não diz que isso já aconteceu por causa das notícias.",
+        "limite": "Não são detalhados os problemas de governança da Nvidia nem o que compõe o recorde do seguro contra calote. O efeito das notícias sobre o Brasil ainda não foi medido; as projeções para o real são avaliações de instituições e gestores, não resultados certos."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "“teve como motivo principal problemas de governança”",
+         "o_que_entendi": "A S&P rebaixou a nota da Nvidia principalmente por questões de governança.",
+         "o_que_precisei_adivinhar": "Que tipo de problema ocorreu e como ele levou ao rebaixamento; o texto não dá exemplos nem explica o vínculo."
+        },
+        {
+         "local": "p1",
+         "trecho": "“o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026”",
+         "o_que_entendi": "O custo ou a procura por proteção contra calote dessas empresas chegou a um nível recorde.",
+         "o_que_precisei_adivinhar": "O texto não informa qual medida atingiu recorde, em relação a que período, nem se o dado cobre todas as empresas de IA ou um grupo específico."
+        },
+        {
+         "local": "p2",
+         "trecho": "“Se o receio sobre empresas de IA endividadas provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA. Juros americanos maiores também podem encarecer o dólar.”",
+         "o_que_entendi": "Uma queda ampla das ações poderia levar investidores a buscar segurança nos EUA; juros americanos maiores, por sua vez, poderiam encarecer o dólar.",
+         "o_que_precisei_adivinhar": "O texto não explicita como a procura por segurança se traduziria em juros americanos maiores nem liga diretamente essa procura à alta do dólar."
+        },
+        {
+         "local": "p2",
+         "trecho": "“Uma alta persistente pressiona os preços e dificulta cortar a Selic com a inflação esperada acima do teto da meta.”",
+         "o_que_entendi": "Uma alta persistente do dólar poderia pressionar preços no Brasil e, junto da inflação esperada acima do teto da meta, dificultar cortes da Selic.",
+         "o_que_precisei_adivinhar": "O antecedente de “uma alta” não é nomeado na frase; pelo contexto, entendi que se refere ao dólar. O texto também não mostra como a pressão sobre os preços chega à decisão sobre a Selic."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Quais problemas de governança da Nvidia motivaram o rebaixamento?",
+         "trecho_que_a_provocou": "p1: “teve como motivo principal problemas de governança”",
+         "por_que_importa_para_entender_a_resposta": "Sem isso, é possível saber a categoria da justificativa, mas não entender o que a S&P considerou problemático nem por que isso pesou na nota."
+        },
+        {
+         "pergunta": "O que exatamente bateu recorde no seguro contra calote e qual é a base de comparação?",
+         "trecho_que_a_provocou": "p1: “o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026”",
+         "por_que_importa_para_entender_a_resposta": "Sem a medida e a comparação, não dá para dimensionar o recorde nem avaliar o alcance do sinal de risco."
+        },
+        {
+         "pergunta": "A alta persistente mencionada em p2 é a do dólar, e por qual caminho ela pressionaria os preços e dificultaria cortes da Selic?",
+         "trecho_que_a_provocou": "p2: “Uma alta persistente pressiona os preços e dificulta cortar a Selic”",
+         "por_que_importa_para_entender_a_resposta": "Essa relação sustenta a consequência para o Brasil, mas o referente de “alta” e o caminho até a decisão sobre juros ficam implícitos."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "S&P reduz nota de crédito da Nvidia",
+         "como_li": "Como anúncio de que a S&P rebaixou a nota de crédito da Nvidia. O título não informa qual era a nota anterior ou para qual nível foi alterada, mas o texto também não apresenta esses dados."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O segundo parágrafo preserva a condição de propagação: receio sobre empresas endividadas, queda mais ampla das ações e procura por segurança nos EUA."
+        },
+        {
+         "id": "R2",
+         "prova": "A referência ao Copom continua em frase curta própria, e a última frase abre diretamente por Thiago Carlos."
+        },
+        {
+         "id": "R3",
+         "prova": "A ressalva redundante permanece excluída; as projeções continuam atribuídas aos bancos pelos verbos “espera” e “projetou”."
+        },
+        {
+         "id": "R4",
+         "prova": "O segundo parágrafo agora liga a alta persistente do dólar à pressão sobre os preços e à dificuldade de cortar a Selic, com a inflação esperada acima do teto. Preserva também a ausência de efeito brasileiro medido."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": true
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Primeiro e segundo parágrafos",
+      "trecho": "São alertas externos para o dólar e os juros brasileiros",
+      "problema": "Falta ligar os acontecimentos nas empresas de tecnologia ao medo que pode deslocar dinheiro para os EUA. A explicação posterior apresenta o canal geral, mas deixa aberta a condição de propagação desses alertas específicos.",
+      "efeito_para_a_leitora": "Ela entende o caminho do medo ao dólar, mas não consegue explicar bem por que um problema de governança da Nvidia poderia ultrapassar a empresa e alcançar o Brasil, como registra o leitor frio.",
+      "evidencias": [
+       "c3: o rebaixamento foi motivado essencialmente por governança.",
+       "c4: o alerta alcança empresas mais endividadas do ecossistema de IA.",
+       "c5 e c6: a proteção contra calote encareceu em empresas desse setor.",
+       "c8: o Copom identifica como risco a reprecificação de ativos de tecnologia, não um efeito brasileiro já medido."
+      ],
+      "correcao_necessaria": "Substituir a frase circular sobre o risco chegar ao câmbio pelo elo que falta: o alerta envolve empresas de IA mais endividadas; se o receio se espalhar e provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA. Manter o motivo de governança e a ausência de efeito medido, sem alongar o texto.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O segundo parágrafo identifica as empresas de IA mais endividadas e explica que a propagação do receio, com queda mais ampla das ações, pode aumentar a procura por segurança nos EUA."
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Artigo inteiro, especialmente o fechamento",
+      "trecho": "São previsões, não uma mudança já observada, e Thiago Carlos, gestor da Pimco, explicitou ontem a condição para melhorar as contas",
+      "problema": "O diagnóstico de frases quase todas do mesmo tamanho se confirma: faltam frases curtas que fechem os passos do argumento, e o fechamento reúne ressalva, atribuição e condição numa frase longa.",
+      "efeito_para_a_leitora": "Os fatos e suas consequências chegam com pouca variação de ritmo, dificultando a leitura rápida no celular.",
+      "evidencias": [
+       "Conferência do código: “voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia”.",
+       "c8 permite separar a atribuição numa frase curta: “O Copom já havia apontado esses riscos.”",
+       "c601 sustenta uma frase própria, aberta por Thiago Carlos, para a cobrança de reformas."
+      ],
+      "correcao_necessaria": "Separar a referência ao Copom numa frase curta após os alertas e abrir a última frase diretamente por Thiago Carlos e sua cobrança. Alternar frases curtas e longas sem retirar o mecanismo central.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "A referência ao Copom ganhou frase curta própria, e o fechamento passou a começar diretamente por Thiago Carlos e sua cobrança, conforme a correção solicitada."
+     },
+     {
+      "id": "R3",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "Terceiro parágrafo",
+      "trecho": "São previsões, não uma mudança já observada",
+      "problema": "A ressalva repete uma distinção já afirmada pelos verbos “espera” e “projetou”, com os respectivos bancos identificados.",
+      "efeito_para_a_leitora": "O texto interrompe a notícia para negar uma conclusão que as próprias frases anteriores não apresentam como fato.",
+      "evidencias": [
+       "c18: a valorização do real é expectativa do Morgan Stanley.",
+       "c602: o desempenho relativo do real e o espaço para cortes são projeções do BNP Paribas.",
+       "O artigo preserva essas atribuições nas duas frases anteriores."
+      ],
+      "correcao_necessaria": "Excluir essa ressalva e manter o alcance afirmado nas próprias frases, com banco, verbo de previsão e período. Preservar a cobrança da Pimco.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "A ressalva “São previsões, não uma mudança já observada” foi retirada, mantendo os bancos identificados e os verbos “espera” e “projetou”."
+     },
+     {
+      "id": "R4",
+      "impacto": "alto",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "Segundo parágrafo",
+      "trecho": "Isso, junto com juros americanos maiores, pode encarecer o dólar e dificultar cortes da Selic.",
+      "problema": "Falta o elo entre dólar mais caro, inflação e menor espaço para cortar a Selic. O leitor frio identifica expressamente essa lacuna no mecanismo central.",
+      "efeito_para_a_leitora": "Ela consegue repetir a sequência dos riscos externos aos juros brasileiros, mas precisa adivinhar por que a pressão cambial dificultaria os cortes da Selic.",
+      "evidencias": [
+       "c10: uma alta persistente do dólar pressiona o IPCA; a conta fornecida estima cerca de 1 ponto em 12 meses para uma alta de 9,6%.",
+       "c16: a inflação esperada está em 5,5%, acima do teto de 4,5%.",
+       "Leitor frio, dificuldade no segundo parágrafo: “não se explica por qual mecanismo a pressão cambial limitaria os cortes”."
+      ],
+      "correcao_necessaria": "Completar a frase do mecanismo: o dólar mais caro pressiona os preços, dificultando reduzir a Selic enquanto a inflação segue pressionada. Preservar a condição de propagação e a ausência de efeito medido; substituir ou condensar texto lateral para não alongar o artigo.",
+      "estado": "resolvida",
+      "desde_versao": 2,
+      "resolvida_na_versao": 3,
+      "prova": "O segundo parágrafo agora liga a alta persistente do dólar à pressão sobre os preços e à dificuldade de cortar a Selic, com a inflação esperada acima do teto. Preserva também a ausência de efeito brasileiro medido."
+     }
+    ],
+    "correcoes": 2,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "Os alertas sobre empresas de inteligência artificial já significam mais pressão sobre o dólar e os juros no Brasil?",
+     "resposta_central": "Eles acrescentam risco externo, mas ainda não demonstram piora medida no Brasil; as avaliações sobre as contas brasileiras também continuam sendo previsões.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "O que apareceu no sábado e no domingo?",
+       "por_que_e_necessaria": "Distingue o rebaixamento de uma empresa, o encarecimento da proteção contra calotes e a cobrança política sobre o Fed.",
+       "resposta_que_o_texto_da": "O rebaixamento noticiado no sábado teve motivação principalmente de governança. Domingo trouxe o recorde do seguro e a cobrança de Trump, sem medida.",
+       "evidencias": [
+        "c3",
+        "c5",
+        "c7",
+        "c103"
+       ]
+      },
+      {
+       "pergunta": "Como esse risco pode chegar ao Brasil?",
+       "por_que_e_necessaria": "Explica a ligação com câmbio e Selic sem atribuir às notícias uma reação ainda não medida.",
+       "resposta_que_o_texto_da": "Juros americanos maiores e medo podem atrair dinheiro para os EUA, pressionando o dólar e dificultando cortes da Selic.",
+       "evidencias": [
+        "c1",
+        "c2",
+        "c8",
+        "c11"
+       ]
+      },
+      {
+       "pergunta": "As avaliações dos investidores sobre o Brasil apontam alívio?",
+       "por_que_e_necessaria": "A aposta favorável do Morgan Stanley impede apresentar pessimismo unânime, mas depende das contas públicas.",
+       "resposta_que_o_texto_da": "Os cenários divergem, e a entrega de reformas é a condição destacada para melhorar a avaliação.",
+       "evidencias": [
+        "c18",
+        "c601",
+        "c602",
+        "c603",
+        "c604"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "O dólar disponível é anterior às notícias do fim de semana. O risco externo ganharia peso no Brasil se chegasse ao câmbio e aos juros locais.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto o dólar poderia acrescentar à inflação?",
+       "motivo": "A conta disponível não mede o efeito destas notícias e exigiria uma explicação desproporcional ao dia comum."
+      },
+      {
+       "pergunta": "Qual o tamanho projetado da emissão de dívida de inteligência artificial?",
+       "motivo": "A projeção não é necessária para distinguir o alerta de crédito de um efeito já observado no Brasil."
+      },
+      {
+       "pergunta": "O Fed aumentará os juros em janeiro?",
+       "motivo": "Não há decisão nova, e a probabilidade citada no resumo não recebeu sustentação adicional na pesquisa."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "O segundo parágrafo agora liga as empresas de IA mais endividadas à possível queda mais ampla das ações e à procura por segurança nos EUA. Preserva governança como motivo do rebaixamento e a ausência de efeito medido no Brasil."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "A referência ao Copom virou uma frase curta, e o fechamento abre diretamente com Thiago Carlos e sua cobrança. As substituições preservam o mecanismo sem alongar o texto."
+      },
+      {
+       "id": "R3",
+       "resposta": "corrigido",
+       "explicacao": "A ressalva redundante foi excluída. Os verbos de previsão e os bancos identificados continuam delimitando o alcance das afirmações."
+      }
+     ],
+     [
+      {
+       "id": "R4",
+       "resposta": "corrigido",
+       "explicacao": "O segundo parágrafo agora liga alta persistente do dólar, pressão sobre os preços e dificuldade de cortar a Selic, com apoio em c10 e c16. Condensei as frases próximas para compensar a inclusão, preservando a condição de propagação e a ausência de efeito medido."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Federal Reserve (FOMC)",
+     "afirmacao": "Em 9/12/2026 o FOMC subiu o juro em 1/4 de ponto, a 4 a 4-1/4%, por 12 a 0.",
+     "numeros": [
+      "1/4 percentage point",
+      "4 to 4-1/4 percent",
+      "12-0"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "data": "2026-12-09",
+      "trecho": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Federal Reserve (FOMC)",
+     "afirmacao": "O comunicado diz que a inflação segue elevada e que a alta apoia o retorno à meta de 2%.",
+     "numeros": [
+      "2 percent"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "data": "2026-12-09",
+      "trecho": "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Valor Econômico (relato; a S&P é a dona do rating)",
+     "afirmacao": "O rebaixamento da Nvidia (AA para AA-, perspectiva negativa) foi motivado essencialmente por governança, e o CDS já estava perto de 130 pontos-base.",
+     "numeros": [
+      "AA",
+      "AA-",
+      "130 pontos-base"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/os-recados-da-sandp-ao-rebaixar-o-rating-da-nvidia.ghtml",
+      "data": "2026-12-26",
+      "trecho": "Embora o rebaixamento do rating da Nvidia de “AA” para “AA-” tenha sido motivado essencialmente por problemas de governança, chama atenção a menção da S&P à adoção de uma política financeira mais agressiva"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "documento",
+     "dono": "Valor Econômico (relato)",
+     "afirmacao": "O alerta vale para empresas mais alavancadas do ecossistema de IA, e o capex de IA pode chegar perto de US$ 1,5 trilhão em 2027.",
+     "numeros": [
+      "US$ 1,5 trilhão",
+      "2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/os-recados-da-sandp-ao-rebaixar-o-rating-da-nvidia.ghtml",
+      "data": "2026-12-26",
+      "trecho": "A expectativa de que o capex totalize quase US$ 1,5 trilhão em 2027, contudo, pode fazer com que o endividamento das hyperscalers volte a ser tratado com atenção"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Financial Times (via Poder360); estimativa do Morgan Stanley",
+     "afirmacao": "O custo do seguro contra calote de empresas de IA bateu recorde em 2026, e o Morgan Stanley estima US$ 940 bi de emissão de dívida de IA em 2027, contra cerca de US$ 650 bi em 2026.",
+     "numeros": [
+      "US$ 940 bilhões",
+      "US$ 650 bilhões",
+      "2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
+      "data": "2026-12-27",
+      "trecho": "O banco norte-americano Morgan Stanley estima que a emissão de dívidas ligadas à inteligência artificial alcançará US$ 940 bilhões em 2027, ante cerca de US$ 650 bilhões em 2026."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "documento",
+     "dono": "Financial Times (via Poder360)",
+     "afirmacao": "O CDS do SoftBank chegou ao maior patamar desde 2009 e o da CoreWeave passou de US$ 1,4 milhão por ano por US$ 10 milhões de dívida; o volume de negociação recuou no fim do ano.",
+     "numeros": [
+      "US$ 1,4 milhão",
+      "US$ 600 mil",
+      "US$ 4 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
+      "data": "2026-12-27",
+      "trecho": "No caso do conglomerado japonês SoftBank, um dos principais investidores da OpenAI, o custo da proteção atingiu o maior patamar desde a crise financeira de 2009."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "documento",
+     "dono": "Donald Trump (post na Truth Social, relatado pela AFP/Folha)",
+     "afirmacao": "Trump escreveu que o Fed é o maior e mais perigoso inimigo do país e que os EUA deveriam ter a menor taxa de juros do mundo. É fala, sem ato formal; a Folha registra que o Fed subiu os juros duas vezes em 2026.",
+     "numeros": [
+      "4,25%",
+      "23 de dezembro"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha (AFP)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+      "data": "2026-12-27",
+      "trecho": "\"O Federal Reserve —e não a China , a Rússia ou qualquer outro— é o maior e mais perigoso inimigo do nosso país\", escreveu Trump em sua plataforma, a Truth Social."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "documento",
+     "dono": "Banco Central do Brasil (Copom)",
+     "afirmacao": "A ata do Copom de 15/12 cita políticas monetárias mais restritivas nas economias avançadas e o risco de reprecificação de ativos de tecnologia entre os riscos externos.",
+     "numeros": [
+      "3,6%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Banco Central",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/copom/atas_detalhes?nro_reuniao=283",
+      "data": "2026-12-15",
+      "trecho": "políticas monetárias mais restritivas nas principais economias avançadas, em conjunto com o risco de reprecificações de ativos ligados a setores de tecnologia"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O dólar subiu 9,6% de setembro a dezembro.",
+     "numeros": [
+      "5,1809",
+      "5,6779",
+      "9,6%"
+     ],
+     "comando": ".venv/bin/python src/conta.py variacao dolar_ptax 2026-09 2026-12",
+     "saida": "dolar_ptax: 5,1809 em 2026-09 e 5,6779 em 2026-12; diferença de 0,4970 (em pontos) e de 9,6% (em %).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "dolar_ptax: 5,1809 em 2026-09 e 5,6779 em 2026-12; diferença de 0,4970 (em pontos) e de 9,6% (em %).\n"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Pela conta do Banco Central, uma alta de 9,6% do dólar, se não voltar, sobe o IPCA em cerca de 1,0 ponto em 12 meses.",
+     "numeros": [
+      "1,0 ponto",
+      "9,6%"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz dolar 9.6",
+     "saida": "Uma alta de 9,6%, se não voltar, sobe o IPCA em cerca de 1,0 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 1,00 mais caros do que ficariam sem essa mudança do dólar.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Mudança do dólar dada: +9,6%.\nPelas contas do Banco Central (repasse de 0,10 para o IPCA em quatro trimestres, Relatório de Política Monetária de março de 2026), cada 10% de alta do dólar sobe o IPCA em cerca de 1 ponto em um ano. Uma alta de 9,6%, se não voltar, sobe o IPCA em cerca de 1,0 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 1,00 mais caros do que ficariam sem essa mudança do dólar.\nForça: média. É a estimativa do próprio Banco Central, uma média de muitos anos; o repasse muda com o momento da economia e com quanto a mudança do dólar parece durar. Pesa mais nos importados e no combustível.\n"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Em 12 meses (24/12/2025 a 24/12/2026), a alta do dólar foi de só 2,6%, cerca de 0,3 ponto no IPCA.",
+     "numeros": [
+      "2,6%",
+      "0,3 ponto"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz dolar",
+     "saida": "O dólar foi de R$ 5,5350 em 24/12/2025 para R$ 5,6779 em 24/12/2026: alta de 2,6% em 12 meses.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "O dólar foi de R$ 5,5350 em 24/12/2025 para R$ 5,6779 em 24/12/2026: alta de 2,6% em 12 meses.\nPelas contas do Banco Central (repasse de 0,10 para o IPCA em quatro trimestres, Relatório de Política Monetária de março de 2026), cada 10% de alta do dólar sobe o IPCA em cerca de 1 ponto em um ano. Uma alta de 2,6%, se não voltar, sobe o IPCA em cerca de 0,3 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 0,30 mais caros do que ficariam sem essa mudança do dólar.\nForça: média. É a estimativa do próprio Banco Central, uma média de muitos anos; o repasse muda com o momento da economia e com quanto a mudança do dólar parece durar. Pesa mais nos importados e no combustível.\n"
+     }
+    },
+    {
+     "id": "c12",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Selic, inflação esperada e dólar no site em dezembro.",
+     "numeros": [
+      "13,75",
+      "5,52"
+     ],
+     "comando": ".venv/bin/python src/conta.py depois 2026-09 --meses 3",
+     "saida": "2026-12: selic_meta 13,75; focus_ipca_12m 5,52; juro_real 7,80; juro_real_longo 7,49; dolar_ptax 5,6779",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Valores do mês e de depois (ibcbr_12m é o crescimento da prévia do PIB em 12 meses):\n2026-09: selic_meta 13,75; ipca_12m 4,58; focus_ipca_12m 4,60; juro_real 8,75; juro_real_longo 7,55; dolar_ptax 5,1809; ibcbr 109,82; desocupacao 5,20; divida_bruta 82,46; primario_12m 0,52; ibcbr_12m 0,9%\n2026-12: selic_meta 13,75; focus_ipca_12m 5,52; juro_real 7,80; juro_real_longo 7,49; dolar_ptax 5,6779\nRecessão (2 trimestres seguidos de queda do PIB) começando nos 12 meses seguintes: nenhuma\n"
+     }
+    },
+    {
+     "id": "c13",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O Focus de 18/12 espera Selic de 12,75% no fim de 2027, IPCA de 5,38% em 2027 e PIB de 0,60% em 2027.",
+     "numeros": [
+      "12,75",
+      "5,38",
+      "0,60"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-12-14",
+     "saida": "2026-12-18: Selic 2027: 12,75",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-12-18: Câmbio 2026: 5,68\n2026-12-18: Câmbio 2027: 5,55\n2026-12-18: Câmbio 2028: 5,60\n2026-12-18: Câmbio 2029: 5,61\n2026-12-18: Câmbio 2030: 5,70\n2026-12-18: IPCA 2026: 5,20\n2026-12-18: IPCA 2027: 5,38\n2026-12-18: IPCA 2028: 4,07\n2026-12-18: IPCA 2029: 4,00\n2026-12-18: IPCA 2030: 3,95\n2026-12-18: IPCA 12m: 5,52\n2026-12-18: PIB Total 2026: 1,69\n2026-12-18: PIB Total 2027: 0,60\n2026-12-18: PIB Total 2028: 1,60\n2026-12-18: PIB Total 2029: 1,97\n2026-12-18: PIB Total 2030: 2,00\n2026-12-18: Selic 2027: 12,75\n2026-12-18: Selic 2028: 11,00\n2026-12-18: Selic 2029: 10,50\n2026-12-18: Selic 2030: 10,00\n2026-12-18: Selic 2031: 10,00\n"
+     }
+    },
+    {
+     "id": "c14",
+     "tipo": "documento",
+     "dono": "Federal Reserve (FOMC)",
+     "afirmacao": "Na projeção de dezembro, a mediana do juro do Fed é 4,6% no fim de 2027 (4,1% em setembro); o PIB de 2027 é 2,5%; o PCE de 2027, 2,4%.",
+     "numeros": [
+      "4.6",
+      "4.1",
+      "2.5",
+      "2.4"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "data": "2026-12-09",
+      "trecho": "Federal funds rate 4.1 4.6 4.1 3.6 3.4 4.1 4.6–4.9 3.9–4.6 3.4–3.9 3.1–3.6 3.4 4.1 3.6–4.9 3.6–4.9 3.1–4.1 3.0–4.0 September projection 4.1 4.1 3.9 3.6 3.2"
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c15",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "No último corte da Selic (setembro de 2026), a expectativa de inflação ficou 1,60 ponto acima da meta, com pausa ainda em curso e expectativa 0,92 ponto mais alta 3 meses depois.",
+     "numeros": [
+      "1,60",
+      "0,92",
+      "4,60%"
+     ],
+     "comando": ".venv/bin/python src/conta.py pausas",
+     "saida": "último corte em 2026-09 (Selic 13,75%): expectativa 4,60% (meta 3,00%, distância 1,60), IPCA 12 meses 4,58%, juro real 8,7%; expectativa 1 mês depois +0,36 ponto, 3 meses depois +0,92 ponto; ainda parada (3 mês(es) com dado depois do corte).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Cada vez que o Banco Central cortou a Selic e a deixou parada pelo menos nos 2 meses seguintes (ou até o último mês da série). 'Expectativa' é a inflação que os bancos esperam para os 12 meses seguintes (Focus), no fim do mês; 'meta' é o centro da meta de inflação desses mesmos 12 meses (a média das metas de cada ano, pelo número de meses); a distância é expectativa menos meta.\núltimo corte em 2002-03 (Selic 18,50%): expectativa 4,81% (meta 3,62%, distância 1,18), IPCA 12 meses 7,75%, juro real 13,1%; expectativa 1 mês depois -0,24 ponto, 3 meses depois -0,28 ponto; depois: corte 4 meses depois do último corte; o ciclo foi até 2002-07 e levou a Selic a 18,00% (-0,50 ponto(s)).\núltimo corte em 2002-07 (Selic 18,00%): expectativa 4,73% (meta 3,79%, distância 0,94), IPCA 12 meses 7,51%, juro real 12,7%; expectativa 1 mês depois +0,51 ponto, 3 meses depois +3,71 ponto; depois: alta 3 meses depois do último corte; o ciclo foi até 2003-02 e levou a Selic a 26,50% (+8,50 ponto(s)).\núltimo corte em 2003-12 (Selic 16,50%): expectativa 5,95% (meta 5,50%, distância 0,45), IPCA 12 meses 9,30%, juro real 10,0%; expectativa 1 mês depois -0,10 ponto, 3 meses depois -0,47 ponto; depois: corte 3 meses depois do último corte; o ciclo foi até 2004-04 e levou a Selic a 16,00% (-0,50 ponto(s)).\núltimo corte em 2004-04 (Selic 16,00%): expectativa 5,54% (meta 5,17%, distância 0,37), IPCA 12 meses 5,26%, juro real 9,9%; expectativa 1 mês depois +0,28 ponto, 3 meses depois +0,56 ponto; depois: alta 5 meses depois do último corte; o ciclo foi até 2005-05 e levou a Selic a 19,75% (+3,75 ponto(s)).\núltimo corte em 2007-09 (Selic 11,25%): expectativa 3,84% (meta 4,50%, distância -0,66), IPCA 12 meses 4,15%, juro real 7,1%; expectativa 1 mês depois -0,01 ponto, 3 meses depois +0,44 ponto; depois: alta 7 meses depois do último corte; o ciclo foi até 2008-09 e levou a Selic a 13,75% (+2,50 ponto(s)).\núltimo corte em 2009-07 (Selic 8,75%): expectativa 4,08% (meta 4,50%, distância -0,42), IPCA 12 meses 4,50%, juro real 4,5%; expectativa 1 mês depois -0,01 ponto, 3 meses depois +0,21 ponto; depois: alta 9 meses depois do último corte; o ciclo foi até 2011-07 e levou a Selic a 12,50% (+3,75 ponto(s)).\núltimo corte em 2012-10 (Selic 7,25%): expectativa 5,37% (meta 4,50%, distância 0,87), IPCA 12 meses 5,45%, juro real 1,8%; expectativa 1 mês depois +0,02 ponto, 3 meses depois +0,10 ponto; depois: alta 6 meses depois do último corte; o ciclo foi até 2015-07 e levou a Selic a 14,25% (+7,00 ponto(s)).\núltimo corte em 2018-03 (Selic 6,50%): expectativa 3,95% (meta 4,44%, distância -0,49), IPCA 12 meses 2,68%, juro real 2,5%; expectativa 1 mês depois +0,16 ponto, 3 meses depois +0,07 ponto; depois: corte 17 meses depois do último corte; o ciclo foi até 2020-08 e levou a Selic a 2,00% (-4,50 ponto(s)).\núltimo corte em 2020-08 (Selic 2,00%): expectativa 3,03% (meta 3,83%, distância -0,80), IPCA 12 meses 2,44%, juro real -1,0%; expectativa 1 mês depois +0,20 ponto, 3 meses depois +0,81 ponto; depois: alta 7 meses depois do último corte; o ciclo foi até 2022-08 e levou a Selic a 13,75% (+11,75 ponto(s)).\núltimo corte em 2024-05 (Selic 10,50%): expectativa 3,64% (meta 3,00%, distância 0,64), IPCA 12 meses 3,93%, juro real 6,6%; expectativa 1 mês depois -0,03 ponto, 3 meses depois +0,23 ponto; depois: alta 4 meses depois do último corte; o ciclo foi até 2025-06 e levou a Selic a 15,00% (+4,50 ponto(s)).\núltimo corte em 2026-09 (Selic 13,75%): expectativa 4,60% (meta 3,00%, distância 1,60), IPCA 12 meses 4,58%, juro real 8,7%; expectativa 1 mês depois +0,36 ponto, 3 meses depois +0,92 ponto; ainda parada (3 mês(es) com dado depois do corte).\n"
+     }
+    },
+    {
+     "id": "c16",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A inflação esperada (Focus, 12 meses) é 5,5%, acima do teto de 4,5%, e a Selic descontada a inflação esperada rende 7,8% ao ano.",
+     "numeros": [
+      "5,5%",
+      "4,5%",
+      "7,8%"
+     ],
+     "comando": "",
+     "saida": "Os bancos (Focus) esperam que os preços subam 5,5% nos próximos 12 meses, contra 4,6% em setembro. ... está acima do teto da meta do Banco Central, de 4,5%.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c17",
+     "tipo": "documento",
+     "dono": "S&P Global Ratings (via StockAnalysis, site fora da lista: só pista)",
+     "afirmacao": "A ação de rating da S&P é de 22/12, com perspectiva negativa. A Nvidia garantiu até US$ 118 bi de obrigações de parceiros, sem ter pago nada até agora (segundo o site). Só pista; não sustenta frase.",
+     "numeros": [
+      "US$ 118B",
+      "22/12"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "stockanalysis.com",
+      "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+      "data": "2026-12-22",
+      "trecho": "At the end of October, it had guaranteed up to $118B of its partners' obligations on data center projects, including $105B for SB Energy tied to an OpenAI data center site in Ohio."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": false,
+      "classe": "dono"
+     }
+    },
+    {
+     "id": "c18",
+     "tipo": "documento",
+     "dono": "Morgan Stanley (via Valor)",
+     "afirmacao": "O Morgan Stanley vê o real barato depois da alta do dólar e espera valorização em 2027, mas avisa que o risco fiscal segue como ponto fraco.",
+     "numeros": [
+      "2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+      "data": "2026-12-26",
+      "trecho": "Morgan Stanley aposta no real em 2027, mas alerta para a fragilidade das contas"
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c101",
+     "tipo": "documento",
+     "dono": "Bureau of Economic Analysis (BEA), Departamento de Comércio dos EUA",
+     "afirmacao": "O índice de preços PCE dos EUA subiu 3,8% em 12 meses até novembro de 2026 (3,4% sem alimentos e energia), segundo divulgação do BEA de 23/12/2026. É esta a origem dos 3,8% da ficha, e não o CPI.",
+     "numeros": [
+      "3.8 percent",
+      "3.4 percent",
+      "0.1 percent"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Bureau of Economic Analysis (BEA)",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "data": "2026-12-23",
+      "trecho": "From the same month one year ago, the PCE price index for November increased 3.8 percent . Excluding food and energy, the PCE price index increased 3.4 percent from one year ago."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c102",
+     "tipo": "documento",
+     "dono": "Bureau of Labor Statistics (BLS), Departamento do Trabalho dos EUA",
+     "afirmacao": "O CPI dos EUA subiu 3,7% em 12 meses até novembro de 2026 e caiu 0,1% no mês, com a gasolina 8,6% mais barata (BLS, 10/12/2026).",
+     "numeros": [
+      "3.7 percent",
+      "0.1 percent",
+      "8.6 percent",
+      "2.9 percent"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Bureau of Labor Statistics (BLS)",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "data": "2026-12-10",
+      "trecho": "The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September, the U.S. Bureau of Labor Statistics reported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment."
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c103",
+     "tipo": "documento",
+     "dono": "Donald Trump (post na Truth Social, relatado pela AFP/Folha)",
+     "afirmacao": "No domingo (27/12), Trump escreveu na Truth Social que o Fed é o maior e mais perigoso inimigo do país e pediu a menor taxa de juros do mundo; o post repete outro de 23/12, que dizia que o maior problema não é a China, e sim o Fed.",
+     "numeros": [
+      "27",
+      "23 de dezembro"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha de S.Paulo (AFP)",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+      "data": "2026-12-27",
+      "trecho": "A publicação de Trump no domingo reiterou uma declaração feita na semana anterior; em 23 de dezembro, ele escreveu: \"O maior problema que temos não é a China; é o Fed, com seus aumentos ridículos nas taxas de juros!\""
+     },
+     "troca": "",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Pimco (Thiago Carlos, gestor de portfólio)",
+     "afirmacao": "A Pimco, pelo gestor Thiago Carlos, diz que o governo tem equipe econômica \"crível\" e medidas fiscais \"encorajadoras\", mas que o Brasil precisa ir além dos anúncios e entregar reformas fiscais estruturais.",
+     "numeros": [
+      "US$ 2,33 trilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/pimco-brasil-precisa-ir-alem-dos-anuncios-no-campo-fiscal-1.ghtml",
+      "data": "2026-12-27",
+      "trecho": "“o Brasil precisa ir além dos anúncios e entregar reformas fiscais estruturais que coloquem a dívida pública numa trajetória sustentável”. É o que defende Thiago Carlos , gestor de portfólio da Pimco"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "BNP Paribas (Fernanda Guardado)",
+     "afirmacao": "Segundo o Valor, o BNP Paribas projeta real com desempenho pior que o dos pares emergentes e vê pouco espaço para cortes de juros, com atividade fraca, inflação pressionada e fragilidade fiscal.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/encruzilhada-fiscal-afasta-brasil-das-apostas-preferidas-do-bnp-paribas.ghtml",
+      "data": "2026-12-27",
+      "trecho": "Banco francês projeta desempenho inferior do real em relação aos pares emergentes e vê pouco espaço para cortes de juros diante da combinação de atividade fraca, inflação pressionada e fragilidade fiscal"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "documento",
+     "dono": "Morgan Stanley (Ioana Zamfir)",
+     "afirmacao": "O Morgan Stanley projeta dólar a R$ 5,25 na mínima de 2027 e diz que uma melhora modesta do quadro fiscal pode destravar valorização expressiva do real.",
+     "numeros": [
+      "R$ 5,25"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+      "data": "2026-12-26",
+      "trecho": "Banco americano projeta dólar a R$ 5,25 na mínima de 2027 e avalia que uma melhora relativamente modesta das perspectivas fiscais pode destravar uma valorização expressiva da moeda brasileira"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Morgan Stanley (Ioana Zamfir)",
+     "afirmacao": "A diretora de estratégia macro para a América Latina do Morgan Stanley, Ioana Zamfir, diz ver bem as apostas no real, mas avalia que os riscos fiscais possam levar o dólar de novo a patamares acima de R$ 6.",
+     "numeros": [
+      "R$ 6"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+      "data": "2026-12-26",
+      "trecho": "a diretora de estratégia macro para a América Latina do Morgan Stanley , Ioana Zamfir , diz ver com bons olhos as apostas na moeda brasileira, embora avalie que os riscos fiscais possam levar o dólar novamente a patamares acima de R$ 6."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A mínima de R$ 5,25 do Morgan Stanley fica 7,6% abaixo do dólar de R$ 5,68 de 24/12.",
+     "numeros": [
+      "-7,6"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"(5.25/5.68-1)*100\"",
+     "saida": "(5.25/5.68-1)*100 = -7,5704 (com 3 casas: -7,570; com 2 casas: -7,57; com 1 casa: -7,6)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "(5.25/5.68-1)*100 = -7,5704 (com 3 casas: -7,570; com 2 casas: -7,57; com 1 casa: -7,6)\n"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "R$ 6 por dólar seria 5,6% acima dos R$ 5,68 de 24/12.",
+     "numeros": [
+      "5,6"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"(6/5.68-1)*100\"",
+     "saida": "(6/5.68-1)*100 = 5,6338 (com 3 casas: 5,634; com 2 casas: 5,63; com 1 casa: 5,6)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "(6/5.68-1)*100 = 5,6338 (com 3 casas: 5,634; com 2 casas: 5,63; com 1 casa: 5,6)\n"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "voz: frases quase todas do mesmo tamanho; uma curta depois de uma longa fecha a ideia",
+      "o texto tem 224 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "fed_juros_eua",
+     "lente": "o_que_mudaria"
+    },
+    {
+     "historia": "desconfianca_eleicao",
+     "lente": "o_que_mudaria"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-06",
+     "titulo": "Dólar e juro longo devolvem parte do alívio com Trabuco"
+    }
+   ],
+   "titulo": "S&P reduz nota de crédito da Nvidia [c3]",
+   "texto": "A S&P reduziu a nota da Nvidia, e o seguro contra calote de empresas de inteligência artificial bateu recorde em 2026 [c3, c5]. O Copom já havia apontado esses riscos [c8]. O rebaixamento, noticiado no sábado, teve como motivo principal problemas de governança [c3]. O recorde do seguro foi relatado ontem, quando Trump também cobrou juros menores do Fed, sem anunciar medida [c5, c103]. Ele chamou o banco central americano de “o maior e mais perigoso inimigo do nosso país” [c7, c103].\n\nO Fed decide os juros dos EUA e os elevou a 4% a 4,25% em 9 de dezembro para conter a inflação [c1, c2]. Se o receio sobre empresas de IA endividadas provocar queda mais ampla das ações, pode aumentar a procura por segurança nos EUA [c4, c5, c8]. Juros americanos maiores também podem encarecer o dólar [c8]. Uma alta persistente pressiona os preços e dificulta cortar a Selic com a inflação esperada acima do teto da meta [c10, c16]. O dólar de R$ 5,68 em 24 de dezembro antecede essas notícias, cujo efeito aqui ainda não foi medido [c11, c12].\n\nO Morgan Stanley, em avaliação publicada no sábado, espera valorização do real em 2027, mas alerta para a fragilidade das contas públicas [c18]. Ontem, o BNP Paribas projetou desempenho do real pior que o de outras moedas emergentes e pouco espaço para cortar juros [c602]. Thiago Carlos, gestor da Pimco, cobrou ontem “ir além dos anúncios e entregar reformas fiscais estruturais” [c601].",
+   "argumento": "Os sinais de risco nos EUA podem dificultar cortes da Selic se encarecerem persistentemente o dólar e pressionarem os preços, mas seu efeito no Brasil ainda não foi medido.",
+   "porque": "Segundo o relato do Valor, a S&P rebaixou a Nvidia principalmente por problemas de governança.",
+   "pressao": "mercado",
+   "duracao_s": 916
+  },
+  "termina_em": "mercado",
+  "pergunta": "dolar-alto"
+ }
+}
