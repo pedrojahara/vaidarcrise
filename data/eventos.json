@@ -31063,12 +31063,650 @@
     "titulo": "Custo de proteção contra calote de empresas de IA bate recorde",
     "url": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
     "publicado_em": "2026-12-27T20:04+00:00"
+   },
+   {
+    "veiculo": "Valor",
+    "titulo": "FT: Custo do seguro contra calote da dívida de empresas de IA dispara e atinge nível recorde",
+    "url": "https://valor.globo.com/empresas/noticia/2026/12/28/ft-custo-do-seguro-contra-calote-da-dvida-de-empresas-de-ia-dispara-e-atinge-nvel-recorde.ghtml",
+    "publicado_em": "2026-12-28T12:50+00:00"
    }
   ],
   "cobertura": {
    "manchetes": 1,
    "jornais": [
     "Poder360"
+   ]
+  },
+  "pontos": 0.5
+ },
+ {
+  "id": "ev-20261229-01",
+  "data": "2026-12-28",
+  "titulo_evento": "Atraso nas dívidas e endividamento das famílias batem recorde em novembro",
+  "estagio": "dado",
+  "origem": "dados",
+  "fator": "credito",
+  "direcao": 1,
+  "magnitude": 2,
+  "ja_no_preco": false,
+  "porque": "Segundo o Banco Central, mais gente atrasa as contas e o uso do rotativo do cartão chegou a R$ 425 bilhões no ano. Com a renda tomada por dívida, as famílias compram menos e o varejo sente.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "credito_inadimplencia",
+  "tema_novo": "",
+  "marco": true,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Estadão",
+   "Folha",
+   "g1"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Estadão",
+    "titulo": "Inadimplência e endividamento batem recorde, aponta Banco Central",
+    "url": "https://www.estadao.com.br/economia/inadimplencia-e-endividamento-batem-recorde-aponta-banco-central/",
+    "publicado_em": "2026-12-28T21:02+00:00"
+   },
+   {
+    "veiculo": "g1",
+    "titulo": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+    "publicado_em": "2026-12-28T11:55+00:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "Inadimplência e endividamento das famílias batem recorde em novembro, segundo BC",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-e-endividamento-das-familias-batem-recorde-em-novembro-segundo-bc.shtml",
+    "publicado_em": "2026-12-28T09:53-03:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "Inadimplência volta a crescer e deve se manter elevada em 2027, dizem analistas",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-volta-a-crescer-e-deve-se-manter-elevada-em-2027-dizem-analistas.shtml",
+    "publicado_em": "2026-12-28T23:00-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 4,
+   "jornais": [
+    "Estadão",
+    "Folha",
+    "g1"
+   ]
+  },
+  "pontos": 2.0
+ },
+ {
+  "id": "ev-20261229-02",
+  "data": "2026-12-28",
+  "titulo_evento": "Mercado passa a ver recessão técnica no Brasil no fim de 2026",
+  "estagio": "previsao",
+  "origem": "dados",
+  "fator": "atividade",
+  "direcao": 1,
+  "magnitude": 2,
+  "ja_no_preco": false,
+  "porque": "Analistas refizeram as contas e agora esperam queda do PIB em dois trimestres seguidos. A previsão pesa sobre a confiança de empresas e consumidores, que adiam compras e investimentos.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "ritmo_emprego",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": true,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Estadão"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Estadão",
+    "titulo": "Mercado refaz projeções e passa a ver ‘recessão técnica’ no Brasil no fim deste ano",
+    "url": "https://www.estadao.com.br/economia/mercado-projecoes-recessao-tecnica/",
+    "publicado_em": "2026-12-28T21:00+00:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 1,
+   "jornais": [
+    "Estadão"
+   ]
+  },
+  "pontos": 1.0
+ },
+ {
+  "id": "ev-20261229-03",
+  "data": "2026-12-28",
+  "titulo_evento": "Focus eleva inflação de 2026 para 5,21% e reduz o PIB para 1,67%",
+  "estagio": "dado",
+  "origem": "banco_central",
+  "fator": "juro",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": true,
+  "porque": "Os bancos ouvidos pelo Banco Central veem preços subindo acima do teto da meta e crescimento um pouco menor. Com inflação alta, o Banco Central tem menos espaço para baixar a Selic e aliviar o crédito.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "juro_inflacao",
+  "tema_novo": "",
+  "marco": true,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Agência Brasil",
+   "Estadão",
+   "Folha",
+   "Gazeta do Povo"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Agência Brasil",
+    "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+    "publicado_em": "2026-12-28T15:13-03:00"
+   },
+   {
+    "veiculo": "Gazeta do Povo",
+    "titulo": "Mercado eleva previsão de inflação para 5,21% em 2026 e reduz estimativa do PIB",
+    "url": "https://www.gazetadopovo.com.br/economia/mercado-eleva-previsao-de-inflacao-para-521-em-2026-e-reduz-estimativa-do-pib/",
+    "publicado_em": "2026-12-28T14:41+00:00"
+   },
+   {
+    "veiculo": "Estadão",
+    "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
+    "url": "https://www.estadao.com.br/economia/focus-mercado-financeiro-projecao-fechamento-inflacao-2026/",
+    "publicado_em": "2026-12-28T13:14+00:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/analistas-preveem-inflacao-maior-e-pib-menor-em-2026-na-ultima-pesquisa-focus-do-ano.shtml",
+    "publicado_em": "2026-12-28T10:04-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 4,
+   "jornais": [
+    "Agência Brasil",
+    "Estadão",
+    "Folha",
+    "Gazeta do Povo"
+   ]
+  },
+  "pontos": 0.5
+ },
+ {
+  "id": "ev-20261229-04",
+  "data": "2026-12-28",
+  "titulo_evento": "Tesouro prevê dívida bruta de 92,1% do PIB em 2031, 4 pontos acima de junho",
+  "estagio": "previsao",
+  "origem": "politica",
+  "fator": "contas",
+  "direcao": 1,
+  "magnitude": 2,
+  "ja_no_preco": false,
+  "porque": "O Tesouro estima que a dívida só recua em 2032, mesmo com as metas cumpridas, e que faltam cerca de 1% do PIB por ano de ajuste. Dívida maior mantém alto o juro que o governo paga e pesa sobre o crédito.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "contas_governo",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Estadão",
+   "Folha",
+   "Poder360"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Estadão",
+    "titulo": "Tesouro piora projeção e aponta pico da dívida pública em 2031, chegando a 92,1% do PIB",
+    "url": "https://www.estadao.com.br/economia/tesouro-piora-projecao-e-aponta-pico-da-divida-publica-em-2031-chegando-a-921-do-pib/",
+    "publicado_em": "2026-12-28T19:57+00:00"
+   },
+   {
+    "veiculo": "Poder360",
+    "titulo": "Dívida bruta chegará a 92,1% do PIB em 2031, diz Tesouro",
+    "url": "https://www.poder360.com.br/poder-economia/divida-bruta-chegara-a-921-do-pib-em-2031-diz-tesouro/",
+    "publicado_em": "2026-12-28T19:52+00:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "Dívida bruta do Brasil subirá em todo Lula 4 e atingirá 92,1% do PIB em 2031, mesmo com medidas, prevê Tesouro",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-subira-em-todo-lula-4-e-atingira-921-do-pib-em-2031-mesmo-com-medidas-preve-tesouro.shtml",
+    "publicado_em": "2026-12-28T17:09-03:00"
+   },
+   {
+    "veiculo": "Poder360",
+    "titulo": "Dívida pública deve subir 5,6 pontos percentuais do PIB em 2026",
+    "url": "https://www.poder360.com.br/poder-economia/divida-publica-deve-subir-56-pontos-percentuais-do-pib-em-2026/",
+    "publicado_em": "2026-12-28T19:45+00:00"
+   },
+   {
+    "veiculo": "Poder360",
+    "titulo": "Trabuco precisará de mais ajuste fiscal para cumprir metas",
+    "url": "https://www.poder360.com.br/poder-economia/trabuco-precisara-de-mais-ajuste-fiscal-para-cumprir-metas/",
+    "publicado_em": "2026-12-28T20:41+00:00"
+   },
+   {
+    "veiculo": "Estadão",
+    "titulo": "Tesouro: Mesmo com pacote fiscal, será preciso esforço adicional para atingir metas a partir de 2028",
+    "url": "https://www.estadao.com.br/economia/tesouro-mesmo-com-pacote-fiscal-sera-preciso-esforco-adicional-para-atingir-metas-a-partir-de-2028/",
+    "publicado_em": "2026-12-28T21:32+00:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 6,
+   "jornais": [
+    "Estadão",
+    "Folha",
+    "Poder360"
+   ]
+  },
+  "pontos": 2.0
+ },
+ {
+  "id": "ev-20261229-05",
+  "data": "2026-12-28",
+  "titulo_evento": "Governo propõe avaliar periodicamente R$ 547 bi em benefícios tributários",
+  "estagio": "anuncio",
+  "origem": "politica",
+  "fator": "contas",
+  "direcao": -1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "A proposta abre caminho para cortar benefícios que rendem pouco, o que ajudaria as contas. Sem corte definido ainda, o efeito sobre o PIB é pequeno.",
+  "decisor": "governo_federal",
+  "instrumento": "imposto",
+  "objetivo": "submeter os benefícios tributários a monitoramento e avaliação periódica de resultados",
+  "historia": "contas_governo",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Agência Brasil"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Agência Brasil",
+    "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+    "publicado_em": "2026-12-28T19:58-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 1,
+   "jornais": [
+    "Agência Brasil"
+   ]
+  },
+  "pontos": -0.15
+ },
+ {
+  "id": "ev-20261229-06",
+  "data": "2026-12-28",
+  "titulo_evento": "EUA atacam Cuba, dólar sobe 0,57% a R$ 5,68 e Bolsa fica estável",
+  "estagio": "dado",
+  "origem": "mundo",
+  "fator": "mercado",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "Os bombardeios americanos em Havana deixaram investidores mais cautelosos lá fora, e o dólar subiu aqui. O Ibovespa recuperou a queda da abertura e fechou em 166.996 pontos, com apoio de petroleiras.",
+  "decisor": "fora",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "nova",
+  "tema_novo": "ataque-eua-cuba",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Folha",
+   "InfoMoney",
+   "Poder360"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Poder360",
+    "titulo": "Dólar sobe 0,57% e Bolsa avança 0,01% após ofensiva dos EUA em Cuba",
+    "url": "https://www.poder360.com.br/poder-economia/dolar-sobe-057-e-bolsa-avanca-001-apos-ofensiva-dos-eua-em-cuba/",
+    "publicado_em": "2026-12-29T00:04+00:00"
+   },
+   {
+    "veiculo": "InfoMoney",
+    "titulo": "Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba",
+    "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
+    "publicado_em": "2026-12-28T20:32+00:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "Dólar sobe após ataque dos EUA a Cuba e acompanha exterior; Bolsa recua",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-apos-ataque-dos-eua-a-cuba-em-linha-com-exterior.shtml",
+    "publicado_em": "2026-12-28T09:43-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 7,
+   "jornais": [
+    "Folha",
+    "Gazeta do Povo",
+    "InfoMoney",
+    "Poder360",
+    "Valor",
+    "g1"
+   ]
+  },
+  "pontos": 1.0
+ },
+ {
+  "id": "ev-20261229-07",
+  "data": "2026-12-28",
+  "titulo_evento": "Juros futuros longos sobem com risco geopolítico e Tesouro Direto acompanha",
+  "estagio": "dado",
+  "origem": "dados",
+  "fator": "mercado",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "O juro que o governo paga para se financiar por muitos anos subiu um pouco com a tensão externa, em dia de pouca negociação. Juro longo mais alto encarece o crédito para quem investe.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "desconfianca_eleicao",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "InfoMoney",
+   "Valor"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Valor",
+    "titulo": "Juros futuros longos têm leve alta com aumento de risco geopolítico",
+    "url": "https://valor.globo.com/financas/noticia/2026/12/28/juros-futuros-tem-leve-alta-com-cautela-externa-apos-ataque-dos-eua-a-cuba.ghtml",
+    "publicado_em": "2026-12-28T12:33+00:00"
+   },
+   {
+    "veiculo": "InfoMoney",
+    "titulo": "Taxas do Tesouro Direto reduzem alta em sessão marcada por ataque dos EUA a Cuba",
+    "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/",
+    "publicado_em": "2026-12-28T18:56+00:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 2,
+   "jornais": [
+    "InfoMoney",
+    "Valor"
+   ]
+  },
+  "pontos": 1.0
+ },
+ {
+  "id": "ev-20261229-08",
+  "data": "2026-12-28",
+  "titulo_evento": "Bolsas de Nova York caem com ataque a Cuba e novas restrições a chips",
+  "estagio": "dado",
+  "origem": "mundo",
+  "fator": "externo",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "A Nasdaq caiu 0,38% com a incerteza sobre os chips e a tensão entre EUA e Cuba. Se a queda das ações de tecnologia continuar, o dinheiro estrangeiro pode deixar o Brasil.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "fed_juros_eua",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Gazeta do Povo",
+   "InfoMoney",
+   "Valor"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Valor",
+    "titulo": "Bolsas de NY caem após ataque dos EUA a Cuba e preocupações com restrições a chips",
+    "url": "https://valor.globo.com/financas/noticia/2026/12/28/bolsas-de-ny-caem-apos-ataque-dos-eua-a-cuba-e-preocupacoes-com-restricoes-a-chips.ghtml",
+    "publicado_em": "2026-12-28T22:00+00:00"
+   },
+   {
+    "veiculo": "InfoMoney",
+    "titulo": "Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips",
+    "url": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/",
+    "publicado_em": "2026-12-28T21:53+00:00"
+   },
+   {
+    "veiculo": "Gazeta do Povo",
+    "titulo": "Ofensiva contra Cuba azeda a abertura em Nova York e puxa cruzeiros e chips para baixo",
+    "url": "https://www.gazetadopovo.com.br/economia/ofensiva-contra-cuba-azeda-a-abertura-em-nova-york-e-puxa-cruzeiros-e-chips-para-baixo/",
+    "publicado_em": "2026-12-28T14:50+00:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 4,
+   "jornais": [
+    "Folha",
+    "Gazeta do Povo",
+    "InfoMoney",
+    "Valor"
+   ]
+  },
+  "pontos": 1.0
+ },
+ {
+  "id": "ev-20261229-09",
+  "data": "2026-12-28",
+  "titulo_evento": "Banco Central cria regras para crédito oferecido no Pix, válidas de julho de 2027",
+  "estagio": "decidido",
+  "origem": "banco_central",
+  "fator": "credito",
+  "direcao": -1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "Os bancos terão de mostrar o custo total e esperar 24 horas após o consentimento. A regra ajuda o consumidor a comparar juros, mas pouco muda o volume de crédito.",
+  "decisor": "banco_central",
+  "instrumento": "preco_regulacao",
+  "objetivo": "ampliar a transparência, a segurança e a proteção ao consumidor em empréstimos pelo Pix",
+  "historia": "credito_inadimplencia",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Agência Brasil",
+   "Estadão",
+   "Folha",
+   "InfoMoney",
+   "Valor"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Estadão",
+    "titulo": "BC estabelece requisitos mínimos para oferta de crédito em transações Pix",
+    "url": "https://www.estadao.com.br/economia/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix/",
+    "publicado_em": "2026-12-28T18:51+00:00"
+   },
+   {
+    "veiculo": "InfoMoney",
+    "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
+    "url": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/",
+    "publicado_em": "2026-12-28T18:49+00:00"
+   },
+   {
+    "veiculo": "Valor",
+    "titulo": "BC divulga regras para ampliar proteção dos usuários do Pix",
+    "url": "https://valor.globo.com/financas/noticia/2026/12/28/bc-divulga-regras-para-ampliar-proteo-dos-usurios-do-pix.ghtml",
+    "publicado_em": "2026-12-28T18:32+00:00"
+   },
+   {
+    "veiculo": "Agência Brasil",
+    "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+    "publicado_em": "2026-12-28T18:08-03:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "BC determina que bancos divulguem custo total de empréstimo com Pix",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-determina-que-bancos-divulguem-custo-total-de-emprestimo-com-pix.shtml",
+    "publicado_em": "2026-12-28T17:34-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 5,
+   "jornais": [
+    "Agência Brasil",
+    "Estadão",
+    "Folha",
+    "InfoMoney",
+    "Valor"
+   ]
+  },
+  "pontos": -1.0
+ },
+ {
+  "id": "ev-20261229-10",
+  "data": "2026-12-28",
+  "titulo_evento": "Bancos preveem crédito crescendo 6,9% em 2027, abaixo dos 8% de 2026",
+  "estagio": "previsao",
+  "origem": "dados",
+  "fator": "credito",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "Segundo 18 bancos ouvidos pela Febraban, juros altos e atrasos recordes vão frear o empréstimo. Com menos crédito, famílias e empresas compram e investem menos.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "credito_inadimplencia",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Folha",
+   "InfoMoney"
+  ],
+  "fontes": [
+   {
+    "veiculo": "InfoMoney",
+    "titulo": "Crédito passará por mais desaceleração em 2027, alertam bancos",
+    "url": "https://www.infomoney.com.br/economia/pesquisa-febraban-desaceleracao-credito-2026-2027/",
+    "publicado_em": "2026-12-28T17:37+00:00"
+   },
+   {
+    "veiculo": "Folha",
+    "titulo": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/credito-vai-desacelerar-em-2027-em-meio-a-juros-e-inadimplencia-elevados-dizem-bancos.shtml",
+    "publicado_em": "2026-12-28T04:00-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 2,
+   "jornais": [
+    "Folha",
+    "InfoMoney"
+   ]
+  },
+  "pontos": 1.0
+ },
+ {
+  "id": "ev-20261229-11",
+  "data": "2026-12-28",
+  "titulo_evento": "Recuperações judiciais no agro crescem 57,5% em um ano e chegam a 1.416",
+  "estagio": "dado",
+  "origem": "dados",
+  "fator": "credito",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "A crise de crédito levou mais produtores rurais a pedir recuperação judicial. Produtor endividado investe menos em máquinas e insumos, e isso pesa sobre a safra e o comércio do interior.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "credito_inadimplencia",
+  "tema_novo": "",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "InfoMoney"
+  ],
+  "fontes": [
+   {
+    "veiculo": "InfoMoney",
+    "titulo": "Recuperações judiciais no agro crescem 57,5% em um ano e já somam 1.416 empresas",
+    "url": "https://www.infomoney.com.br/business/flexibilizacao-na-legislacao-impulsiona-recuperacoes-judiciais-no-agro-em-2026/",
+    "publicado_em": "2026-12-28T08:00+00:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 1,
+   "jornais": [
+    "InfoMoney"
+   ]
+  },
+  "pontos": 0.5
+ },
+ {
+  "id": "ev-20261229-12",
+  "data": "2026-12-28",
+  "titulo_evento": "China deve cortar gastos em infraestrutura pela primeira vez em anos",
+  "estagio": "previsao",
+  "origem": "mundo",
+  "fator": "externo",
+  "direcao": 1,
+  "magnitude": 1,
+  "ja_no_preco": false,
+  "porque": "Menos obras na China reduzem a compra de minério e outros produtos que o Brasil exporta. Isso pode baixar os preços e a receita do país com exportações.",
+  "decisor": "nenhum",
+  "instrumento": "nenhum",
+  "objetivo": "",
+  "historia": "nova",
+  "tema_novo": "china-infraestrutura",
+  "marco": false,
+  "previsao_virou": false,
+  "sem_medida": false,
+  "chance_aprovacao": null,
+  "veiculos": [
+   "Folha"
+  ],
+  "fontes": [
+   {
+    "veiculo": "Folha",
+    "titulo": "China freia gastos em infraestrutura em meio a temores de desaceleração econômica",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/china-freia-gastos-em-infraestrutura-em-meio-a-temores-de-desaceleracao-economica.shtml",
+    "publicado_em": "2026-12-28T11:22-03:00"
+   }
+  ],
+  "cobertura": {
+   "manchetes": 1,
+   "jornais": [
+    "Folha"
    ]
   },
   "pontos": 0.5
