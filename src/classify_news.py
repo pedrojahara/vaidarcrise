@@ -291,6 +291,21 @@ def chamar_claude_direto(system: str, prompt: str, schema: dict, budget_usd: flo
     return _chamar_claude(system, prompt, schema, budget_usd, etapa, None, None, timeout, mod)
 
 
+def _token_longo() -> str | None:
+    """O token de longa duração do Claude (`claude setup-token`), o mesmo dos relatórios de investimento: o login do
+    Claude no Mac expira e derruba o texto do dia. O valor fica só no .env de lá e nunca é copiado para cá. Sem o
+    arquivo ou sem a linha (na nuvem, por exemplo), vale o login normal do Claude."""
+    arq = Path(os.environ.get("VDC_CLAUDE_ENV", "/Users/pedrojahara/Development/Pessoal/investing/.env"))
+    try:
+        linhas = arq.read_text().splitlines()
+    except (OSError, UnicodeDecodeError):
+        return None
+    for l in linhas:
+        if l.startswith("CLAUDE_CODE_OAUTH_TOKEN="):
+            return l.split("=", 1)[1].strip().strip("\"'").strip() or None
+    return None
+
+
 def _chamar_claude(system: str, prompt: str, schema: dict, budget_usd: float, etapa: str,
                    ferramentas: list[str] | None, permitidas: list[str] | None, timeout: int,
                    mod: str | None = None) -> dict:
@@ -298,6 +313,8 @@ def _chamar_claude(system: str, prompt: str, schema: dict, budget_usd: float, et
     meta = {"etapa": etapa, "motor": "claude", "modelo_pedido": mod, "prompt_sha256": hashlib.sha256((system + prompt).encode()).hexdigest(),
             "system_sha256": hashlib.sha256(system.encode()).hexdigest()}
     env = {k: v for k, v in os.environ.items() if not k.startswith(("CLAUDECODE", "CLAUDE_CODE_", "ANTHROPIC_"))}
+    if token := _token_longo():
+        env["CLAUDE_CODE_OAUTH_TOKEN"] = token
     cmd = [CLAUDE, "-p", "--safe-mode", "--tools", ",".join(ferramentas or []), "--output-format", "json",
            "--no-session-persistence", "--model", mod, "--max-budget-usd", str(budget_usd), "--system-prompt", system,
            "--json-schema", json.dumps(schema)]
