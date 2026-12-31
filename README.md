@@ -8,7 +8,10 @@ A metodologia está em [METODOLOGIA.md](METODOLOGIA.md), a regra da direção em
 
 ```
 launchd, de hora em hora (minuto 5) → run.sh --coletar
-  └─ src/fetch_news.py      RSS de 8 veículos + GDELT     → data/manchetes.json (acervo local, fora do git)
+  ├─ src/fetch_news.py      RSS de 8 veículos + GDELT     → data/manchetes.json (acervo local, fora do git)
+  └─ o_que_falta()          se a rodada do dia ficou pela metade, espera a rede voltar (olha a cada minuto) e publica e
+                            manda o que está pronto, sem limite de vezes, ou refaz o texto que faltou, até duas vezes.
+                            Uma data em logs/segurar deixa aquele dia parado até o Pedro decidir
 
 launchd, todo dia às 04h00 → run.sh   (uma publicação por dia; se o Mac dormir, roda ao acordar)
   ├─ src/fetch_data.py      BCB SGS, Focus, IBGE, Tesouro Direto e FMI (FRED) → data/raw/<dia>/indicadores.json
@@ -64,7 +67,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ./run.sh            # atualização do dia e publicação (pula se já houver uma hoje)
 ./run.sh --forcar   # publica de novo hoje
 ./run.sh --sem-llm  # só dados
-./run.sh --coletar  # só junta manchetes ao acervo
+./run.sh --coletar  # junta manchetes ao acervo e entrega o que faltou do dia
 .venv/bin/python src/build_site.py              # só regerar o site
 .venv/bin/python src/escreve_post.py                       # os dados do site que o texto do dia recebe, sem chamar o LLM
 .venv/bin/python src/fundo.py runs/<id>.json --grava         # refaz o texto do dia: pesquisa, segunda busca, esqueleto, texto e revisão (--offline na nuvem;
