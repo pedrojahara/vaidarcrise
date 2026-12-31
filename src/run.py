@@ -3,7 +3,7 @@
 O post muda de tipo com o dia (src/escreve_post.py, tipo_do_dia): o fato do dia de segunda a sábado e a pergunta da
 semana no domingo. É sempre um post por dia, nesta mesma atualização.
 
-Uso: python src/run.py             (atualização do dia; não faz nada se já houver uma hoje)
+Uso: python src/run.py             (atualização do dia; não faz nada se já houver uma hoje com a leitura das notícias)
      python src/run.py --coletar   (só junta manchetes ao acervo, sem LLM e sem publicar)
      python src/run.py --forcar    (atualiza mesmo que já haja uma hoje)
      python src/run.py --sem-llm   (só dados)
@@ -57,6 +57,10 @@ RODADAS_GUARDADAS = 40
 
 def _ler(p: Path, padrao):
     return json.loads(p.read_text()) if p.exists() else padrao
+
+
+def com_leitura(rodada: dict) -> bool:
+    return bool((rodada.get("llm") or {}).get("ok"))
 
 
 def _sha(p: Path) -> str:
@@ -141,9 +145,13 @@ def main() -> dict | None:
     acervo = acumular(args.horas)
     if args.coletar:
         return None
-    if not args.forcar and any(p.name.startswith(hoje.isoformat()) for p in RUNS.glob("*.json")):
-        print(f"já há atualização de {hoje.isoformat()}; nada a publicar (use --forcar)")
-        return None
+    de_hoje = sorted(RUNS.glob(f"{hoje.isoformat()}T*.json"))
+    if de_hoje and not args.forcar:
+        # A rodada que ficou sem a leitura das notícias (o Mac sem rede às 4h) não tem pauta, e só refazendo sai o texto.
+        if args.sem_llm or com_leitura(json.loads(de_hoje[-1].read_text())):
+            print(f"já há atualização de {hoje.isoformat()}; nada a publicar (use --forcar)")
+            return None
+        print(f"a rodada de {hoje.isoformat()} ficou sem a leitura das notícias; refaz")
 
     cfg = model.carregar_config()
     cal = model.carregar_calibracao()
@@ -153,6 +161,8 @@ def main() -> dict | None:
     # 1. A direção do risco: só dados. A conta dos 44 países (o PIB num ano ruim) segue calculada para a
     # página Como funciona, mas não decide nada no topo.
     todas_r = [json.loads(p.read_text()) for p in sorted(RUNS.glob("*.json"))]
+    # A rodada de hoje sem leitura não é a anterior desta: a novidade do dia se mede contra a de ontem.
+    todas_r = [r for r in todas_r if r["gerado_em"][:10] < hoje.isoformat() or com_leitura(r)]
     recentes_r = todas_r[-RODADAS_GUARDADAS:][::-1]
     ant = recentes_r[0] if recentes_r else None
     res = model.calcular(snap, cfg, cal, guardados(recentes_r))

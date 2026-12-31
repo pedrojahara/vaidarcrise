@@ -4,8 +4,8 @@
 # Uso manual: ./run.sh            (atualização do dia; se já houver uma hoje, só coleta)
 #             ./run.sh --forcar   (publica de novo hoje)
 #             ./run.sh --sem-llm  (só dados, sem ler notícias)
-#             ./run.sh --coletar  (só junta manchetes ao acervo local; sem git e sem publicar; e refaz a rodada
-#                                  do dia que não terminou, ver abaixo)
+#             ./run.sh --coletar  (junta manchetes ao acervo local; se a rodada do dia ficou pela metade, publica e manda
+#                                  o que está pronto ou refaz o que faltou, ver o_que_falta())
 set -u
 cd "$(dirname "$0")"
 export PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
@@ -41,25 +41,83 @@ rodando() {
   [[ -n "$(find logs/.rodada -maxdepth 0 -mmin -420 2>/dev/null)" ]]
 }
 
+rede() { curl -fsS -o /dev/null --max-time 20 https://github.com 2>/dev/null; }
+publica() {
+  local i
+  for i in 1 2 3 4; do
+    git push -q origin main && return 0
+    echo "push falhou (tentativa $i)"; sleep $((2 ** i))
+  done
+  return 1
+}
+# Há commit da rodada que não subiu (o Mac estava sem rede)? Com um commit feito à mão no meio, não: a coleta não
+# publica trabalho de ninguém, e a rodada das 4h leva tudo, como sempre.
+pendente() {
+  local s="$(git log --format=%s origin/main..main 2>/dev/null)"
+  [[ -n "$s" ]] && ! grep -qvE '^(Post de|Texto do dia conferido de) ' <<< "$s"
+}
+# O texto de hoje está pronto (a última rodada do dia tem o post)?
+texto_pronto() {
+  local r="$(ls runs/$(date +%Y-%m-%d)T*.json 2>/dev/null | tail -1)"
+  [[ -n "$r" ]] && jq -e '.post.ok == true' "$r" > /dev/null 2>&1
+}
+# As vezes que a rodada de hoje rodou de novo, sem contar as que o Mac terminou sem rede.
+feitas() {
+  local d=$(date +%Y-%m-%d) log="logs/run-$(date +%Y-%m).log" n s
+  n=$(grep -c "^=== ${d}T[^ ]* início (de novo" "$log" 2>/dev/null)
+  s=$(grep -c "^=== ${d}T[^ ]* sem rede no fim; esta vez não conta" "$log" 2>/dev/null)
+  echo $(( ${n:-0} - ${s:-0} ))
+}
+# Um dia que espera o Pedro: com a data numa linha de logs/segurar, a coleta não publica, não refaz e não manda nada.
+segurado() { grep -qx "$(date +%Y-%m-%d)" logs/segurar 2>/dev/null; }
+# O que falta hoje: "entregar" (o texto está pronto, ou há post que não subiu: só o push e o e-mail, sem limite de
+# vezes), "refazer" (não há texto: a rodada inteira, até duas vezes, entre 5h e 18h) ou nada.
+o_que_falta() {
+  local h=$((10#$(date +%H)))
+  segurado || rodando && return
+  if ! dia_completo && ! texto_pronto && (( h >= 5 && h < 18 && $(feitas) < 2 )); then echo refazer
+  elif pendente; then echo entregar
+  elif ! dia_completo && texto_pronto && (( h >= 5 && h < 20 )); then echo entregar
+  fi
+}
+# O e-mail não sai duas vezes: src/newsletter.py confere logs/envios.json e o nome do envio no Resend.
+entrega() {
+  mkdir logs/.rodada 2>/dev/null || return 0
+  trap 'rmdir logs/.rodada 2>/dev/null' EXIT
+  git pull --rebase --quiet origin main || { echo "entrega: git pull falhou; tenta na próxima hora"; return 1; }
+  if pendente; then
+    publica || { echo "entrega: o push falhou; tenta na próxima hora"; return 1; }
+    echo "entrega: o que faltava está no site"
+  fi
+  if texto_pronto && [[ "$(jq -r '.envio_diario' config/newsletter.json)" == "true" ]]; then
+    local chave
+    chave=$(security find-generic-password -a vaidarcrise -s vaidarcrise-resend -w 2>/dev/null) || { echo "entrega: a chave do Resend não está no Chaves"; return 1; }
+    RESEND_API_KEY="$chave" .venv/bin/python src/newsletter.py --hoje
+  fi
+}
+
 if [[ "${1:-}" == "--coletar" ]]; then
   exec >> "logs/coleta-$(date +%Y-%m).log" 2>&1
   echo "$(date '+%Y-%m-%dT%H:%M:%S%z') $(.venv/bin/python src/run.py --coletar | tail -1)"
-  # A rodada das 4h que não terminou (em 13/11/2026 o Mac ficou horas sem rede; uma rodada pode cair no meio) roda de
-  # novo aqui, na hora cheia, entre 5h e 17h, até duas vezes por dia, só com rede e sem outra rodada em andamento. A
-  # rodada inteira roda de novo, e o que já saiu não sai duas vezes: o post sai uma vez por dia (src/run.py), o e-mail
-  # também (src/newsletter.py), e o texto que faltou tenta de novo (o guarda de src/fundo.py --hoje).
-  hora=$((10#$(date +%H)))
-  if (( hora >= 5 && hora < 18 )) && ! dia_completo && ! rodando; then
-    feitas=$(grep -c "^=== $(date +%Y-%m-%d)T[^ ]* início (de novo" "logs/run-$(date +%Y-%m).log" 2>/dev/null)
-    if (( ${feitas:-0} >= 2 )); then
-      exit 0
-    elif ! curl -fsS -o /dev/null --max-time 20 https://github.com; then
-      echo "$(date '+%Y-%m-%dT%H:%M:%S%z') a rodada de hoje não terminou e o Mac está sem rede; tenta na próxima hora"
-    else
-      echo "$(date '+%Y-%m-%dT%H:%M:%S%z') a rodada de hoje não terminou; roda de novo (vez $(( ${feitas:-0} + 1 )))"
-      VDC_DE_NOVO=$(( ${feitas:-0} + 1 )) exec /bin/zsh ./run.sh
-    fi
+  # O dia que ficou pela metade (o Mac sem rede na rodada das 4h) se resolve aqui. Sem rede, espera por ela até perto
+  # da próxima coleta e olha a cada minuto: o que falta sai logo que o Mac reconecta.
+  falta=$(o_que_falta)
+  [[ -z "$falta" ]] && exit 0
+  if ! rede; then
+    echo "$(date '+%Y-%m-%dT%H:%M:%S%z') falta $falta e o Mac está sem rede; espera por ela"
+    fim=$(( $(date +%s) + ${VDC_ESPERA_S:-3120} ))
+    until rede; do
+      (( $(date +%s) >= fim )) && exit 0
+      sleep ${VDC_PASSO_S:-60}
+    done
+    falta=$(o_que_falta)  # a espera pode ter passado da hora, ou outra rodada pode ter resolvido
   fi
+  case "$falta" in
+    entregar) echo "$(date '+%Y-%m-%dT%H:%M:%S%z') falta entregar o de hoje"; entrega ;;
+    refazer)
+      echo "$(date '+%Y-%m-%dT%H:%M:%S%z') a rodada de hoje não terminou; roda de novo (vez $(( $(feitas) + 1 )))"
+      VDC_DE_NOVO=$(( $(feitas) + 1 )) exec /bin/zsh ./run.sh ;;
+  esac
   exit 0
 fi
 
@@ -72,7 +130,7 @@ if ! mkdir logs/.rodada 2>/dev/null; then
   fi
   touch logs/.rodada
 fi
-trap 'rmdir logs/.rodada 2>/dev/null' EXIT
+trap '[[ -n "${VDC_DE_NOVO:-}" ]] && ! rede && echo "=== $(date "+%Y-%m-%dT%H:%M:%S%z") sem rede no fim; esta vez não conta"; rmdir logs/.rodada 2>/dev/null' EXIT
 echo "=== $(date '+%Y-%m-%dT%H:%M:%S%z') início${VDC_DE_NOVO:+ (de novo, vez $VDC_DE_NOVO, porque a rodada de hoje não terminou)}"
 
 git pull --rebase --quiet origin main || echo "aviso: git pull falhou; seguindo com a cópia local"
@@ -91,12 +149,13 @@ if git diff --cached --quiet; then
   echo "nada mudou"
 else
   git commit -q -m "Post de $(date '+%d/%m/%Y'): risco ${direcao}"
-  for i in 1 2 3 4; do
-    git push -q origin main && break
-    echo "push falhou (tentativa $i)"; sleep $((2 ** i))
-  done
 fi
-echo "=== $(date '+%Y-%m-%dT%H:%M:%S%z') post publicado (direção ${direcao})"
+# Sobe também o commit de uma rodada anterior que ficou sem rede, mesmo quando nada mudou agora.
+if [[ -z "$(git log --format=%h origin/main..main)" ]] || publica; then
+  echo "=== $(date '+%Y-%m-%dT%H:%M:%S%z') post publicado (direção ${direcao})"
+else
+  echo "=== $(date '+%Y-%m-%dT%H:%M:%S%z') post pronto, mas não subiu; a coleta publica quando a rede voltar"
+fi
 
 # O site não cria página de pergunta sozinho: quando a rodada sente falta de uma (src/base_site.py, falta_pagina()),
 # o aviso fica no registro do dia e aparece como notificação no Mac, para o Pedro decidir.
@@ -123,10 +182,7 @@ if [[ "${1:-}" != "--sem-llm" ]]; then
   git add -A runs base/memoria docs
   if ! git diff --cached --quiet; then
     git commit -q -m "Texto do dia conferido de $(date '+%d/%m/%Y')"
-    for i in 1 2 3 4; do
-      git push -q origin main && break
-      echo "push falhou (tentativa $i)"; sleep $((2 ** i))
-    done
+    publica || aviso "o texto do dia não subiu"
   fi
 fi
 # O fato do dia por e-mail (src/newsletter.py): sai uma vez por dia, para a lista do Resend, depois que a página do dia
