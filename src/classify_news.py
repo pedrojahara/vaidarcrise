@@ -122,6 +122,10 @@ def chamar_codex(system: str, prompt: str, schema: dict, etapa: str, timeout: in
 
 
 MODELO_LLM = modelo("classificar")
+# O raciocínio das chamadas, dito aqui porque os prazos de cada etapa (src/investiga.py, src/fundo.py) foram medidos com
+# ele. O nível da configuração do Claude no Mac, feito para as conversas, vale também para o `claude -p` e passa por cima
+# do --effort; só o --settings da chamada passa por cima dele.
+RACIOCINIO_CLAUDE = json.dumps({"env": {"CLAUDE_CODE_EFFORT_LEVEL": "medium"}})
 _AJUDA: dict[str, str] = {}
 
 
@@ -317,7 +321,7 @@ def _chamar_claude(system: str, prompt: str, schema: dict, budget_usd: float, et
         env["CLAUDE_CODE_OAUTH_TOKEN"] = token
     cmd = [CLAUDE, "-p", "--safe-mode", "--tools", ",".join(ferramentas or []), "--output-format", "json",
            "--no-session-persistence", "--model", mod, "--max-budget-usd", str(budget_usd), "--system-prompt", system,
-           "--json-schema", json.dumps(schema)]
+           "--json-schema", json.dumps(schema), "--settings", RACIOCINIO_CLAUDE]
     if ferramentas:
         cmd += ["--allowedTools", ",".join(permitidas or ferramentas)]
         if _suporta("dontAsk"):
