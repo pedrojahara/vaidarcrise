@@ -13,4 +13,6 @@ Nada aqui publica, manda e-mail ou gasta modelo. Para conferir, nunca rode `run.
 4. **E-mail**, se ele mudou: `.venv/bin/python src/newsletter.py --previa` grava em `logs/email-DIA.html`. Abra e olhe.
 5. **Texto do dia**, se a pesquisa ou a escrita mudou: `.venv/bin/python src/fundo.py --confere` não pode listar dia novo. Em 31/12/2026 ele listava 01, 23 e 25/12.
 
+**Mudou código, e não só texto?** Antes do merge, rode também `/code-review high` e conserte o que for defeito de verdade.
+
 Achou problema? Conserte e volte ao passo 1. No PR, diga o que você viu, e não só que os testes passaram. Sem navegador na sessão, diga que faltou olhar as páginas.
