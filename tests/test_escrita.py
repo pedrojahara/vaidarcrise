@@ -262,5 +262,16 @@ class Voz(unittest.TestCase):
         self.assertEqual(revisa_texto.numeros_fora(["subiu 8,4%"], dados), ["8,4"])
 
 
+class Marcas(unittest.TestCase):
+    def test_marca_so_fica_nos_paragrafos(self):
+        a = escrita.limpar_marcas({
+            "titulo": "Desemprego cai a 5% e atinge mínimo desde 2012 [c1, c6]", "pergunta_semana": "Por que caiu [c2]?",
+            "texto": "Caiu a 5%. [c1]\n\n## O que pesa [c3–c5]\n\nA parcela subiu [c303–c305, c309]. Em [2026], nada."})
+        self.assertEqual(a["titulo"], "Desemprego cai a 5% e atinge mínimo desde 2012")
+        self.assertEqual(a["pergunta_semana"], "Por que caiu?")
+        self.assertEqual(a["texto"], "Caiu a 5% [c1].\n\n## O que pesa\n\n"
+                                     "A parcela subiu [c303, c304, c305, c309]. Em [2026], nada.")
+
+
 if __name__ == "__main__":
     unittest.main()
