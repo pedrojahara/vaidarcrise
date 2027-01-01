@@ -1,0 +1,4517 @@
+{
+ "id": "2027-01-01T0400",
+ "gerado_em": "2027-01-01T04:00:06-03:00",
+ "regras": {
+  "config_sha256": "3f34308470417b0207935a0098e476eab51124f97677203ef39464acf3110cef",
+  "calibracao_sha256": "569a199f8e82bb1d54e6c68aceb9fa43b57f2a2b17789704187a20895b2d55c9"
+ },
+ "insumos": {
+  "indicadores_coletados_em": "2027-01-01T04:00:28-03:00",
+  "erros_coleta": [],
+  "pib": [
+   {
+    "trimestre": "1T23",
+    "periodo": "202301",
+    "var_qoq": 1.3
+   },
+   {
+    "trimestre": "2T23",
+    "periodo": "202302",
+    "var_qoq": 0.7
+   },
+   {
+    "trimestre": "3T23",
+    "periodo": "202303",
+    "var_qoq": 0.2
+   },
+   {
+    "trimestre": "4T23",
+    "periodo": "202304",
+    "var_qoq": 0.4
+   },
+   {
+    "trimestre": "1T24",
+    "periodo": "202401",
+    "var_qoq": 0.6
+   },
+   {
+    "trimestre": "2T24",
+    "periodo": "202402",
+    "var_qoq": 1.6
+   },
+   {
+    "trimestre": "3T24",
+    "periodo": "202403",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "4T24",
+    "periodo": "202404",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T25",
+    "periodo": "202501",
+    "var_qoq": 1.1
+   },
+   {
+    "trimestre": "2T25",
+    "periodo": "202502",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T25",
+    "periodo": "202503",
+    "var_qoq": 0.8
+   },
+   {
+    "trimestre": "4T25",
+    "periodo": "202504",
+    "var_qoq": 0.1
+   },
+   {
+    "trimestre": "1T26",
+    "periodo": "202601",
+    "var_qoq": 1.0
+   },
+   {
+    "trimestre": "2T26",
+    "periodo": "202602",
+    "var_qoq": 0.3
+   },
+   {
+    "trimestre": "3T26",
+    "periodo": "202603",
+    "var_qoq": -0.4
+   }
+  ],
+  "focus": {
+   "PIB Total": [
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2026",
+     "Mediana": 1.6725,
+     "numeroRespondentes": 124
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2027",
+     "Mediana": 0.6,
+     "numeroRespondentes": 123
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2028",
+     "Mediana": 1.6,
+     "numeroRespondentes": 93
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2029",
+     "Mediana": 1.935,
+     "numeroRespondentes": 82
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2030",
+     "Mediana": 2.0,
+     "numeroRespondentes": 81
+    }
+   ],
+   "IPCA": [
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2026",
+     "Mediana": 5.2133,
+     "numeroRespondentes": 151
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2027",
+     "Mediana": 5.3818,
+     "numeroRespondentes": 151
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2028",
+     "Mediana": 4.0952,
+     "numeroRespondentes": 136
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2029",
+     "Mediana": 4.0,
+     "numeroRespondentes": 125
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2030",
+     "Mediana": 3.95,
+     "numeroRespondentes": 120
+    }
+   ],
+   "Selic": [
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2027",
+     "Mediana": 12.75,
+     "numeroRespondentes": 149
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2028",
+     "Mediana": 11.0,
+     "numeroRespondentes": 134
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2029",
+     "Mediana": 10.5,
+     "numeroRespondentes": 116
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2030",
+     "Mediana": 10.0,
+     "numeroRespondentes": 114
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2031",
+     "Mediana": 10.0,
+     "numeroRespondentes": 66
+    }
+   ],
+   "Câmbio": [
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2026",
+     "Mediana": 5.675,
+     "numeroRespondentes": 120
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2027",
+     "Mediana": 5.55,
+     "numeroRespondentes": 121
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2028",
+     "Mediana": 5.6,
+     "numeroRespondentes": 95
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2029",
+     "Mediana": 5.61,
+     "numeroRespondentes": 90
+    },
+    {
+     "Data": "2026-12-24",
+     "DataReferencia": "2030",
+     "Mediana": 5.6971,
+     "numeroRespondentes": 88
+    }
+   ],
+   "IPCA 12m": {
+    "Data": "2026-12-24",
+    "Mediana": 5.4965,
+    "numeroRespondentes": 142
+   }
+  },
+  "noticias": {
+   "coletado_em": "2027-01-01T07:00:06+00:00",
+   "janela_horas": 32,
+   "por_veiculo": {
+    "Estadão": 5,
+    "Folha": 19,
+    "Poder360": 14,
+    "Gazeta do Povo": 7,
+    "Valor": 39,
+    "InfoMoney": 15,
+    "Agência Brasil": 5,
+    "g1": 4
+   },
+   "status_fontes": {
+    "Agência Brasil": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 7
+    },
+    "Folha": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 35
+    },
+    "Estadão": {
+     "http": 200,
+     "itens_no_feed": 20,
+     "na_janela": 19
+    },
+    "Valor": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 88
+    },
+    "InfoMoney": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Poder360": {
+     "http": 200,
+     "itens_no_feed": 10,
+     "na_janela": 10
+    },
+    "Gazeta do Povo": {
+     "http": 200,
+     "itens_no_feed": 24,
+     "na_janela": 10
+    },
+    "g1": {
+     "http": 200,
+     "itens_no_feed": 100,
+     "na_janela": 22
+    },
+    "GDELT": {
+     "http": 429,
+     "erro": "Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+    }
+   },
+   "n_itens": 108
+  }
+ },
+ "cobertura": {
+  "dias": [
+   "2026-12-31"
+  ],
+  "no_acervo": 108,
+  "na_cesta": 108,
+  "coletas_24h": 28
+ },
+ "llm": {
+  "ok": true,
+  "meta": {
+   "etapa": "classificar",
+   "motor": "claude",
+   "modelo_pedido": "sonnet",
+   "prompt_sha256": "2b2535ff57add7446f1ae068a30373e2b53c15df715cbc3c751ad1a82eb1c805",
+   "system_sha256": "e1c9e1ea22680d7c6442d88926322247950401b8241436be5c34be120379e68a",
+   "returncode": 0,
+   "is_error": false,
+   "custo_usd": 0.24641799999999997,
+   "turnos": 3,
+   "duracao_s": 57,
+   "modelos": [
+    "claude-sonnet-5-5"
+   ],
+   "permission_denials": [],
+   "session_id": "9b6b6c06-8542-406c-9a0e-3f7d150ba984"
+  },
+  "saida": {
+   "eventos": [
+    {
+     "noticia_ids": [
+      "n073",
+      "n077",
+      "n078",
+      "n096",
+      "n082"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Governo prorroga isenção da gasolina até 31 de janeiro, com desconto de R$ 0,79",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "",
+     "fator": "juro",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "A Fazenda renovou a isenção por um mês, mas cortou o desconto de R$ 0,89 para R$ 0,79 por litro. A gasolina pode ficar um pouco mais cara, e a renúncia cai para R$ 1,8 bi no mês."
+    },
+    {
+     "noticia_ids": [
+      "n009",
+      "n011",
+      "n026",
+      "n070"
+     ],
+     "outras_ids": [
+      "n085",
+      "n093",
+      "n024"
+     ],
+     "titulo_evento": "Petróleo sobe mais de 5% com risco de novos ataques dos EUA ao Irã e fecha 2026 a US$ 90",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 2,
+     "historia": "guerra_petroleo",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O petróleo subiu lá fora depois da notícia de que Trump avalia novos ataques ao Irã, e o Brent fechou o ano com alta de 48%. Combustível e frete mais caros aqui pressionam a inflação e os custos das empresas."
+    },
+    {
+     "noticia_ids": [
+      "n008",
+      "n044",
+      "n068",
+      "n075"
+     ],
+     "outras_ids": [
+      "n004"
+     ],
+     "titulo_evento": "Bolsas de Nova York caem e juros dos títulos dos EUA sobem com petróleo mais caro",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "fed_juros_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O petróleo mais caro reforçou a aposta em novas altas de juros nos EUA, e o dólar chegou ao nível mais alto em 22 meses lá fora. Juro americano alto tira dinheiro de países como o Brasil e pesa no câmbio daqui."
+    },
+    {
+     "noticia_ids": [
+      "n016",
+      "n037",
+      "n041",
+      "n098"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Aéreas dos EUA pedem que Trump não aplique tarifa de 10% sobre aviões brasileiros",
+     "estagio": "anuncio",
+     "chance_aprovacao": null,
+     "origem": "mundo",
+     "decisor": "empresa",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "externo",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "tarifas_eua",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "As companhias americanas dizem que não há substituto ao E175 da Embraer e que a tarifa elevaria seus custos. O pedido pode reduzir a chance de a tarifa valer e poupar as exportações de aviões do Brasil."
+    },
+    {
+     "noticia_ids": [
+      "n086",
+      "n101"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O dólar terminou o ano acima de R$ 5,70, patamar que a história acompanha, num ano de cautela de quem investe com as contas do governo. As ações de consumo sofreram com o juro alto."
+    },
+    {
+     "noticia_ids": [
+      "n092",
+      "n065"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Juro alto atrai estrangeiros para a renda fixa brasileira na virada do ano",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "mercado",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "desconfianca_eleicao",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Investidores de fora compraram títulos brasileiros na última semana do ano, atraídos pela Selic alta. A entrada de dinheiro estrangeiro ajuda a segurar o dólar e o juro que o governo paga para se financiar."
+    },
+    {
+     "noticia_ids": [
+      "n057",
+      "n103",
+      "n099"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Perdão de dívidas previdenciárias do MEI começa em 1º de janeiro",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "imposto",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": true,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": true,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "Microempreendedores com dívida na Previdência têm o débito perdoado automaticamente, e o teto de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil. Menos atraso nas dívidas alivia o caixa de pequenos negócios."
+    },
+    {
+     "noticia_ids": [
+      "n083"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Conselho Monetário Nacional reduz juros do Minha Casa, Minha Vida para a Faixa 3",
+     "estagio": "decidido",
+     "chance_aprovacao": null,
+     "origem": "politica",
+     "decisor": "governo_federal",
+     "instrumento": "credito_publico",
+     "objetivo": "",
+     "fator": "credito",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "credito_inadimplencia",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O Conselho Monetário Nacional baixou os juros do financiamento com recursos do Fundo Social para famílias com renda a partir de R$ 5.000,01. Prestação menor ajuda a compra de imóvel, num crédito imobiliário caro."
+    },
+    {
+     "noticia_ids": [
+      "n051"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Vendas de Natal nos shoppings crescem 14,6% e chegam a R$ 6,83 bi",
+     "estagio": "dado",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": -1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O consumo nos shoppings superou o recorde de 2021, com gasto médio de R$ 222,02 por cliente. Vendas fortes no fim do ano sustentam o comércio no quarto trimestre, mesmo com juro alto."
+    },
+    {
+     "noticia_ids": [
+      "n046"
+     ],
+     "outras_ids": [],
+     "titulo_evento": "Indústria química adia investimentos e prevê margens menores em 2027",
+     "estagio": "previsao",
+     "chance_aprovacao": null,
+     "origem": "dados",
+     "decisor": "nenhum",
+     "instrumento": "nenhum",
+     "objetivo": "",
+     "fator": "atividade",
+     "direcao": 1,
+     "magnitude": 1,
+     "historia": "ritmo_emprego",
+     "tema_novo": "",
+     "marco": false,
+     "previsao_virou": false,
+     "sem_medida": false,
+     "ja_no_preco": false,
+     "ja_nos_indicadores": false,
+     "duplicata_de": null,
+     "porque": "O setor espera fábricas ociosas e lucro menor por unidade vendida em 2027, e por isso deixa novos investimentos para depois. Menos investimento da indústria reduz a produção e as vagas."
+    }
+   ]
+  }
+ },
+ "eventos_novos": [
+  "ev-20270101-01",
+  "ev-20270101-02",
+  "ev-20270101-03",
+  "ev-20270101-04",
+  "ev-20270101-05",
+  "ev-20270101-06",
+  "ev-20270101-07",
+  "ev-20270101-08",
+  "ev-20270101-09",
+  "ev-20270101-10"
+ ],
+ "eventos_descartados": [],
+ "resultado": {
+  "gar": {
+   "entradas": [
+    {
+     "id": "tendencia",
+     "fator": "atividade",
+     "nome": "Crescimento médio em 10 anos",
+     "unidade": "%",
+     "valor": 1.8307843728647408,
+     "ref": "3T2026",
+     "referencia": 2.4697807384106563,
+     "coef": -0.20407155569770025,
+     "faixa_normal": [
+      1.2052,
+      3.3021
+     ],
+     "escala": [
+      0.3054,
+      3.9289
+     ],
+     "efeito": 0.1304009824021313
+    },
+    {
+     "id": "crescimento",
+     "fator": "atividade",
+     "nome": "Crescimento em 12 meses",
+     "unidade": "%",
+     "valor": 1.038595922433982,
+     "ref": "2026-10",
+     "referencia": 2.029441313073013,
+     "coef": 0.2281557601628648,
+     "faixa_normal": [
+      0.4274,
+      4.1388
+     ],
+     "escala": [
+      -6.2893,
+      9.267
+     ],
+     "efeito": -0.22606708330511885
+    },
+    {
+     "id": "juro",
+     "fator": "juro",
+     "nome": "Selic: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": -1.25,
+     "ref": "2027-01-01",
+     "nivel": 13.75,
+     "antes": 15.0,
+     "referencia": -0.375,
+     "coef": -0.1473323685958321,
+     "faixa_normal": [
+      -3.0,
+      2.0
+     ],
+     "escala": [
+      -6.31,
+      8.655
+     ],
+     "efeito": 0.12891582252135309
+    },
+    {
+     "id": "inflacao",
+     "fator": "juro",
+     "nome": "Inflação: variação em 12 meses",
+     "unidade": "pontos",
+     "valor": 0.3600000000000003,
+     "ref": "2026-11",
+     "nivel": 4.82,
+     "antes": 4.46,
+     "referencia": -0.06499999999999995,
+     "coef": -0.12500236363708112,
+     "faixa_normal": [
+      -1.665,
+      1.3725
+     ],
+     "escala": [
+      -8.2538,
+      6.2048
+     ],
+     "efeito": -0.053126004545759505
+    }
+   ],
+   "ruim": -0.7113597669769809,
+   "cenario_ruim": -2.000626350855672,
+   "cenario_normal": -1.8914573730774542,
+   "ref_pib": "3T2026"
+  },
+  "indicadores": [
+   {
+    "id": "ibcbr",
+    "fator": "atividade",
+    "nome": "IBC-Br",
+    "unidade": "%",
+    "definicao": "IBC-Br dessazonalizado (BCB 24364): média dos últimos 3 meses contra a dos 3 anteriores.",
+    "direcao": -1,
+    "faixa_normal": [
+     -0.178879,
+     1.409462
+    ],
+    "escala": [
+     -3.422733,
+     3.418644
+    ],
+    "valor": -0.43474147930363527,
+    "ref": "2026-10"
+   },
+   {
+    "id": "focus_pib",
+    "fator": "atividade",
+    "nome": "PIB esperado pelo Focus",
+    "unidade": "%",
+    "definicao": "Crescimento do PIB esperado para os próximos 12 meses: mediana do Focus para o ano corrente e o seguinte, ponderada pelos meses que faltam em cada um.",
+    "direcao": -1,
+    "faixa_normal": [
+     1.617708,
+     3.499375
+    ],
+    "escala": [
+     -2.139717,
+     5.282417
+    ],
+    "valor": 0.6,
+    "ref": "2026-12-24",
+    "ano": 1.6725,
+    "ano_seguinte": 0.6
+   },
+   {
+    "id": "juro_real",
+    "fator": "juro",
+    "nome": "Juro real",
+    "unidade": "% ao ano",
+    "definicao": "Selic meta (BCB 432) descontada da inflação esperada para 12 meses (Focus, suavizada): (1 + Selic) / (1 + inflação esperada) − 1.",
+    "direcao": 1,
+    "faixa_normal": [
+     4.062007,
+     9.133549
+    ],
+    "escala": [
+     -1.195693,
+     14.660898
+    ],
+    "valor": 7.823482295621176,
+    "ref": "2027-01-01",
+    "selic": 13.75,
+    "inflacao_esperada": 5.4965,
+    "focus_data": "2026-12-24"
+   },
+   {
+    "id": "comprometimento",
+    "fator": "credito",
+    "nome": "Renda comprometida com dívidas",
+    "unidade": "p.p.",
+    "definicao": "Comprometimento de renda das famílias com dívidas, dessazonalizado (BCB 29034), menos a média dos 36 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.268333,
+     1.686944
+    ],
+    "escala": [
+     -1.879444,
+     3.762167
+    ],
+    "valor": 1.6919444444444451,
+    "ref": "2026-10",
+    "nivel": 28.92
+   },
+   {
+    "id": "tesouro",
+    "fator": "mercado",
+    "nome": "Juro do Tesouro IPCA+",
+    "unidade": "p.p.",
+    "definicao": "Taxa do Tesouro IPCA+ com vencimento mais perto de 10 anos (Tesouro Direto, venda pela manhã) menos a sua mediana nos 3 anos anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.95,
+     0.845
+    ],
+    "escala": [
+     -2.2292,
+     2.1344
+    ],
+    "valor": 0.07000000000000028,
+    "ref": "2026-12-30",
+    "nivel": 7.53,
+    "mediana": 7.46,
+    "vencimento": "2035-05-15"
+   },
+   {
+    "id": "dolar",
+    "fator": "mercado",
+    "nome": "Dólar",
+    "unidade": "%",
+    "definicao": "Variação do dólar PTAX (BCB 1) em 3 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -4.151625,
+     5.11632
+    ],
+    "escala": [
+     -14.383365,
+     27.223675
+    ],
+    "valor": 9.571696037368028,
+    "ref": "2026-12-31",
+    "nivel": 5.6768
+   },
+   {
+    "id": "divida",
+    "fator": "contas",
+    "nome": "Dívida pública",
+    "unidade": "p.p. do PIB",
+    "definicao": "Variação da dívida bruta do governo geral (BCB 13762) em 12 meses.",
+    "direcao": 1,
+    "faixa_normal": [
+     -1.74,
+     4.22
+    ],
+    "escala": [
+     -8.4312,
+     10.7912
+    ],
+    "valor": 5.109999999999999,
+    "ref": "2026-11",
+    "nivel": 83.61
+   },
+   {
+    "id": "sahm",
+    "fator": "emprego",
+    "nome": "Regra de Sahm",
+    "unidade": "p.p.",
+    "definicao": "Média de 3 meses da desocupação da PNAD Contínua (BCB 24369) menos o menor valor dessa média nos 12 meses anteriores.",
+    "direcao": 1,
+    "faixa_normal": [
+     -0.066667,
+     1.433333
+    ],
+    "escala": [
+     -0.526667,
+     3.126667
+    ],
+    "valor": -0.10000000000000053,
+    "ref": "2026-11",
+    "nivel": 5.0
+   },
+   {
+    "id": "commodities",
+    "fator": "externo",
+    "nome": "Preço das commodities",
+    "unidade": "%",
+    "definicao": "Variação em 6 meses do índice de preços de todas as commodities do FMI (FRED PALLFNFINDEXM).",
+    "direcao": -1,
+    "faixa_normal": [
+     -4.196915,
+     13.721388
+    ],
+    "escala": [
+     -28.018093,
+     30.645307
+    ],
+    "valor": -2.7801166500194707,
+    "ref": "2026-11",
+    "nivel": 208.509068928
+   }
+  ],
+  "reaproveitados": [],
+  "faltando": [],
+  "direcao": {
+   "estado": "subindo",
+   "desde": "2026-06",
+   "soma": 3,
+   "bruto": "subindo",
+   "pendente": null,
+   "apertaram": 3,
+   "folgaram": 0,
+   "partes": [
+    {
+     "id": "contas",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "divida": {
+       "agora": 83.61,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 82.39,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": 1.2199999999999989,
+       "corte": 0.9451499999999999,
+       "lado": 1,
+       "como": "pontos"
+      },
+      "primario": {
+       "agora": 0.38,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 0.61,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -0.22999999999999998,
+       "corte": 0.311325,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "divida_bruta",
+      "valor": 83.61,
+      "ref": "2026-11",
+      "desde": "2006",
+      "meses": 240,
+      "pior_que_pct": 96,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "parcelas",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "parcelas": {
+       "agora": 28.92,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 28.82,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": 0.10000000000000142,
+       "corte": 0.378075,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "comprometimento_renda",
+      "valor": 28.92,
+      "ref": "2026-10",
+      "desde": "2005",
+      "meses": 260,
+      "pior_que_pct": 99,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "mercado",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "dolar": {
+       "agora": 5.6768,
+       "dia": "2026-12-31",
+       "ref": "2026-12",
+       "antes": 5.1809,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 9.571696037368028,
+       "corte": 4.765725,
+       "lado": 1,
+       "como": "pct",
+       "lado_do_dia": 1,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      },
+      "juro_longo": {
+       "agora": 7.53,
+       "dia": "2026-12-30",
+       "ref": "2026-12",
+       "antes": 7.55,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": -0.019999999999999574,
+       "corte": 0.41145,
+       "lado": 0,
+       "como": "pontos",
+       "lado_do_dia": 0,
+       "dias_seguidos": 0,
+       "persiste_dias": 3
+      }
+     },
+     "folga": {
+      "serie": "juro_real_longo",
+      "valor": 7.53,
+      "ref": "2026-12",
+      "desde": "2005",
+      "meses": 258,
+      "pior_que_pct": 80,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "inflacao",
+     "lado": 1,
+     "na_soma": true,
+     "medidas": {
+      "inflacao": {
+       "agora": 5.4965,
+       "dia": "2026-12-24",
+       "ref": "2026-12",
+       "antes": 4.5994,
+       "dia_antes": "2026-09-30",
+       "ref_antes": "2026-09",
+       "mudanca": 0.8971,
+       "corte": 0.316875,
+       "lado": 1,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "focus_ipca_12m",
+      "valor": 5.4965,
+      "ref": "2026-12",
+      "desde": "2001",
+      "meses": 301,
+      "pior_que_pct": 70,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "juro",
+     "lado": 0,
+     "na_soma": true,
+     "medidas": {
+      "juro": {
+       "agora": 13.75,
+       "dia": "2027-01-01",
+       "ref": "2027-01",
+       "antes": 13.75,
+       "dia_antes": "2026-10-31",
+       "ref_antes": "2026-10",
+       "mudanca": 0.0,
+       "corte": 0.833925,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "juro_real",
+      "valor": 7.823482295621176,
+      "ref": "2026-12",
+      "desde": "2002",
+      "meses": 300,
+      "pior_que_pct": 61,
+      "recorde_ruim": false,
+      "recorde_bom": false
+     }
+    },
+    {
+     "id": "ritmo",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "ritmo": {
+       "agora": 109.94936,
+       "dia": "2026-10-01",
+       "ref": "2026-10",
+       "antes": 109.95302,
+       "dia_antes": "2026-07-01",
+       "ref_antes": "2026-07",
+       "mudanca": -0.43474147930364637,
+       "corte": 0.88905,
+       "lado": 0,
+       "como": "media"
+      }
+     },
+     "folga": null
+    },
+    {
+     "id": "emprego",
+     "lado": 0,
+     "na_soma": false,
+     "medidas": {
+      "emprego": {
+       "agora": 5.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 5.3,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -0.2999999999999998,
+       "corte": 0.555975,
+       "lado": 0,
+       "como": "pontos"
+      }
+     },
+     "folga": {
+      "serie": "desocupacao",
+      "valor": 5.0,
+      "ref": "2026-11",
+      "desde": "2012",
+      "meses": 177,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "renda",
+     "lado": -1,
+     "na_soma": false,
+     "medidas": {
+      "renda": {
+       "agora": 3843.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 3809.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": 0.8926227356261585,
+       "corte": 0.8730749999999999,
+       "lado": -1,
+       "como": "pct"
+      }
+     },
+     "folga": {
+      "serie": "rendimento_real",
+      "valor": 3843.0,
+      "ref": "2026-11",
+      "desde": "2012",
+      "meses": 177,
+      "pior_que_pct": 0,
+      "recorde_ruim": false,
+      "recorde_bom": true
+     }
+    },
+    {
+     "id": "reservas",
+     "lado": 1,
+     "na_soma": false,
+     "medidas": {
+      "reservas": {
+       "agora": 359797.0,
+       "dia": "2026-11-01",
+       "ref": "2026-11",
+       "antes": 372616.0,
+       "dia_antes": "2026-08-01",
+       "ref_antes": "2026-08",
+       "mudanca": -3.4402709491809236,
+       "corte": 2.98815,
+       "lado": 1,
+       "como": "pct"
+      }
+     },
+     "folga": null
+    }
+   ],
+   "mes": "2027-01",
+   "linha": [
+    {
+     "mes": "2004-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2004-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2004-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2004-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2005-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2006-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2006-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2007-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2007-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2008-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-01",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-02",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-03",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-04",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2009-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2009-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2009-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2010-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2011-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2012-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-11",
+     "estado": "C"
+    },
+    {
+     "mes": "2012-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2013-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2013-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2014-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2014-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2014-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2015-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-10",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-11",
+     "estado": "E"
+    },
+    {
+     "mes": "2015-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2016-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2016-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2016-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-09",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-10",
+     "estado": "C"
+    },
+    {
+     "mes": "2017-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2017-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2018-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2018-12",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2019-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2019-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-04",
+     "estado": "C"
+    },
+    {
+     "mes": "2020-05",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-06",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-08",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-09",
+     "estado": "E"
+    },
+    {
+     "mes": "2020-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2020-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2020-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-04",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-05",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-07",
+     "estado": "E"
+    },
+    {
+     "mes": "2021-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2021-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2021-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2022-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2022-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-01",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-02",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-05",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-06",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-07",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-08",
+     "estado": "C"
+    },
+    {
+     "mes": "2023-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2023-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-01",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-02",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-03",
+     "estado": "C"
+    },
+    {
+     "mes": "2024-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2024-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2024-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-03",
+     "estado": "S"
+    },
+    {
+     "mes": "2025-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-06",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-07",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-08",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-09",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-10",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-11",
+     "estado": "I"
+    },
+    {
+     "mes": "2025-12",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-01",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-02",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-03",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-04",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-05",
+     "estado": "I"
+    },
+    {
+     "mes": "2026-06",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-07",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-08",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-09",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-10",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-11",
+     "estado": "S"
+    },
+    {
+     "mes": "2026-12",
+     "estado": "S"
+    },
+    {
+     "mes": "2027-01",
+     "estado": "S"
+    }
+   ]
+  }
+ },
+ "pressao": {
+  "fatores": {
+   "juro": {
+    "saldo": 0.5,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20270101-01"
+    ]
+   },
+   "externo": {
+    "saldo": 1.95,
+    "sentido": "piora",
+    "eventos": [
+     "ev-20270101-02",
+     "ev-20270101-03",
+     "ev-20270101-04"
+    ]
+   },
+   "mercado": {
+    "saldo": 0.0,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20270101-05",
+     "ev-20270101-06"
+    ]
+   },
+   "credito": {
+    "saldo": -0.75,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20270101-07",
+     "ev-20270101-08"
+    ]
+   },
+   "atividade": {
+    "saldo": 0.0,
+    "sentido": "igual",
+    "eventos": [
+     "ev-20270101-09",
+     "ev-20270101-10"
+    ]
+   }
+  },
+  "saldo": 1.7,
+  "sentido": "igual",
+  "n": 10
+ },
+ "leituras": {
+  "fatores": {
+   "atividade": {
+    "fatos": [
+     {
+      "texto": "A economia cresceu 1,0% em um ano (prévia do PIB, de agosto a outubro). O normal desde 2004 vai de 0,4% a 4,1%.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,6% em 2027.",
+      "fonte": "Focus"
+     }
+    ]
+   },
+   "juro": {
+    "fatos": [
+     {
+      "texto": "Os preços subiram 4,8% em um ano até novembro (IPCA). Um ano antes, a alta era de 4,5%: os preços sobem mais rápido.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "Descontada a inflação esperada (5,5%), a Selic de 13,75% rende 7,8% ao ano.",
+      "fonte": "BC e Focus"
+     },
+     {
+      "texto": "Selic em 13,75% desde 17/9/2026. Antes, era 14%. Nos últimos 12 meses, chegou a 15%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "credito": {
+    "fatos": [
+     {
+      "texto": "28,9% da renda das famílias vai para parcelas e juros (outubro). Um ano antes, eram 27,9%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "mercado": {
+    "fatos": [
+     {
+      "texto": "O governo paga 7,5% ao ano acima da inflação para pegar dinheiro até 2035 (30/12). É 0,1 ponto acima do normal dos últimos 3 anos.",
+      "fonte": "Tesouro Direto"
+     },
+     {
+      "texto": "Dólar a R$ 5,68 em 31/12, 9,6% mais caro que no começo de outubro.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "contas": {
+    "fatos": [
+     {
+      "texto": "Dívida do governo em 83,6% do PIB (novembro). Subiu 5,1 pontos em um ano.",
+      "fonte": "BC"
+     },
+     {
+      "texto": "União, estados e municípios gastaram 0,4% do PIB a mais do que arrecadaram nos 12 meses até novembro, sem contar juros. Um ano antes, eram 0,4%.",
+      "fonte": "BC"
+     }
+    ]
+   },
+   "emprego": {
+    "fatos": [
+     {
+      "texto": "Desemprego em 5,0% no trimestre até novembro. O menor desde 2012 foi 5,1%, em dezembro de 2025.",
+      "fonte": "IBGE"
+     },
+     {
+      "texto": "O desemprego médio de 3 meses está 0,1 ponto abaixo do menor do último ano.",
+      "fonte": "IBGE"
+     }
+    ]
+   },
+   "externo": {
+    "fatos": [
+     {
+      "texto": "Soja, minério, petróleo e outros produtos básicos ficaram 2,8% mais baratos em 6 meses até novembro (FMI).",
+      "fonte": "FMI"
+     }
+    ]
+   }
+  }
+ },
+ "anterior": "2026-12-31T1427",
+ "revisao_texto": {
+  "classificacao": [
+   "título com 88 caracteres: Petróleo sobe mais de 5% com risco de novos ataques dos EUA ",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Petróleo sobe mais de 5% com risco de novos ataques dos EUA ",
+   "título com 81 caracteres: Bolsas de Nova York caem e juros dos títulos dos EUA sobem c",
+   "título com 81 caracteres: Aéreas dos EUA pedem que Trump não aplique tarifa de 10% sob",
+   "nome de pessoa ou partido: use o cargo ou a instituição (o presidente, a Fazenda, o partido do governo): Aéreas dos EUA pedem que Trump não aplique tarifa de 10% sob"
+  ]
+ },
+ "pauta": {
+  "versao": 2,
+  "candidatos": [
+   {
+    "id": "E1",
+    "ordem": 1,
+    "evento": "ev-20270101-01",
+    "titulo": "Governo prorroga isenção da gasolina até 31 de janeiro, com desconto de R$ 0,79",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "juro",
+    "origem": "politica",
+    "assunto": "Juro e inflação",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "A Fazenda renovou a isenção por um mês, mas cortou o desconto de R$ 0,89 para R$ 0,79 por litro. A gasolina pode ficar um pouco mais cara, e a renúncia cai para R$ 1,8 bi no mês.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "Poder360",
+     "Valor",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml",
+      "publicado_em": "2026-12-31T12:16+00:00"
+     },
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "publicado_em": "2026-12-31T11:52-03:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Desoneração da gasolina vai até 31 de janeiro, com novo corte",
+      "url": "https://www.poder360.com.br/poder-economia/desoneracao-da-gasolina-vai-ate-31-de-janeiro-com-novo-corte/",
+      "publicado_em": "2026-12-31T11:48+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+      "publicado_em": "2026-12-31T09:03-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+      "publicado_em": "2026-12-31T11:27+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E2",
+    "ordem": 2,
+    "evento": "ev-20270101-02",
+    "titulo": "Petróleo sobe mais de 5% com risco de novos ataques dos EUA ao Irã e fecha 2026 a US$ 90",
+    "estagio": "dado",
+    "tamanho": 2,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O petróleo subiu lá fora depois da notícia de que Trump avalia novos ataques ao Irã, e o Brent fechou o ano com alta de 48%. Combustível e frete mais caros aqui pressionam a inflação e os custos das empresas.",
+    "historia": "guerra_petroleo",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 7,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "Gazeta do Povo",
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/petrleo-dispara-com-trump-avaliando-novos-ataques-ao-ir-e-brent-sobe-48-pontos-percentuais-no-ano.ghtml",
+      "publicado_em": "2026-12-31T21:13+00:00"
+     },
+     {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33",
+      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+      "publicado_em": "2026-12-31T21:00+00:00"
+     },
+     {
+      "veiculo": "Poder360",
+      "titulo": "Petróleo sobe 6,6% após notícia de que Trump avalia ataques ao Irã",
+      "url": "https://www.poder360.com.br/poder-internacional/petroleo-sobe-66-apos-noticia-de-que-trump-avalia-ataques-ao-ira/",
+      "publicado_em": "2026-12-31T17:16+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Petróleo dispara com possibilidade de os EUA promoverem novos ataques ao Irã",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/petroleo-dispara-com-possibilidade-de-os-eua-promoverem-novos-ataques-ao-ira.ghtml",
+      "publicado_em": "2026-12-31T12:27+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E3",
+    "ordem": 3,
+    "evento": "ev-20270101-03",
+    "titulo": "Bolsas de Nova York caem e juros dos títulos dos EUA sobem com petróleo mais caro",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O petróleo mais caro reforçou a aposta em novas altas de juros nos EUA, e o dólar chegou ao nível mais alto em 22 meses lá fora. Juro americano alto tira dinheiro de países como o Brasil e pesa no câmbio daqui.",
+    "historia": "fed_juros_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 5,
+    "jornais": [
+     "Poder360",
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Bolsas de NY caem com alta do petróleo e dos juros dos Treasuries; S&P sobe 6,14% no ano",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-alta-do-petroleo-e-dos-juros-dos-treasuries-sandp-sobe-614percent-no-ano.ghtml",
+      "publicado_em": "2026-12-31T21:17+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-disparada-do-petroleo-e-temor-de-novos-ataques-dos-eua-ao-ira.ghtml",
+      "publicado_em": "2026-12-31T15:03+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Rendimentos dos Treasuries têm alta firme com petróleo e aperto monetário no radar",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/rendimentos-dos-treasuries-tm-alta-firme-com-petrleo-e-aperto-monetrio-no-radar.ghtml",
+      "publicado_em": "2026-12-31T12:41+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Dólar sobe no exterior e ronda máxima de quase dois anos após ata do Fed sinalizar novas altas de juros",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/dlar-sobe-no-exterior-e-ronda-mxima-de-quase-dois-anos-aps-ata-do-fed-sinalizar-novas-altas-de-juros.ghtml",
+      "publicado_em": "2026-12-31T12:10+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E4",
+    "ordem": 4,
+    "evento": "ev-20270101-04",
+    "titulo": "Aéreas dos EUA pedem que Trump não aplique tarifa de 10% sobre aviões brasileiros",
+    "estagio": "anuncio",
+    "tamanho": 1,
+    "fator": "externo",
+    "origem": "mundo",
+    "assunto": "Economia lá fora",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "As companhias americanas dizem que não há substituto ao E175 da Embraer e que a tarifa elevaria seus custos. O pedido pode reduzir a chance de a tarifa valer e poupar as exportações de aviões do Brasil.",
+    "historia": "tarifas_eua",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 4,
+    "jornais": [
+     "Estadão",
+     "Folha",
+     "InfoMoney",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Aéreas dos EUA se manifestam contra tarifa para aviões brasileiros",
+      "url": "https://www.poder360.com.br/poder-internacional/aereas-dos-eua-se-manifestam-contra-tarifa-para-avioes-brasileiros/",
+      "publicado_em": "2026-12-31T20:13+00:00"
+     },
+     {
+      "veiculo": "InfoMoney",
+      "titulo": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+      "url": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+      "publicado_em": "2026-12-31T15:35+00:00"
+     },
+     {
+      "veiculo": "Estadão",
+      "titulo": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+      "url": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+      "publicado_em": "2026-12-31T15:08+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml",
+      "publicado_em": "2026-12-31T08:45-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E5",
+    "ordem": 5,
+    "evento": "ev-20270101-05",
+    "titulo": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "pesa",
+    "ja_esperado": true,
+    "porque": "O dólar terminou o ano acima de R$ 5,70, patamar que a história acompanha, num ano de cautela de quem investe com as contas do governo. As ações de consumo sofreram com o juro alto.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Folha",
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73",
+      "url": "https://www.poder360.com.br/poder-economia/ibovespa-fecha-2026-com-alta-de-433-e-dolar-encerra-a-r-573/",
+      "publicado_em": "2026-12-31T11:07+00:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petroleo-e-energia-lideram-altas-da-bolsa-em-2026-varejo-sofre-com-juros-elevados.shtml",
+      "publicado_em": "2026-12-31T04:00-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E6",
+    "ordem": 6,
+    "evento": "ev-20270101-06",
+    "titulo": "Juro alto atrai estrangeiros para a renda fixa brasileira na virada do ano",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "mercado",
+    "origem": "dados",
+    "assunto": "Desconfiança de quem investe",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "Investidores de fora compraram títulos brasileiros na última semana do ano, atraídos pela Selic alta. A entrada de dinheiro estrangeiro ajuda a segurar o dólar e o juro que o governo paga para se financiar.",
+    "historia": "desconfianca_eleicao",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 2,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/juro-alto-atrai-estrangeiros-a-renda-fixa-brasileira-na-virada-para-2027.ghtml",
+      "publicado_em": "2026-12-31T10:00+00:00"
+     },
+     {
+      "veiculo": "Valor",
+      "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/31/brasil-segue-atrativo-para-o-carry-apesar-do-risco-lula-diz-gestora-alema.ghtml",
+      "publicado_em": "2026-12-31T13:00+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E7",
+    "ordem": 7,
+    "evento": "ev-20270101-07",
+    "titulo": "Perdão de dívidas previdenciárias do MEI começa em 1º de janeiro",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": true,
+    "porque": "Microempreendedores com dívida na Previdência têm o débito perdoado automaticamente, e o teto de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil. Menos atraso nas dívidas alivia o caixa de pequenos negócios.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": true,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 3,
+    "jornais": [
+     "Agência Brasil",
+     "Folha",
+     "g1"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+      "publicado_em": "2026-12-31T14:06-03:00"
+     },
+     {
+      "veiculo": "Folha",
+      "titulo": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
+      "publicado_em": "2026-12-31T04:00-03:00"
+     },
+     {
+      "veiculo": "g1",
+      "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "publicado_em": "2026-12-31T08:00+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E8",
+    "ordem": 8,
+    "evento": "ev-20270101-08",
+    "titulo": "Conselho Monetário Nacional reduz juros do Minha Casa, Minha Vida para a Faixa 3",
+    "estagio": "decidido",
+    "tamanho": 1,
+    "fator": "credito",
+    "origem": "politica",
+    "assunto": "Dívidas das famílias",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O Conselho Monetário Nacional baixou os juros do financiamento com recursos do Fundo Social para famílias com renda a partir de R$ 5.000,01. Prestação menor ajuda a compra de imóvel, num crédito imobiliário caro.",
+    "historia": "credito_inadimplencia",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Agência Brasil"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Agência Brasil",
+      "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "publicado_em": "2026-12-31T11:22-03:00"
+     }
+    ]
+   },
+   {
+    "id": "E9",
+    "ordem": 9,
+    "evento": "ev-20270101-09",
+    "titulo": "Vendas de Natal nos shoppings crescem 14,6% e chegam a R$ 6,83 bi",
+    "estagio": "dado",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "alivia",
+    "ja_esperado": false,
+    "porque": "O consumo nos shoppings superou o recorde de 2021, com gasto médio de R$ 222,02 por cliente. Vendas fortes no fim do ano sustentam o comércio no quarto trimestre, mesmo com juro alto.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Poder360"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Poder360",
+      "titulo": "Vendas de Natal em shoppings crescem 14,6% e chegam a R$ 6,83 bi",
+      "url": "https://www.poder360.com.br/poder-economia/vendas-de-natal-em-shoppings-crescem-146-e-chegam-a-r-683-bi/",
+      "publicado_em": "2026-12-31T14:25+00:00"
+     }
+    ]
+   },
+   {
+    "id": "E10",
+    "ordem": 10,
+    "evento": "ev-20270101-10",
+    "titulo": "Indústria química adia investimentos e prevê margens menores em 2027",
+    "estagio": "previsao",
+    "tamanho": 1,
+    "fator": "atividade",
+    "origem": "dados",
+    "assunto": "Ritmo da economia",
+    "lado": "pesa",
+    "ja_esperado": false,
+    "porque": "O setor espera fábricas ociosas e lucro menor por unidade vendida em 2027, e por isso deixa novos investimentos para depois. Menos investimento da indústria reduz a produção e as vagas.",
+    "historia": "ritmo_emprego",
+    "tema_novo": "",
+    "marco": false,
+    "previsao_virou": false,
+    "sem_medida": false,
+    "n_manchetes": 1,
+    "jornais": [
+     "Valor"
+    ],
+    "descartado": null,
+    "fontes": [
+     {
+      "veiculo": "Valor",
+      "titulo": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/31/industria-quimica-brasileira-adia-investimentos-e-preve-margens-pressionadas-em-2027.ghtml",
+      "publicado_em": "2026-12-31T14:59+00:00"
+     }
+    ]
+   }
+  ],
+  "datas": [],
+  "pressoes_mudaram": [],
+  "estado": "subindo",
+  "estado_anterior": "subindo",
+  "direcao_mudou": false,
+  "historias": [
+   {
+    "id": "guerra_petroleo",
+    "titulo": "A guerra no Oriente Médio e o petróleo",
+    "pressao": "inflacao",
+    "pressoes": [
+     "inflacao",
+     "juro",
+     "contas",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 3.0,
+    "candidatos": [
+     "E2",
+     "E1"
+    ],
+    "jornais": 7,
+    "fato_grande": true
+   },
+   {
+    "id": "desconfianca_eleicao",
+    "titulo": "Desconfiança de quem investe depois da eleição",
+    "pressao": "mercado",
+    "pressoes": [
+     "mercado",
+     "divida_reais",
+     "juro",
+     "inflacao"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E5",
+     "E6"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "credito_inadimplencia",
+    "titulo": "Crédito caro e inadimplência recorde",
+    "pressao": "parcelas",
+    "pressoes": [
+     "parcelas",
+     "juro",
+     "ritmo",
+     "mercado"
+    ],
+    "nova": false,
+    "pontos": 2.0,
+    "candidatos": [
+     "E7",
+     "E8"
+    ],
+    "jornais": 3,
+    "fato_grande": false
+   },
+   {
+    "id": "ritmo_emprego",
+    "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+    "pressao": "ritmo",
+    "pressoes": [
+     "ritmo",
+     "emprego",
+     "renda",
+     "juro"
+    ],
+    "nova": false,
+    "pontos": 1.5,
+    "candidatos": [
+     "E9",
+     "E10"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "fed_juros_eua",
+    "titulo": "Juros dos EUA e bolsas lá fora: o Fed e a queda das ações de tecnologia",
+    "pressao": "mercado",
+    "pressoes": [
+     "juro",
+     "mercado",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 1.0,
+    "candidatos": [
+     "E3"
+    ],
+    "jornais": 2,
+    "fato_grande": false
+   },
+   {
+    "id": "tarifas_eua",
+    "titulo": "Tarifas dos EUA sobre o Brasil e o comércio exterior",
+    "pressao": "ritmo",
+    "pressoes": [
+     "mercado",
+     "emprego",
+     "ritmo"
+    ],
+    "nova": false,
+    "pontos": 0.5,
+    "candidatos": [
+     "E4"
+    ],
+    "jornais": 4,
+    "fato_grande": false
+   }
+  ],
+  "temas_esperando": [],
+  "dados_novos": [],
+  "novidades": [],
+  "escolha": {
+   "historia": "guerra_petroleo",
+   "titulo": "A guerra no Oriente Médio e o petróleo",
+   "pontos": 3.0,
+   "motivo": "a história que mais andou",
+   "calmo": false,
+   "nova": false,
+   "pulada": null,
+   "segunda": "desconfianca_eleicao",
+   "novidade": []
+  },
+  "final": "E2",
+  "mesma_historia": [
+   "E1"
+  ],
+  "segunda_historia": [
+   "E5",
+   "E6"
+  ]
+ },
+ "post": {
+  "ok": true,
+  "tipo": "dia",
+  "formato": "historia",
+  "titulo": "Brent sobe 7,13% e fecha o ano a US$ 90,33",
+  "paragrafos": [
+   "O Brent subiu 7,1% ontem, acrescentando risco de combustíveis mais caros na entrada de 2027. O movimento veio após o Wall Street Journal relatar que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva. A Fazenda prorrogou o benefício tributário da gasolina até 31 de janeiro, com desconto cerca de 11% menor. “O desconto passa a ser R$ 0,79 por litro”, informou. O petróleo entra no custo dos combustíveis, e o desconto tributário menor deixa menos proteção contra uma possível alta na bomba. Com a volta parcial do PIS/Cofins, a Fazenda prevê deixar de arrecadar R$ 1,78 bilhão no mês, menos que antes. Uma nova prorrogação dependerá da Fazenda.",
+   "O Valor relatou compras de títulos brasileiros por estrangeiros na última semana do ano, atraídos pelos juros, movimento que ajuda a conter o dólar. O relato não informa o volume da entrada, portanto não permite dimensionar esse alívio. A moeda americana terminou 2026 com alta de 3,2% em relação ao fechamento de 2025.",
+   "O Conselho Monetário Nacional reduziu os juros de novos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social, para renda de R$ 5.000,01 a R$ 7.600. O crédito fica mais barato nesse grupo, mas a notícia não informa quantos contratos serão alcançados.",
+   "A Abrasce registrou alta de 14,6% nas vendas dos shoppings de 18 a 24 de dezembro ante 2025, sem descontar a inflação. Uma semana desse segmento não demonstra recuperação do conjunto da economia. Na química, João Luiz Zuñeda, da Maxiquim, prevê que a recuperação capaz de destravar investimentos pode ficar somente para 2028."
+  ],
+  "secoes": [
+   {
+    "titulo": null,
+    "paragrafos": [
+     "O Brent subiu 7,1% ontem, acrescentando risco de combustíveis mais caros na entrada de 2027. O movimento veio após o Wall Street Journal relatar que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva. A Fazenda prorrogou o benefício tributário da gasolina até 31 de janeiro, com desconto cerca de 11% menor. “O desconto passa a ser R$ 0,79 por litro”, informou. O petróleo entra no custo dos combustíveis, e o desconto tributário menor deixa menos proteção contra uma possível alta na bomba. Com a volta parcial do PIS/Cofins, a Fazenda prevê deixar de arrecadar R$ 1,78 bilhão no mês, menos que antes. Uma nova prorrogação dependerá da Fazenda.",
+     "O Valor relatou compras de títulos brasileiros por estrangeiros na última semana do ano, atraídos pelos juros, movimento que ajuda a conter o dólar. O relato não informa o volume da entrada, portanto não permite dimensionar esse alívio. A moeda americana terminou 2026 com alta de 3,2% em relação ao fechamento de 2025.",
+     "O Conselho Monetário Nacional reduziu os juros de novos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social, para renda de R$ 5.000,01 a R$ 7.600. O crédito fica mais barato nesse grupo, mas a notícia não informa quantos contratos serão alcançados.",
+     "A Abrasce registrou alta de 14,6% nas vendas dos shoppings de 18 a 24 de dezembro ante 2025, sem descontar a inflação. Uma semana desse segmento não demonstra recuperação do conjunto da economia. Na química, João Luiz Zuñeda, da Maxiquim, prevê que a recuperação capaz de destravar investimentos pode ficar somente para 2028."
+    ]
+   }
+  ],
+  "pesquisa": {
+   "versao": 5,
+   "ok": true,
+   "em": "2027-01-01T04:01:55-03:00",
+   "meta": [
+    {
+     "etapa": "pesquisa",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "63ca86ab72cbb4faefbaf6ef28f41f0babefb5d104f28ecff40b7432ca1df0da",
+     "system_sha256": "7d338b0f7faababd8db8f53189e7a32546b848b561061d4e294f3b79f5f9098d",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 1.2340602,
+     "turnos": 17,
+     "duracao_s": 95,
+     "modelos": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "569c2e70-8a1d-41cb-bd5e-7db287518fe2"
+    },
+    {
+     "etapa": "segunda_busca",
+     "motor": "claude",
+     "modelo_pedido": "opus",
+     "prompt_sha256": "61ebbe6e33ed990a9cfb4b6990b90b1bcf8d97314b11ef89662f6a00d5107d20",
+     "system_sha256": "edc8fb889d3204a6945878dc908b6b0c58281bc0d34401d5e7f337f88940f5f6",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.6315997,
+     "turnos": 11,
+     "duracao_s": 117,
+     "modelos": [
+      "claude-opus-5-5",
+      "claude-haiku-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "4774fb73-1a6d-4d14-beac-7509d980d786"
+    },
+    {
+     "etapa": "apanhado",
+     "motor": "claude",
+     "modelo_pedido": "sonnet",
+     "prompt_sha256": "083bc19b105c6451043eb692d1b8704e906b346df3aedac06570f59f4bf95ded",
+     "system_sha256": "63503df868de074bda4a59d070d732e2a28c75bce4b5849cec298d2a72a698ea",
+     "returncode": 0,
+     "is_error": false,
+     "custo_usd": 0.3166268,
+     "turnos": 12,
+     "duracao_s": 73,
+     "modelos": [
+      "claude-sonnet-5-5"
+     ],
+     "permission_denials": [],
+     "session_id": "c68538d3-ad36-4415-a9e6-2de7e7ffa0eb"
+    }
+   ],
+   "offline": false,
+   "historia": "guerra_petroleo",
+   "segunda": "desconfianca_eleicao",
+   "modo": "comum",
+   "o_que_mudou": [
+    {
+     "item": 1,
+     "id": "guerra_petroleo",
+     "titulo": "A guerra no Oriente Médio e o petróleo",
+     "pontos": 3.0,
+     "principal": true,
+     "segunda": false
+    },
+    {
+     "item": 2,
+     "id": "desconfianca_eleicao",
+     "titulo": "Desconfiança de quem investe depois da eleição",
+     "pontos": 2.0,
+     "principal": false,
+     "segunda": true
+    },
+    {
+     "item": 3,
+     "id": "credito_inadimplencia",
+     "titulo": "Crédito caro e inadimplência recorde",
+     "pontos": 2.0,
+     "principal": false,
+     "segunda": false
+    },
+    {
+     "item": 4,
+     "id": "ritmo_emprego",
+     "titulo": "Ritmo da economia e emprego: a queda do PIB e a previsão de 2027",
+     "pontos": 1.5,
+     "principal": false,
+     "segunda": false
+    }
+   ],
+   "apanhado": {
+    "ok": true,
+    "historias": [
+     {
+      "item": 3,
+      "o_que_mudou": "Duas decisões já tomadas. (1) O perdão das dívidas previdenciárias dos MEIs começa em 1º/1/2027, pela Lei Complementar 238, de 21/10/2026, para débitos vencidos até 13/10/2026. A PGFN estima cerca de 4 milhões de beneficiados. O estoque é de R$ 12,57 bilhões, e a PGFN classifica cerca de 86% como de difícil ou impossível recuperação. O teto do MEI sobe de R$ 81 mil para R$ 110 mil. (2) O CMN, em reunião extraordinária em 30/12, baixou o juro do Minha Casa, Minha Vida com recursos do Fundo Social, na Faixa 3 (renda de R$ 5.000,01 a R$ 7.600), de 8,16% para 7,50% ao ano (não cotistas do FGTS) e de 7,66% para 7% (cotistas).",
+      "pressao": "Dívidas das famílias (e, de leve, Juro)",
+      "efeito": "Pouco. O perdão é do governo sobre dívida que ele próprio já dava como quase perdida: R$ 12,57 bi dão cerca de R$ 3.142 por MEI, e 86% do estoque já era de difícil recuperação. Ele não mexe nos 28,9% da renda das famílias que vão para parcelas e juros (mais alto que em 99% dos meses desde 2005), que são dívidas com bancos e cartões. O corte do CMN vale só para novos financiamentos da Faixa 3: num financiamento de R$ 300 mil em 30 anos, a primeira parcela na SAC cai de R$ 2.800,79 para R$ 2.646,81 (-5,5%). É um exemplo de conta, e a notícia não traz o volume de contratos. Não muda a Selic de 13,75%.",
+      "quem_decide_e_quando": "O perdão é automático. A PGFN e a Receita começam a baixar as dívidas em 1º/1, e a orientação é conferir o Portal Regularize a partir de 10/1. O benefício depende de o MEI pagar o DAS de janeiro a junho de 2027 (guias de 20/2 a 20/7). O CMN já decidiu a taxa, e ela vale para as novas contratações.",
+      "o_que_mudaria": "O perdão pesaria mais se a baixa devolvesse acesso a crédito e a inadimplência dos MEIs caísse, coisa que o site não mede. O corte do CMN pesaria mais se o volume de contratos da Faixa 3 no Fundo Social fosse grande, e a notícia não o diz. Só uma queda da parcela/renda abaixo de 28,9% mostraria efeito nas famílias.",
+      "vezes": "",
+      "caderno": [
+       "c601",
+       "c602",
+       "c603",
+       "c604",
+       "c605",
+       "c606"
+      ]
+     },
+     {
+      "item": 4,
+      "o_que_mudou": "Duas notícias de lados opostos. (1) A Abrasce, com dados da Cielo, diz que os shoppings venderam R$ 6,83 bilhões de 18 a 24/12/2026, alta de 14,6% sobre 2025 e recorde para o Natal; gasto médio de R$ 222,02 (+0,5%). É dado de uma associação do setor, em valor nominal. (2) A indústria química prevê 2027 com margens pressionadas, fábricas ociosas e investimentos adiados, segundo o analista João Luiz Zuñeda, da Maxiquim. Segundo a Abiquim, em 2026 a produção de químicos de uso industrial deve cair 7,7% e o uso da capacidade, 55%, contra 59% em 2025.",
+      "pressao": "Ritmo da economia (Emprego e Renda só de leve)",
+      "efeito": "Pouco nas duas. Uma semana de vendas de Natal nos shoppings é um recorte pequeno do consumo do trimestre e em valores nominais. Ela não contradiz a prévia do PIB do BC, que caiu 0,4% nos 3 meses até outubro, e desemprego e renda já estão em bom nível na série. A indústria química é um setor, e a notícia traz sinal (55% da capacidade), mas não medida de emprego. Só pesa no Ritmo da economia se o investimento adiado se espalhar por outros setores. É coerente com os 0,6% de PIB esperados pelos bancos em 2027, mas não os muda.",
+      "quem_decide_e_quando": "Não há passo marcado. Os dados que decidem são a prévia do PIB do BC e o PIB do 4º trimestre do IBGE, e os números de 2027 da Abiquim. Segundo Zuñeda, a retomada dos investimentos pode ficar só para 2028. Em janeiro o setor passa a contar com o programa Presiq, de incentivos.",
+      "o_que_mudaria": "As vendas de Natal pesariam mais se o varejo do IBGE do 4º trimestre, descontada a inflação, confirmasse a alta, e menos se ela ficasse só nos preços. A previsão química pesaria mais se outros setores industriais também adiassem investimento ou se a produção industrial seguisse em queda, e menos se o gás mais barato (cerca de US$ 5 contra US$ 10 por milhão de BTU) saísse do papel.",
+      "vezes": "",
+      "caderno": [
+       "c607",
+       "c608",
+       "c609",
+       "c610"
+      ]
+     }
+    ]
+   },
+   "pesquisa": {
+    "perguntas": [
+     {
+      "pergunta": "O que mudou na isenção da gasolina e quanto custa?",
+      "resposta": "A Fazenda prorrogou até 31/1/2027 a desoneração da gasolina, mas cortou o desconto de R$ 0,89 para R$ 0,79 por litro, cerca de 11%. A Fazenda estima renúncia de R$ 1,78 bi no mês, contra R$ 2 bi antes. O etanol hidratado segue com PIS/Cofins zerado. Segundo a Folha, a diferença vem da volta parcial do PIS/Cofins, e a Cide continua zerada. O decreto de 31/12 não foi lido no original: a leitura vem da Agência Brasil e da Folha. O Decreto 13.200 (válido até 31/12) foi lido no Senado. O custo mensal da gasolina é cerca de 3% do subsídio de ~R$ 60 bi de 2026, número da Fazenda.",
+      "caderno": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c11"
+      ]
+     },
+     {
+      "pergunta": "Qual é a régua: o petróleo a US$ 90 pesa na inflação, que já está acima do teto?",
+      "resposta": "O Brent fechou 2026 a US$ 90,33, alta de 7,13% no dia (de US$ 84,32). O IPCA em 12 meses foi de 4,82% em novembro, acima do teto de 4,5%. A meta só é descumprida após seis meses seguidos fora da faixa. O Focus (24/12) prevê IPCA de 5,21% em 2026 e 5,38% em 2027. A alta do dia veio de um relato do Wall Street Journal (Trump avalia ataques, sem decisão definitiva), e não de ataque confirmado. O corte do desconto da gasolina e o petróleo mais caro empurram os preços para cima.",
+      "caderno": [
+       "c6",
+       "c7",
+       "c8",
+       "c9",
+       "c10"
+      ]
+     },
+     {
+      "pergunta": "O que os subsídios aos combustíveis fazem com as contas do governo?",
+      "resposta": "A Folha relata que as políticas de contenção de preços dos combustíveis geraram impacto de ao menos R$ 75 bi nas contas. A Fazenda não divulgou o custo do diesel em janeiro. O desmame dos subsídios é preocupação da equipe de Trabuco, segundo a Folha. A dívida do governo foi de 82,4% para 83,6% do PIB de agosto a novembro, nos dados do site.",
+      "caderno": [
+       "c12",
+       "c13",
+       "c14"
+      ]
+     },
+     {
+      "pergunta": "O que a segunda história (confiança de quem investe) trouxe de novo em 31/12?",
+      "resposta": "O dólar fechou 2026 a R$ 5,68 no site (R$ 5,73 no Poder360). Em 12 meses a alta é de 3,2%, cerca de 0,3 ponto de IPCA pelo repasse do Banco Central. O Valor relata demanda de estrangeiros por juros brasileiros na última semana do ano, com gestoras globais otimistas com a renda fixa em reais em 2027. É relato de jornal, sem número de fluxo. O Focus prevê câmbio de R$ 5,55 em 2027.",
+      "caderno": [
+       "c15",
+       "c16",
+       "c17"
+      ]
+     },
+     {
+      "pergunta": "O que vem a seguir e quem decide?",
+      "resposta": "A isenção vai até 31/1, e a subvenção ao diesel de R$ 2,12 por litro vale 30 dias a partir de 27/12 (Portaria 3.832). As duas dependem da Fazenda, já com Trabuco. O Copom decide em 27/1 e o IPCA de dezembro sai em 12/1. Bancos de Wall Street esperam petróleo mais barato em 2027 (FT, via Valor). O último ciclo de corte da Selic foi de 15% a 13,75%, de março a setembro de 2026.",
+      "caderno": [
+       "c18",
+       "c19",
+       "c20"
+      ]
+     },
+     {
+      "pergunta": "O que a primeira busca não tinha achado: O decreto de 31/12 e a nota da Fazenda (a pesquisa não leu; dúvida se os R$ 0,10 são PIS/Cofins ou Cide)",
+      "resposta": "Decreto 13.226, de 30/12/2026, publicado no DOU em 31/12: a Cide segue zerada até 31/1/2027 e o PIS/Cofins da gasolina passa a ter coeficiente de redução de 0,8738 (volta parcial). Então os R$ 0,10 são PIS/Cofins, e não Cide. O etanol fica com PIS/Cofins zerado até 31/1. Na nota da própria Fazenda (31/12): desconto de R$ 0,79, impacto de R$ 1,78 bi, contra R$ 2 bi antes.",
+      "caderno": [
+       "c101",
+       "c3"
+      ]
+     }
+    ],
+    "o_que_falta": "Continua sem resposta depois de duas buscas: Custo da renovação do auxílio ao diesel por 30 dias a partir de 27/12 (Portaria 3.832) (procurado em: nota da Fazenda de 31/12 (sem custo do diesel); buscas 'subvenção diesel renovada 30 dias 27 de dezembro Portaria 3.832 custo bilhões Fazenda' e 'gov.br/fazenda subvenção diesel R$ 2,12 mais 30 dias dezembro 2026 impacto'. Os valores achados (até R$ 10,5 bi) são da renovação de novembro, em sites fora da lista.); Fechamento do Brent pelo dono (ICE), para trocar c6 (procurado em: Não deu tempo de buscar a página da ICE; o dado fica com o relato da EFE na Gazeta do Povo (c6)); Página do dono dos R$ 75 bi (c12) (procurado em: As buscas sobre o diesel citam R$ 75 bi atribuídos ao Planejamento, mas em sites fora da lista, sem a página do ministério aberta)",
+    "pagina_que_falta": "",
+    "segunda_busca": {
+     "achou": 1,
+     "nao_achou": 3,
+     "muda_o_argumento": "O decreto resolve a dúvida da pesquisa: o corte de R$ 0,10 vem da volta parcial do PIS/Cofins (coeficiente 0,8738), e a Cide continua zerada até 31/1. O texto legal confirma a Folha e descarta a hipótese da Cide. O custo do diesel em janeiro segue sem número oficial."
+    }
+   },
+   "pagina_que_falta": "",
+   "escrita": {
+    "chamadas": [
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "c3684c1588b7f6d5135e07a19294dc044aa928158720da08b429f556aabd3a30",
+      "system_sha256": "bf9f8c62871931339493873dd7c9166bf59883ddb9b1366134068e8efe6e5164",
+      "returncode": 0,
+      "duracao_s": 54,
+      "tokens_entrada": 46820,
+      "tokens_saida": 2426,
+      "tokens_raciocinio": 1034
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "0929fad11c55beb1463c8a601766cbb8bdcfaf305fd354e92aa3b99c953f2f0f",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 28,
+      "tokens_entrada": 7086,
+      "tokens_saida": 1427,
+      "tokens_raciocinio": 0
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "5839e9e6c17f20c74cd817ce1c838d8c728e3c42f239faddad93baece5db8d75",
+      "system_sha256": "81b624ed8ac446e27273923d3c31fd3e1afbdf1bfdf1eae3fdef24a09372a1ea",
+      "returncode": 0,
+      "duracao_s": 113,
+      "tokens_entrada": 49177,
+      "tokens_saida": 4381,
+      "tokens_raciocinio": 3484
+     },
+     {
+      "etapa": "redator",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-astra",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6-astra"
+      ],
+      "prompt_sha256": "1b935b9e74445daeb6d8542e140814fc91ce98b26dd0ae7c18ce7e3700d69ba3",
+      "system_sha256": "bf9f8c62871931339493873dd7c9166bf59883ddb9b1366134068e8efe6e5164",
+      "returncode": 0,
+      "duracao_s": 42,
+      "tokens_entrada": 48296,
+      "tokens_saida": 1889,
+      "tokens_raciocinio": 428
+     },
+     {
+      "etapa": "leitor",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6-luna",
+      "raciocinio": "medium",
+      "modelos": [
+       "gpt-6-luna"
+      ],
+      "prompt_sha256": "de77af0730a07f80ce3c37951b32956e10636c6279d02763094d9dc3321e28e0",
+      "system_sha256": "7e2e85c97ff1316fe0679433702bd03f479ad18937418dae52590161394b6695",
+      "returncode": 0,
+      "duracao_s": 20,
+      "tokens_entrada": 7067,
+      "tokens_saida": 980,
+      "tokens_raciocinio": 221
+     },
+     {
+      "etapa": "aprovador",
+      "motor": "codex",
+      "modelo_pedido": "gpt-6.1-sol",
+      "raciocinio": "high",
+      "modelos": [
+       "gpt-6.1-sol"
+      ],
+      "prompt_sha256": "f7965b87e8ba39ff691401d4c6657108b1ab41467e69fb471c960fffe40dcb3d",
+      "system_sha256": "42f8c04c2961335cdb8a968686bd5ecca34ac4f7db03909f645ecc908ae8385b",
+      "returncode": 0,
+      "duracao_s": 15,
+      "tokens_entrada": 49878,
+      "tokens_saida": 478,
+      "tokens_raciocinio": 268
+     }
+    ],
+    "versoes": [
+     {
+      "sha": "32922681e0f8c07c",
+      "artigo": {
+       "titulo": "Brent sobe 7,13% e fecha o ano a US$ 90,33",
+       "pergunta_semana": "",
+       "texto": "O Brent subiu 7,13% ontem, a US$ 90,33, acrescentando risco de combustíveis mais caros na entrada de 2027 [c6, c7]. O movimento veio após o Wall Street Journal relatar que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva [c7]. A Fazenda prorrogou o benefício tributário da gasolina até 31 de janeiro, mas diminuiu o desconto [c1]. “O desconto passa a ser R$ 0,79 por litro”, informou, ante R$ 0,89 antes [c101, c1]. Parte do PIS/Cofins volta a ser cobrada, e a receita que o governo prevê deixar de arrecadar cai de R$ 2 bilhões para R$ 1,78 bilhão no mês [c3, c101]. Uma nova prorrogação dependerá da Fazenda [c1].\n\nO Valor relatou compras de títulos brasileiros por estrangeiros na última semana do ano, atraídos pelos juros, movimento que ajuda a conter o dólar [c16]. O relato não informa o volume da entrada, portanto não permite dimensionar esse alívio [c16]. Na série fornecida, a moeda americana terminou 2026 com alta de 3,2% [c15].\n\nO Conselho Monetário Nacional reduziu os juros de novos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social, para renda de R$ 5.000,01 a R$ 7.600 [c605]. Para não cotistas do FGTS, a taxa caiu de 8,16% para 7,50% ao ano [c605]. O crédito fica mais barato nesse grupo, mas a notícia não informa quantos contratos serão alcançados [c605].\n\nA Abrasce registrou alta de 14,6% nas vendas dos shoppings de 18 a 24 de dezembro ante 2025, sem descontar a inflação [c607]. Uma semana desse segmento não demonstra recuperação do conjunto da economia [c607, c610]. Na química, João Luiz Zuñeda, da Maxiquim, prevê que a recuperação capaz de destravar investimentos pode ficar somente para 2028 [c609].",
+       "argumento": "O petróleo mais caro e o desconto menor da gasolina acrescentam risco aos preços, enquanto os alívios financeiros e setoriais permanecem limitados em alcance.",
+       "porque": "Segundo relato do Poder360 sobre apuração do Wall Street Journal, o petróleo subiu depois da notícia de que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 2,
+         "lente": "tamanho"
+        },
+        {
+         "item": 3,
+         "lente": "tamanho"
+        },
+        {
+         "item": 4,
+         "lente": "tamanho"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "voz: 1.2 número por frase, e a voz pede perto de um a cada duas; fica o número que carrega o argumento, e o resto vai por comparação (\"o maior desde 2005\")",
+        "o texto tem 263 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O texto reúne quatro sinais: o petróleo subiu após notícia de possíveis ataques ao Irã; a gasolina teve o benefício tributário prorrogado, mas com desconto menor; compras estrangeiras de títulos ajudaram a conter o dólar, embora sem volume informado; e o crédito do Minha Casa, Minha Vida ficou mais barato para uma faixa de renda. As vendas de shoppings cresceram na semana do Natal, mas isso não prova uma recuperação ampla, e a recuperação da indústria química pode demorar até 2028. O movimento com maior peso imediato é a alta do Brent, pelo risco de combustíveis mais caros.",
+        "por_que": "O preço do petróleo reagiu à possibilidade de novos ataques ao Irã. Ao mesmo tempo, o desconto tributário da gasolina diminuiu e parte do PIS/Cofins voltou a ser cobrada. Juros menores reduzem o custo dos financiamentos para o grupo indicado. Já as compras de títulos por estrangeiros podem conter o dólar, mas o texto não informa o tamanho desse fluxo.",
+        "consequencia": "Há risco de pressão sobre os preços dos combustíveis na entrada de 2027, apesar da prorrogação temporária do benefício. Para a faixa de renda descrita, novos financiamentos do Minha Casa, Minha Vida ficam mais baratos. Os dados de vendas dos shoppings mostram alta em um período específico, enquanto a previsão para a recuperação química aponta possível demora nos investimentos.",
+        "limite": "O texto não confirma que haverá ataques ao Irã, nem explica se ou como a alta do Brent chegará aos preços dos combustíveis no Brasil. Não informa o volume das compras estrangeiras de títulos nem quantos financiamentos serão beneficiados. A alta das vendas dos shoppings é nominal e cobre apenas uma semana e um segmento; a previsão para a química é atribuída a um entrevistado."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "aumentando o risco de combustíveis mais caros na entrada de 2027",
+         "o_que_entendi": "A alta do Brent pode pressionar os combustíveis.",
+         "o_que_precisei_adivinhar": "O texto não explica o caminho entre a cotação internacional e os preços no Brasil, nem se a alta já se refletiu em algum preço."
+        },
+        {
+         "local": "p1",
+         "trecho": "Uma nova prorrogação dependerá da Fazenda.",
+         "o_que_entendi": "A continuidade do benefício depois de 31 de janeiro não está garantida.",
+         "o_que_precisei_adivinhar": "Não fica claro se haverá critérios ou prazo para essa decisão."
+        },
+        {
+         "local": "p2",
+         "trecho": "movimento que ajuda a conter o dólar",
+         "o_que_entendi": "As compras de títulos por estrangeiros podem reduzir a pressão sobre a moeda americana.",
+         "o_que_precisei_adivinhar": "Sem o volume da entrada, não dá para saber o tamanho do efeito; também não é explicado como esse fluxo se relaciona com a alta anual de 3,2%."
+        },
+        {
+         "local": "p3",
+         "trecho": "O crédito fica mais barato nesse grupo",
+         "o_que_entendi": "A taxa menor reduz o custo do financiamento para não cotistas do FGTS na faixa de renda indicada.",
+         "o_que_precisei_adivinhar": "O texto não informa quantos contratos poderão usar a nova taxa, nem se há outras condições de elegibilidade relevantes."
+        },
+        {
+         "local": "p4",
+         "trecho": "a recuperação capaz de destravar investimentos pode ficar somente para 2028",
+         "o_que_entendi": "A recuperação da indústria química que levaria a novos investimentos talvez demore até 2028.",
+         "o_que_precisei_adivinhar": "Não são apresentados os sinais ou as condições que sustentam essa previsão."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Por qual mecanismo e em que condições a alta do Brent poderia encarecer os combustíveis no Brasil?",
+         "trecho_que_a_provocou": "acrescentando risco de combustíveis mais caros na entrada de 2027",
+         "por_que_importa_para_entender_a_resposta": "Sem esse elo, fica sem explicação a principal consequência destacada para a alta do petróleo."
+        },
+        {
+         "pergunta": "O que determinaria a decisão da Fazenda sobre uma nova prorrogação do benefício?",
+         "trecho_que_a_provocou": "Uma nova prorrogação dependerá da Fazenda.",
+         "por_que_importa_para_entender_a_resposta": "Isso ajudaria a entender por quanto tempo o desconto menor pode valer e o que poderia mantê-lo."
+        },
+        {
+         "pergunta": "Qual foi o volume das compras de títulos brasileiros por estrangeiros?",
+         "trecho_que_a_provocou": "O relato não informa o volume da entrada",
+         "por_que_importa_para_entender_a_resposta": "O volume é necessário para avaliar a dimensão do alívio sobre o dólar."
+        },
+        {
+         "pergunta": "Quantos contratos podem ser alcançados pela redução dos juros do Minha Casa, Minha Vida?",
+         "trecho_que_a_provocou": "a notícia não informa quantos contratos serão alcançados",
+         "por_que_importa_para_entender_a_resposta": "Sem essa informação, não dá para dimensionar o alcance prático do crédito mais barato."
+        },
+        {
+         "pergunta": "Que condições ou sinais sustentam a previsão de recuperação da indústria química somente em 2028?",
+         "trecho_que_a_provocou": "João Luiz Zuñeda, da Maxiquim, prevê que a recuperação capaz de destravar investimentos pode ficar somente para 2028.",
+         "por_que_importa_para_entender_a_resposta": "A previsão é uma conclusão relevante, mas o texto não mostra sua condição principal ou o raciocínio que a sustenta."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Brent sobe 7,13% e fecha o ano a US$ 90,33",
+         "como_li": "O título apresenta a alta do Brent como fato central. Lido sozinho, não deixa claro que o corpo também trata de tributação da gasolina, dólar, crédito habitacional e indicadores setoriais, nem que a referência é a entrada de 2027."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": false,
+       "problemas": [
+        {
+         "id": "",
+         "impacto": "alto",
+         "confianca": "alta",
+         "tipo": "compreensao",
+         "local": "p1",
+         "trecho": "O Brent subiu 7,13% ontem, a US$ 90,33, acrescentando risco de combustíveis mais caros na entrada de 2027",
+         "problema": "Falta o elo entre a cotação internacional do petróleo e o custo dos combustíveis brasileiros, mecanismo da principal consequência anunciada. O leitor frio precisou adivinhá-lo.",
+         "efeito_para_a_leitora": "Ela repete que existe risco de combustível mais caro, mas não consegue explicar por qual caminho isso aconteceria nem distinguir essa pressão de um reajuste já observado.",
+         "evidencias": [
+          "c6 e c8 documentam a alta internacional, não um aumento nos preços brasileiros.",
+          "c2 registra a exposição do mercado brasileiro às oscilações externas.",
+          "c3 e c101 mostram a volta parcial do PIS/Cofins e a redução da proteção tributária.",
+          "O leitor frio identifica expressamente a ausência desse mecanismo como dificuldade na consequência principal."
+         ],
+         "correcao_necessaria": "Explicar em uma frase o petróleo como custo dos combustíveis e como o desconto tributário menor reduz o amortecimento desse custo. Preservar o caráter potencial: o material não mede repasse à bomba nem estabelece quanto ou quando ocorreria. Substituir uma frase acessória, sem alongar o texto."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "p1 e p3",
+         "trecho": "O Brent subiu 7,13% ontem, a US$ 90,33; ante R$ 0,89 antes; de 8,16% para 7,50% ao ano",
+         "problema": "O diagnóstico de densidade numérica procede: o corpo acumula cotação exata, percentuais e pares de valores, sem hierarquizar os números que carregam o argumento.",
+         "efeito_para_a_leitora": "A precisão concorrente dificulta perceber o essencial: petróleo em forte alta, proteção tributária menor e alívio habitacional restrito.",
+         "evidencias": [
+          "A conferência do código registra 1,2 número por frase.",
+          "c8 oferece a alta diária arredondada de 7,1%.",
+          "c4 oferece a comparação do desconto: redução de cerca de 11%.",
+          "c605 sustenta as taxas e o grupo beneficiado; reproduzir todas as taxas não é necessário para preservar esse alcance."
+         ],
+         "correcao_necessaria": "Priorizar a alta diária no corpo, dispensando repetir a cotação exata do título. Apresentar o desconto como cerca de 11% menor e reduzir o detalhamento das taxas habitacionais, preservando as condições de acesso."
+        },
+        {
+         "id": "",
+         "impacto": "medio",
+         "confianca": "alta",
+         "tipo": "voz",
+         "local": "p2",
+         "trecho": "Na série fornecida, a moeda americana terminou 2026 com alta de 3,2%",
+         "problema": "“Na série fornecida” expõe o material de produção em vez de identificar publicamente o alcance do dado.",
+         "efeito_para_a_leitora": "A frase remete a uma série que ela não recebeu e deixa a referência com aparência de anotação interna.",
+         "evidencias": [
+          "c15 identifica a comparação: fechamento de 2026 contra fechamento de 2025, com alta de 3,2%."
+         ],
+         "correcao_necessaria": "Retirar “Na série fornecida” e afirmar a comparação anual diretamente, mantendo c15 como fonte."
+        }
+       ],
+       "resolvidas": [],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [
+       "R1",
+       "R2",
+       "R3"
+      ],
+      "pronta": false,
+      "concentrada": false
+     },
+     {
+      "sha": "5098cb577b7116b9",
+      "artigo": {
+       "titulo": "Brent sobe 7,13% e fecha o ano a US$ 90,33",
+       "pergunta_semana": "",
+       "texto": "O Brent subiu 7,1% ontem, acrescentando risco de combustíveis mais caros na entrada de 2027 [c8, c2]. O movimento veio após o Wall Street Journal relatar que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva [c7]. A Fazenda prorrogou o benefício tributário da gasolina até 31 de janeiro, com desconto cerca de 11% menor [c1, c4]. “O desconto passa a ser R$ 0,79 por litro”, informou [c101]. O petróleo entra no custo dos combustíveis, e o desconto tributário menor deixa menos proteção contra uma possível alta na bomba [c2, c3, c6, c101]. Com a volta parcial do PIS/Cofins, a Fazenda prevê deixar de arrecadar R$ 1,78 bilhão no mês, menos que antes [c3, c101]. Uma nova prorrogação dependerá da Fazenda [c1].\n\nO Valor relatou compras de títulos brasileiros por estrangeiros na última semana do ano, atraídos pelos juros, movimento que ajuda a conter o dólar [c16]. O relato não informa o volume da entrada, portanto não permite dimensionar esse alívio [c16]. A moeda americana terminou 2026 com alta de 3,2% em relação ao fechamento de 2025 [c15].\n\nO Conselho Monetário Nacional reduziu os juros de novos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social, para renda de R$ 5.000,01 a R$ 7.600 [c605]. O crédito fica mais barato nesse grupo, mas a notícia não informa quantos contratos serão alcançados [c605].\n\nA Abrasce registrou alta de 14,6% nas vendas dos shoppings de 18 a 24 de dezembro ante 2025, sem descontar a inflação [c607]. Uma semana desse segmento não demonstra recuperação do conjunto da economia [c607, c610]. Na química, João Luiz Zuñeda, da Maxiquim, prevê que a recuperação capaz de destravar investimentos pode ficar somente para 2028 [c609].",
+       "argumento": "O petróleo mais caro e a proteção tributária menor pressionam os combustíveis, enquanto os demais alívios permanecem restritos ou sem dimensão conhecida.",
+       "porque": "Segundo relato do Wall Street Journal, o petróleo subiu após a notícia de que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva.",
+       "lentes": [
+        {
+         "item": 1,
+         "lente": "quem_decide"
+        },
+        {
+         "item": 2,
+         "lente": "tamanho"
+        },
+        {
+         "item": 3,
+         "lente": "o_que_mudaria"
+        },
+        {
+         "item": 4,
+         "lente": "tamanho"
+        }
+       ]
+      },
+      "checagens": {
+       "impedimentos": [],
+       "diagnosticos": [
+        "o texto tem 260 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+       ]
+      },
+      "leitura": {
+       "entendi": {
+        "resposta": "O principal recado é que o petróleo subiu e pode pressionar o preço dos combustíveis no início de 2027. Ao mesmo tempo, o desconto tributário da gasolina foi prorrogado por pouco tempo e ficou menor. Nos outros temas: compras de títulos brasileiros por estrangeiros podem ajudar a conter o dólar, mas não há dado para medir o efeito; o crédito do Minha Casa, Minha Vida ficou mais barato para uma faixa de renda; e os shoppings venderam mais na semana do Natal, enquanto a recuperação da indústria química pode demorar até 2028.",
+        "por_que": "A alta do Brent é ligada ao risco de novos ataques ao Irã. Como o petróleo entra no custo dos combustíveis, e o desconto menor oferece menos proteção, há uma combinação que pode favorecer preços mais altos na bomba. Os demais movimentos têm mecanismos ou escopos mais delimitados: juros atraem compradores de títulos, a mudança no MCMV reduz o custo do crédito em uma faixa de renda e a Abrasce compara as vendas de uma semana com o ano anterior.",
+        "consequencia": "O risco mais imediato para famílias e empresas é combustível mais caro na entrada de 2027. A política de crédito habitacional melhora para o grupo indicado, e o dado dos shoppings aponta vendas maiores naquele período. Para o dólar, o texto sugere algum alívio, sem permitir saber quanto.",
+        "limite": "A alta do petróleo não significa, por si só, que o preço na bomba subirá: o texto fala em risco, não em aumento já ocorrido. Também não dimensiona o efeito das compras de títulos sobre o dólar nem quantos financiamentos serão afetados. A alta das vendas dos shoppings é nominal e cobre uma semana e um segmento, não a economia toda."
+       },
+       "dificuldades": [
+        {
+         "local": "p1",
+         "trecho": "Com a volta parcial do PIS/Cofins, a Fazenda prevê deixar de arrecadar R$ 1,78 bilhão no mês, menos que antes.",
+         "o_que_entendi": "A Fazenda estima uma perda de arrecadação mensal menor do que em período anterior.",
+         "o_que_precisei_adivinhar": "O texto não explica por que a volta parcial dos tributos leva a uma perda de arrecadação, nem a que período ou valor se refere “menos que antes”."
+        }
+       ],
+       "perguntas_que_ficaram": [
+        {
+         "pergunta": "Qual seria o caminho entre os novos ataques ao Irã e uma alta do preço dos combustíveis no Brasil, e em que condições ela chegaria à bomba?",
+         "trecho_que_a_provocou": "p1: “Trump avalia novos ataques ao Irã” e “O petróleo entra no custo dos combustíveis”.",
+         "por_que_importa_para_entender_a_resposta": "O texto aponta risco de combustíveis mais caros, mas não explicita como o cenário geopolítico afetaria o petróleo e depois os preços locais."
+        }
+       ],
+       "titulos_ambiguos": [
+        {
+         "titulo": "Brent sobe 7,13% e fecha o ano a US$ 90,33",
+         "como_li": "O título informa uma alta diária de 7,13% e o preço de fechamento do Brent no fim do ano. Não deixa claro, sozinho, que a alta pode trazer risco de combustíveis mais caros no Brasil."
+        }
+       ]
+      },
+      "parecer": {
+       "pode_publicar": true,
+       "problemas": [],
+       "resolvidas": [
+        {
+         "id": "R1",
+         "prova": "O texto explica que o petróleo entra no custo dos combustíveis e que o desconto menor reduz a proteção contra uma possível alta. O leitor frio reproduziu esse mecanismo e distinguiu risco de reajuste observado."
+        },
+        {
+         "id": "R2",
+         "prova": "O corpo arredonda a alta para 7,1%, não repete a cotação do título, compara o desconto como 11% menor e retira o par de taxas habitacionais, preservando o grupo beneficiado."
+        },
+        {
+         "id": "R3",
+         "prova": "“Na série fornecida” foi substituído pela comparação explícita com o fechamento de 2025."
+        }
+       ],
+       "pendencia_da_analise": ""
+      },
+      "bloqueios": [],
+      "pronta": true,
+      "concentrada": false
+     }
+    ],
+    "objecoes": [
+     {
+      "id": "R1",
+      "impacto": "alto",
+      "confianca": "alta",
+      "tipo": "compreensao",
+      "local": "p1",
+      "trecho": "O Brent subiu 7,13% ontem, a US$ 90,33, acrescentando risco de combustíveis mais caros na entrada de 2027",
+      "problema": "Falta o elo entre a cotação internacional do petróleo e o custo dos combustíveis brasileiros, mecanismo da principal consequência anunciada. O leitor frio precisou adivinhá-lo.",
+      "efeito_para_a_leitora": "Ela repete que existe risco de combustível mais caro, mas não consegue explicar por qual caminho isso aconteceria nem distinguir essa pressão de um reajuste já observado.",
+      "evidencias": [
+       "c6 e c8 documentam a alta internacional, não um aumento nos preços brasileiros.",
+       "c2 registra a exposição do mercado brasileiro às oscilações externas.",
+       "c3 e c101 mostram a volta parcial do PIS/Cofins e a redução da proteção tributária.",
+       "O leitor frio identifica expressamente a ausência desse mecanismo como dificuldade na consequência principal."
+      ],
+      "correcao_necessaria": "Explicar em uma frase o petróleo como custo dos combustíveis e como o desconto tributário menor reduz o amortecimento desse custo. Preservar o caráter potencial: o material não mede repasse à bomba nem estabelece quanto ou quando ocorreria. Substituir uma frase acessória, sem alongar o texto.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O texto explica que o petróleo entra no custo dos combustíveis e que o desconto menor reduz a proteção contra uma possível alta. O leitor frio reproduziu esse mecanismo e distinguiu risco de reajuste observado."
+     },
+     {
+      "id": "R2",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "p1 e p3",
+      "trecho": "O Brent subiu 7,13% ontem, a US$ 90,33; ante R$ 0,89 antes; de 8,16% para 7,50% ao ano",
+      "problema": "O diagnóstico de densidade numérica procede: o corpo acumula cotação exata, percentuais e pares de valores, sem hierarquizar os números que carregam o argumento.",
+      "efeito_para_a_leitora": "A precisão concorrente dificulta perceber o essencial: petróleo em forte alta, proteção tributária menor e alívio habitacional restrito.",
+      "evidencias": [
+       "A conferência do código registra 1,2 número por frase.",
+       "c8 oferece a alta diária arredondada de 7,1%.",
+       "c4 oferece a comparação do desconto: redução de cerca de 11%.",
+       "c605 sustenta as taxas e o grupo beneficiado; reproduzir todas as taxas não é necessário para preservar esse alcance."
+      ],
+      "correcao_necessaria": "Priorizar a alta diária no corpo, dispensando repetir a cotação exata do título. Apresentar o desconto como cerca de 11% menor e reduzir o detalhamento das taxas habitacionais, preservando as condições de acesso.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "O corpo arredonda a alta para 7,1%, não repete a cotação do título, compara o desconto como 11% menor e retira o par de taxas habitacionais, preservando o grupo beneficiado."
+     },
+     {
+      "id": "R3",
+      "impacto": "medio",
+      "confianca": "alta",
+      "tipo": "voz",
+      "local": "p2",
+      "trecho": "Na série fornecida, a moeda americana terminou 2026 com alta de 3,2%",
+      "problema": "“Na série fornecida” expõe o material de produção em vez de identificar publicamente o alcance do dado.",
+      "efeito_para_a_leitora": "A frase remete a uma série que ela não recebeu e deixa a referência com aparência de anotação interna.",
+      "evidencias": [
+       "c15 identifica a comparação: fechamento de 2026 contra fechamento de 2025, com alta de 3,2%."
+      ],
+      "correcao_necessaria": "Retirar “Na série fornecida” e afirmar a comparação anual diretamente, mantendo c15 como fonte.",
+      "estado": "resolvida",
+      "desde_versao": 1,
+      "resolvida_na_versao": 2,
+      "prova": "“Na série fornecida” foi substituído pela comparação explícita com o fechamento de 2025."
+     }
+    ],
+    "correcoes": 1,
+    "provedor": "openai",
+    "plano": {
+     "pergunta_central": "O que a alta do petróleo e a renovação do desconto da gasolina mudam na virada do ano?",
+     "resposta_central": "O petróleo acrescenta risco aos preços, enquanto o desconto menor da gasolina reduz a proteção ao consumidor e a perda prevista de arrecadação.",
+     "perguntas_seguintes": [
+      {
+       "pergunta": "A alta veio de um novo ataque?",
+       "por_que_e_necessaria": "Distingue risco militar de ação confirmada.",
+       "resposta_que_o_texto_da": "Trump avalia ataques, segundo apuração do Wall Street Journal, mas ainda não tomou decisão definitiva.",
+       "evidencias": [
+        "c6",
+        "c7"
+       ]
+      },
+      {
+       "pergunta": "O governo manteve toda a redução de impostos?",
+       "por_que_e_necessaria": "A prorrogação poderia ser entendida como manutenção integral do benefício.",
+       "resposta_que_o_texto_da": "O desconto diminuiu, parte do PIS/Cofins voltou e a renúncia prevista caiu; o benefício vai até 31 de janeiro.",
+       "evidencias": [
+        "c1",
+        "c3",
+        "c101"
+       ]
+      },
+      {
+       "pergunta": "A procura estrangeira por títulos mostra recuperação da confiança?",
+       "por_que_e_necessaria": "Separa demanda atraída por juros de melhora comprovada da desconfiança.",
+       "resposta_que_o_texto_da": "A entrada ajuda, mas o relato não informa seu volume, e o dólar terminou o ano mais caro.",
+       "evidencias": [
+        "c15",
+        "c16"
+       ]
+      },
+      {
+       "pergunta": "O crédito habitacional mais barato e as vendas de Natal mostram alívio amplo?",
+       "por_que_e_necessaria": "Preserva os grupos e períodos alcançados pelas notícias.",
+       "resposta_que_o_texto_da": "O corte atende novos contratos específicos; as vendas cobrem uma semana dos shoppings, sem descontar a inflação, enquanto um consultor prevê recuperação distante na química.",
+       "evidencias": [
+        "c605",
+        "c607",
+        "c609",
+        "c610"
+       ]
+      }
+     ],
+     "limite_que_muda_a_leitura": "A alta do petróleo responde à possibilidade de ataques, não a uma ofensiva confirmada, e não quantifica o aumento dos combustíveis no Brasil.",
+     "deixadas_de_fora": [
+      {
+       "pergunta": "Quanto custará todo o apoio aos combustíveis em janeiro?",
+       "motivo": "A nota consultada informa o custo da gasolina, mas não o da renovação do diesel; os totais disponíveis têm abrangências diferentes."
+      },
+      {
+       "pergunta": "Como funciona o perdão das dívidas dos MEIs?",
+       "motivo": "O benefício já foi explicado recentemente; o corte do financiamento habitacional traz a novidade da história do crédito."
+      },
+      {
+       "pergunta": "Qual foi o fechamento exato do dólar citado nas manchetes?",
+       "motivo": "Há divergência não resolvida entre R$ 5,73 e a série fornecida; o texto usa apenas a variação anual calculada nessa série."
+      }
+     ]
+    },
+    "respostas": [
+     [
+      {
+       "id": "R1",
+       "resposta": "corrigido",
+       "explicacao": "Incluída uma frase ligando o petróleo ao custo dos combustíveis e o desconto menor à redução da proteção tributária, sem afirmar repasse já ocorrido. O espaço veio da redução dos detalhes numéricos."
+      },
+      {
+       "id": "R2",
+       "resposta": "corrigido",
+       "explicacao": "A alta diária foi arredondada para 7,1%, sem repetir a cotação no corpo. O desconto aparece como cerca de 11% menor; foram retirados o custo fiscal anterior e o par de taxas habitacionais, preservando o grupo atendido."
+      },
+      {
+       "id": "R3",
+       "resposta": "corrigido",
+       "explicacao": "Retirada a expressão de produção. A frase agora compara diretamente os fechamentos de 2026 e 2025, com apoio em c15."
+      }
+     ]
+    ],
+    "estado": "aprovado"
+   },
+   "caderno": [
+    {
+     "id": "c1",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "A Fazenda prorrogou a desoneração da gasolina até 31/1 e reduziu o desconto de R$ 0,89 para R$ 0,79 por litro; o impacto fiscal estimado é de R$ 1,78 bi, contra R$ 2 bi antes.",
+     "numeros": [
+      "R$ 0,89",
+      "R$ 0,79",
+      "R$ 1,78 bi",
+      "R$ 2 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "data": "2026-12-31",
+      "trecho": "“É esperado que o impacto fiscal desta mudança seja de R$1,78 bi, ante os R$ 2 bilhões anteriores”, informou a pasta em nota."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c2",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "A Fazenda justificou prorrogações anteriores pela persistência de riscos de oferta e exposição às oscilações externas.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "data": "2026-12-31",
+      "trecho": "“a prorrogação se justifica pela persistência de riscos de oferta e pela exposição do mercado brasileiro às oscilações externas”."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c3",
+     "tipo": "documento",
+     "dono": "Presidência da República",
+     "afirmacao": "O Decreto 13.226 deixa a Cide da gasolina zerada até 31/1/2027 e, de 1º a 31/1, aplica às alíquotas de PIS/Cofins um coeficiente de redução de 0,8738, e não a redução total: o PIS/Cofins volta em parte. O etanol hidratado segue com PIS/Cofins zerado até 31/1/2027.",
+     "numeros": [
+      "0,8738",
+      "R$ 17,81",
+      "R$ 82,21",
+      "31 de janeiro de 2027"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/en/web/dou/-/decreto-n-13.226-de-30-de-dezembro-de-2026-753673452",
+      "data": "2026-12-31",
+      "trecho": "III - 1º de janeiro de 2027 até 31 de janeiro de 2027, o coeficiente de redução de que trata o inciso I do caput fica fixado em 0,8738 para as gasolinas e suas correntes, exceto a gasolina de aviação.\" (NR) ... \"Art. 1º-A A partir de 10 de outubro de 2026 até 31 de janeiro de 2027, fica reduzida a zero a alíquota específica da Cide para as gasolinas e suas correntes.\""
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     },
+     "fonte_anterior": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+      "data": "2026-12-31",
+      "trecho": "A diferença se deve à volta parcial do PIS/Cofins, zerado até 31 de dezembro. A Cide-Combustíveis continua zerada.",
+      "afirmacao": "A diferença do desconto se deve à volta parcial do PIS/Cofins; a Cide segue zerada; o etanol mantém PIS/Cofins zerado.",
+      "numeros": [
+       "R$ 0,79",
+       "R$ 0,89"
+      ]
+     }
+    },
+    {
+     "id": "c4",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O corte do desconto é de cerca de 11% (R$ 0,10 sobre R$ 0,89).",
+     "numeros": [
+      "11,2"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"0.10/0.89*100\"",
+     "saida": "0.10/0.89*100 = 11,2360 (com 3 casas: 11,236; com 2 casas: 11,24; com 1 casa: 11,2)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "0.10/0.89*100 = 11,2360 (com 3 casas: 11,236; com 2 casas: 11,24; com 1 casa: 11,2)\n"
+     }
+    },
+    {
+     "id": "c5",
+     "tipo": "documento",
+     "dono": "Presidência da República",
+     "afirmacao": "O Decreto 13.200/2026 zerava a Cide da gasolina de 10/10 até 31/12/2026, prazo que a nova prorrogação estende.",
+     "numeros": [
+      "31 de dezembro de 2026"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Senado Federal",
+      "url": "https://legis.senado.leg.br/norma/44602572/publicacao/44606401",
+      "data": "2026-12-10",
+      "trecho": "A partir de 10 de outubro de 2026 até 31 de dezembro de 2026, fica reduzida a zero a alíquota específica da Cide para as gasolinas e suas correntes."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c6",
+     "tipo": "documento",
+     "dono": "ICE (via Agência EFE)",
+     "afirmacao": "O Brent fechou 2026 a US$ 90,33, alta de 7,13% no dia; o WTI fechou a US$ 80,87; a véspera fechou a US$ 84,32.",
+     "numeros": [
+      "90,33",
+      "7,13%",
+      "84,32",
+      "80,87"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Gazeta do Povo (Agência EFE)",
+      "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+      "data": "2026-12-31",
+      "trecho": "O Brent para entrega em março subiu 7,13%, a US$ 90,33 o barril, em Londres. O WTI (petróleo intermediário de Texas) avançou 5,9%, a US$ 80,87, em Nova York."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c7",
+     "tipo": "documento",
+     "dono": "The Wall Street Journal",
+     "afirmacao": "A alta do petróleo veio de relato do WSJ de que Trump avalia retomar ataques ao Irã, sem decisão definitiva.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360",
+      "url": "https://www.poder360.com.br/poder-internacional/petroleo-sobe-66-apos-noticia-de-que-trump-avalia-ataques-ao-ira/",
+      "data": "2026-12-31",
+      "trecho": "De acordo com o jornal norte-americano The Wall Street Journal, Trump avalia novas ações militares depois de semanas de tensão no estreito de Ormuz"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c8",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "A alta do Brent no dia, de US$ 84,32 para US$ 90,33, é de 7,1%.",
+     "numeros": [
+      "7,1"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"(90.33/84.32-1)*100\"",
+     "saida": "(90.33/84.32-1)*100 = 7,1276 (com 3 casas: 7,128; com 2 casas: 7,13; com 1 casa: 7,1)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "(90.33/84.32-1)*100 = 7,1276 (com 3 casas: 7,128; com 2 casas: 7,13; com 1 casa: 7,1)\n"
+     }
+    },
+    {
+     "id": "c9",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O IPCA em 12 meses foi de 4,82% em novembro, acima do teto de 4,5%.",
+     "numeros": [
+      "4,82"
+     ],
+     "comando": ".venv/bin/python src/conta.py valores ipca_12m --de 2026-06",
+     "saida": "2026-11: 4,82",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "ipca_12m (%):\n2026-06: 4,64\n2026-07: 4,44\n2026-08: 4,22\n2026-09: 4,58\n2026-10: 4,63\n2026-11: 4,82\n"
+     }
+    },
+    {
+     "id": "c10",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O Focus de 24/12 previa IPCA de 5,21% em 2026 e 5,38% em 2027.",
+     "numeros": [
+      "5,21",
+      "5,38"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-12-14",
+     "saida": "2026-12-24: IPCA 2027: 5,38",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-12-18: Câmbio 2026: 5,68\n2026-12-18: Câmbio 2027: 5,55\n2026-12-18: Câmbio 2028: 5,60\n2026-12-18: Câmbio 2029: 5,61\n2026-12-18: Câmbio 2030: 5,70\n2026-12-18: IPCA 2026: 5,20\n2026-12-18: IPCA 2027: 5,38\n2026-12-18: IPCA 2028: 4,07\n2026-12-18: IPCA 2029: 4,00\n2026-12-18: IPCA 2030: 3,95\n2026-12-18: IPCA 12m: 5,52\n2026-12-18: PIB Total 2026: 1,69\n2026-12-18: PIB Total 2027: 0,60\n2026-12-18: PIB Total 2028: 1,60\n2026-12-18: PIB Total 2029: 1,97\n2026-12-18: PIB Total 2030: 2,00\n2026-12-18: Selic 2027: 12,75\n2026-12-18: Selic 2028: 11,00\n2026-12-18: Selic 2029: 10,50\n2026-12-18: Selic 2030: 10,00\n2026-12-18: Selic 2031: 10,00\n2026-12-24: Câmbio 2026: 5,67\n2026-12-24: Câmbio 2027: 5,55\n2026-12-24: Câmbio 2028: 5,60\n2026-12-24: Câmbio 2029: 5,61\n2026-12-24: Câmbio 2030: 5,70\n2026-12-24: IPCA 2026: 5,21\n2026-12-24: IPCA 2027: 5,38\n2026-12-24: IPCA 2028: 4,10\n2026-12-24: IPCA 2029: 4,00\n2026-12-24: IPCA 2030: 3,95\n2026-12-24: IPCA 12m: 5,50\n2026-12-24: PIB Total 2026: 1,67\n2026-12-24: PIB Total 2027: 0,60\n2026-12-24: PIB Total 2028: 1,60\n2026-12-24: PIB Total 2029: 1,94\n2026-12-24: PIB Total 2030: 2,00\n2026-12-24: Selic 2027: 12,75\n2026-12-24: Selic 2028: 11,00\n2026-12-24: Selic 2029: 10,50\n2026-12-24: Selic 2030: 10,00\n2026-12-24: Selic 2031: 10,00\n"
+     }
+    },
+    {
+     "id": "c11",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O custo mensal da gasolina (R$ 1,78 bi) é cerca de 3% do subsídio de ~R$ 60 bi estimado pela Fazenda.",
+     "numeros": [
+      "2,97"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"1.78/60*100\"",
+     "saida": "1.78/60*100 = 2,9667 (com 3 casas: 2,967; com 2 casas: 2,97; com 1 casa: 3,0)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "1.78/60*100 = 2,9667 (com 3 casas: 2,967; com 2 casas: 2,97; com 1 casa: 3,0)\n"
+     }
+    },
+    {
+     "id": "c12",
+     "tipo": "documento",
+     "dono": "Folha",
+     "afirmacao": "A Folha relata que as políticas de contenção de preços dos combustíveis geraram impacto de ao menos R$ 75 bi nas contas.",
+     "numeros": [
+      "R$ 75 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+      "data": "2026-12-31",
+      "trecho": "Ao todo, políticas de contenção dos preços dos combustíveis geraram um impacto nas contas de ao menos R$ 75 bilhões"
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c13",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "A nota da Fazenda de 31/12 dá o impacto fiscal só da gasolina (R$ 1,78 bi) e, sobre o diesel, informa o valor por litro e a portaria, sem custo da renovação.",
+     "numeros": [
+      "R$1,78 bi",
+      "R$ 2,12"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério da Fazenda",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "data": "2026-12-31",
+      "trecho": "É esperado que o impacto fiscal desta mudança seja de R$1,78 bi, ante aos R$ 2 bilhões anteriores."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     },
+     "fonte_anterior": {
+      "quem": "Folha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+      "data": "2026-12-31",
+      "trecho": "A Fazenda não divulgou o custo da prorrogação do diesel em janeiro, preferindo informar apenas o impacto fiscal da desoneração da gasolina e etanol.",
+      "afirmacao": "A Fazenda não divulgou o custo da prorrogação do diesel em janeiro, segundo a Folha.",
+      "numeros": [
+       "R$ 2,12"
+      ]
+     }
+    },
+    {
+     "id": "c14",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A dívida do governo foi de 82,4% para 83,6% do PIB de agosto a novembro.",
+     "numeros": [
+      "83,6%"
+     ],
+     "comando": "",
+     "saida": "A dívida do governo foi de 82,4% para 83,6% do PIB, de agosto a novembro.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    },
+    {
+     "id": "c15",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O dólar foi de R$ 5,5024 para R$ 5,6768 em 2026, alta de 3,2%, cerca de 0,3 ponto de IPCA pelo repasse do BC.",
+     "numeros": [
+      "5,6768",
+      "3,2%"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz dolar",
+     "saida": "O dólar foi de R$ 5,5024 em 31/12/2025 para R$ 5,6768 em 31/12/2026: alta de 3,2% em 12 meses.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "O dólar foi de R$ 5,5024 em 31/12/2025 para R$ 5,6768 em 31/12/2026: alta de 3,2% em 12 meses.\nPelas contas do Banco Central (repasse de 0,10 para o IPCA em quatro trimestres, Relatório de Política Monetária de março de 2026), cada 10% de alta do dólar sobe o IPCA em cerca de 1 ponto em um ano. Uma alta de 3,2%, se não voltar, sobe o IPCA em cerca de 0,3 ponto em 12 meses: R$ 100 de compras ficam cerca de R$ 0,30 mais caros do que ficariam sem essa mudança do dólar.\nForça: média. É a estimativa do próprio Banco Central, uma média de muitos anos; o repasse muda com o momento da economia e com quanto a mudança do dólar parece durar. Pesa mais nos importados e no combustível.\n"
+     }
+    },
+    {
+     "id": "c16",
+     "tipo": "documento",
+     "dono": "Valor",
+     "afirmacao": "O Valor relata demanda de estrangeiros por juros brasileiros na última semana do ano e visão favorável de gestoras globais à renda fixa local em 2027.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/intraday/post/2026/12/juro-alto-atrai-estrangeiros-a-renda-fixa-brasileira-na-virada-para-2027.ghtml",
+      "data": "2026-12-31",
+      "trecho": "em um movimento particularmente orientado pela demanda do investidor estrangeiro."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c17",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "O Focus prevê câmbio de R$ 5,55 em 2027.",
+     "numeros": [
+      "5,55"
+     ],
+     "comando": ".venv/bin/python src/conta.py focus --de 2026-12-14",
+     "saida": "2026-12-24: Câmbio 2027: 5,55",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Previsões dos bancos (Focus, mediana) na data da pesquisa, como o site guardou:\n2026-12-18: Câmbio 2026: 5,68\n2026-12-18: Câmbio 2027: 5,55\n2026-12-18: Câmbio 2028: 5,60\n2026-12-18: Câmbio 2029: 5,61\n2026-12-18: Câmbio 2030: 5,70\n2026-12-18: IPCA 2026: 5,20\n2026-12-18: IPCA 2027: 5,38\n2026-12-18: IPCA 2028: 4,07\n2026-12-18: IPCA 2029: 4,00\n2026-12-18: IPCA 2030: 3,95\n2026-12-18: IPCA 12m: 5,52\n2026-12-18: PIB Total 2026: 1,69\n2026-12-18: PIB Total 2027: 0,60\n2026-12-18: PIB Total 2028: 1,60\n2026-12-18: PIB Total 2029: 1,97\n2026-12-18: PIB Total 2030: 2,00\n2026-12-18: Selic 2027: 12,75\n2026-12-18: Selic 2028: 11,00\n2026-12-18: Selic 2029: 10,50\n2026-12-18: Selic 2030: 10,00\n2026-12-18: Selic 2031: 10,00\n2026-12-24: Câmbio 2026: 5,67\n2026-12-24: Câmbio 2027: 5,55\n2026-12-24: Câmbio 2028: 5,60\n2026-12-24: Câmbio 2029: 5,61\n2026-12-24: Câmbio 2030: 5,70\n2026-12-24: IPCA 2026: 5,21\n2026-12-24: IPCA 2027: 5,38\n2026-12-24: IPCA 2028: 4,10\n2026-12-24: IPCA 2029: 4,00\n2026-12-24: IPCA 2030: 3,95\n2026-12-24: IPCA 12m: 5,50\n2026-12-24: PIB Total 2026: 1,67\n2026-12-24: PIB Total 2027: 0,60\n2026-12-24: PIB Total 2028: 1,60\n2026-12-24: PIB Total 2029: 1,94\n2026-12-24: PIB Total 2030: 2,00\n2026-12-24: Selic 2027: 12,75\n2026-12-24: Selic 2028: 11,00\n2026-12-24: Selic 2029: 10,50\n2026-12-24: Selic 2030: 10,00\n2026-12-24: Selic 2031: 10,00\n"
+     }
+    },
+    {
+     "id": "c18",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "A subvenção ao diesel de R$ 2,12 por litro foi renovada por 30 dias a partir de 27/12 pela Portaria 3.832.",
+     "numeros": [
+      "R$ 2,12",
+      "3.832"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "data": "2026-12-31",
+      "trecho": "Já a subvenção ao óleo diesel, de R$ 2,12 por litro, foi renovada por mais 30 dias a partir de 27 de dezembro pela Portaria nº 3.832"
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c19",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Último ciclo de corte da Selic: 15,00% para 13,75% (-1,25 ponto), de 2026-03 a 2026-09.",
+     "numeros": [
+      "13,75",
+      "1,25"
+     ],
+     "comando": ".venv/bin/python src/conta.py ciclos",
+     "saida": "corte de 2026-03 a 2026-09: de 15,00% para 13,75% (-1,25 ponto(s))",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "Ciclos da Selic desde 2002, mês a mês (uma pausa no meio de um ciclo não o interrompe, se ele segue para o mesmo lado):\ncorte de 2002-02 a 2002-07: de 19,00% para 18,00% (-1,00 ponto(s))\nalta de 2002-10 a 2003-02: de 18,00% para 26,50% (+8,50 ponto(s))\ncorte de 2003-06 a 2004-04: de 26,50% para 16,00% (-10,50 ponto(s))\nalta de 2004-09 a 2005-05: de 16,00% para 19,75% (+3,75 ponto(s))\ncorte de 2005-09 a 2007-09: de 19,75% para 11,25% (-8,50 ponto(s))\nalta de 2008-04 a 2008-09: de 11,25% para 13,75% (+2,50 ponto(s))\ncorte de 2009-01 a 2009-07: de 13,75% para 8,75% (-5,00 ponto(s))\nalta de 2010-04 a 2011-07: de 8,75% para 12,50% (+3,75 ponto(s))\ncorte de 2011-09 a 2012-10: de 12,50% para 7,25% (-5,25 ponto(s))\nalta de 2013-04 a 2015-07: de 7,25% para 14,25% (+7,00 ponto(s))\ncorte de 2016-10 a 2020-08: de 14,25% para 2,00% (-12,25 ponto(s))\nalta de 2021-03 a 2022-08: de 2,00% para 13,75% (+11,75 ponto(s))\ncorte de 2023-08 a 2024-05: de 13,75% para 10,50% (-3,25 ponto(s))\nalta de 2024-09 a 2025-06: de 10,50% para 15,00% (+4,50 ponto(s))\ncorte de 2026-03 a 2026-09: de 15,00% para 13,75% (-1,25 ponto(s))\n"
+     }
+    },
+    {
+     "id": "c20",
+     "tipo": "documento",
+     "dono": "Financial Times (via Valor)",
+     "afirmacao": "Bancos de Wall Street esperam petróleo mais barato em 2027, segundo o FT.",
+     "numeros": [],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/26/ft-preos-do-petrleo-devem-cair-em-2027-com-retomada-de-exportaes-do-oriente-mdio.ghtml",
+      "data": "2026-12-26",
+      "trecho": "Bancos de Wall Street esperam petróleo mais barato em 2027"
+     },
+     "conferencia": {
+      "status": "trecho_nao_achado",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c101",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "A Fazenda prorrogou até 31/1/2027 a desoneração da gasolina, com desconto de R$ 0,79 por litro; o impacto fiscal esperado é de R$ 1,78 bi, contra R$ 2 bilhões antes.",
+     "numeros": [
+      "R$ 0,79",
+      "R$1,78 bi",
+      "R$ 2 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério da Fazenda",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "data": "2026-12-31",
+      "trecho": "O Governo Federal prorrogará até 31 de janeiro de 2027 a desoneração dos tributos federais sobre a gasolina, mas agora, com outro valor. O desconto passa a ser R$ 0,79 por litro. É esperado que o impacto fiscal desta mudança seja de R$1,78 bi, ante aos R$ 2 bilhões anteriores."
+     },
+     "troca": "c1",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c103",
+     "tipo": "documento",
+     "dono": "Ministério da Fazenda",
+     "afirmacao": "A subvenção ao diesel, de R$ 2,12 por litro, foi renovada por 30 dias a partir de 27/12 pela Portaria MF 3.832, publicada no DOU em 24/12, e é paga a produtores e importadores de diesel A rodoviário.",
+     "numeros": [
+      "R$ 2,12",
+      "3.832",
+      "30 dias"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Ministério da Fazenda",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "data": "2026-12-31",
+      "trecho": "A subvenção ao óleo diesel, de R$ 2,12 por litro, já foi renovada por mais 30 dias a partir de 27 de dezembro, pela Portaria MF nº 3.832, publicada no Diário Oficial da União em 24 de dezembro. O valor vale para o óleo diesel A de uso rodoviário e é pago a produtores e importadores."
+     },
+     "troca": "c18",
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c601",
+     "tipo": "documento",
+     "dono": "Procuradoria-Geral da Fazenda Nacional (PGFN)",
+     "afirmacao": "O perdão das dívidas previdenciárias dos MEIs começa em 1º/1/2027; vale para débitos vencidos até 13/10/2026 e, segundo a PGFN, alcança cerca de 4 milhões de contribuintes.",
+     "numeros": [
+      "13 de outubro de 2026",
+      "4 milhões",
+      "R$ 81 mil",
+      "R$ 110 mil"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil (Wellton Máximo)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+      "data": "2026-12-31",
+      "trecho": "A remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos. Segundo estimativa da Procuradoria-Geral da Fazenda Nacional (PGFN), cerca de 4 milhões de contribuintes poderão ser beneficiados."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c602",
+     "tipo": "documento",
+     "dono": "Procuradoria-Geral da Fazenda Nacional (PGFN)",
+     "afirmacao": "Segundo a PGFN, o estoque de dívidas dos MEIs é de R$ 12,57 bilhões, e cerca de 86% (R$ 11 bilhões) são de difícil ou impossível recuperação.",
+     "numeros": [
+      "R$ 12,57 bilhões",
+      "86%",
+      "R$ 11 bilhões"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil (Wellton Máximo)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+      "data": "2026-12-31",
+      "trecho": "De acordo com a PGFN, o estoque de dívidas dos microempreendedores individuais chega a R$ 12,57 bilhões. Desse total, aproximadamente 86%, o equivalente a R$ 11 bilhões, são classificados como créditos de difícil ou impossível recuperação."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c603",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "R$ 12,57 bi de dívida divididos por 4 milhões de beneficiados dão cerca de R$ 3.142 por MEI (média simples, com as duas cifras da PGFN).",
+     "numeros": [
+      "3.142,50"
+     ],
+     "comando": ".venv/bin/python src/conta.py calc \"12.57/4*1000\"",
+     "saida": "12.57/4*1000 = 3.142,5000 (com 3 casas: 3.142,500; com 2 casas: 3.142,50; com 1 casa: 3.142,5)",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "12.57/4*1000 = 3.142,5000 (com 3 casas: 3.142,500; com 2 casas: 3.142,50; com 1 casa: 3.142,5)\n"
+     }
+    },
+    {
+     "id": "c604",
+     "tipo": "documento",
+     "dono": "Congresso Nacional",
+     "afirmacao": "O perdão vem da Lei Complementar 238, de 21/10/2026.",
+     "numeros": [
+      "238",
+      "21/10/2026"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Congresso Nacional (normas.leg.br)",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238",
+      "data": "2026-10-21",
+      "trecho": "Lei Complementar 238/2026 | de Congresso Nacional | data: 21/10/2026 | LCP-238-2026-10-21"
+     },
+     "conferencia": {
+      "status": "nao_aberto",
+      "por_que": "página sem texto (talvez só JavaScript ou paywall)",
+      "fonte_conhecida": true,
+      "classe": "oficial"
+     }
+    },
+    {
+     "id": "c605",
+     "tipo": "documento",
+     "dono": "Conselho Monetário Nacional",
+     "afirmacao": "O CMN, em reunião extraordinária em 30/12, baixou o juro do Minha Casa, Minha Vida com recursos do Fundo Social na Faixa 3 (R$ 5.000,01 a R$ 7.600), de 8,16% para 7,50% ao ano (não cotistas do FGTS) e de 7,66% para 7% (cotistas).",
+     "numeros": [
+      "8,16%",
+      "7,50%",
+      "7,66%",
+      "7%",
+      "R$ 5.000,01",
+      "R$ 7.600"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "data": "2026-12-31",
+      "trecho": "De acordo com a alteração, definida em reunião extraordinária nessa quarta-feira (30), a taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do Fundo de Garantia do Tempo de Serviço (FGTS) e de 7,66% para 7% ao ano para cotistas."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "agencia"
+     }
+    },
+    {
+     "id": "c606",
+     "tipo": "conta",
+     "dono": "",
+     "afirmacao": "Num financiamento de R$ 300 mil em 30 anos, a primeira parcela na SAC cai de R$ 2.800,79 para R$ 2.646,81 (-5,5%) com a taxa de 8,16% para 7,50% (exemplo, sem seguro e taxas).",
+     "numeros": [
+      "2.800,79",
+      "2.646,81",
+      "-5,5%"
+     ],
+     "comando": ".venv/bin/python src/conta.py traduz parcela 300000 360 8.16 7.5",
+     "saida": "De 8,16% para 7,50% ao ano, a primeira parcela na SAC vai de R$ 2.800,79 para R$ 2.646,81 (R$ -153,98, -5,5%), e a parcela fixa na Price vai de R$ 2.174,13 para R$ 2.047,32 (-5,8%).",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "conferido",
+      "saida": "R$ 300.000 (R$ 300 mil) em 360 meses (30 anos) com juro de 8,16% ao ano (0,66% ao mês): primeira parcela de R$ 2.800,79 na tabela SAC, que começa mais alta e cai todo mês, ou parcela fixa de R$ 2.174,13 na tabela Price, com R$ 782.688 pagos no total.\nR$ 300.000 (R$ 300 mil) em 360 meses (30 anos) com juro de 7,50% ao ano (0,60% ao mês): primeira parcela de R$ 2.646,81 na tabela SAC, que começa mais alta e cai todo mês, ou parcela fixa de R$ 2.047,32 na tabela Price, com R$ 737.036 pagos no total.\nDe 8,16% para 7,50% ao ano, a primeira parcela na SAC vai de R$ 2.800,79 para R$ 2.646,81 (R$ -153,98, -5,5%), e a parcela fixa na Price vai de R$ 2.174,13 para R$ 2.047,32 (-5,8%).\nA conta não tem seguro, taxas nem a correção pela TR. Vale para quem pede o crédito com esse juro; quem já tem financiamento com juro fixo continua com a mesma parcela.\n"
+     }
+    },
+    {
+     "id": "c607",
+     "tipo": "documento",
+     "dono": "Abrasce (Associação Brasileira de Shopping Centers), com dados da Cielo",
+     "afirmacao": "Segundo a Abrasce, os shoppings venderam R$ 6,83 bi de 18 a 24/12/2026, alta de 14,6% sobre 2025, recorde para o Natal; gasto médio de R$ 222,02, alta de 0,5%.",
+     "numeros": [
+      "6,83 bilhões",
+      "14,6%",
+      "R$ 222,02",
+      "0,5%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Poder360 (relata o levantamento da Abrasce; a página da Abrasce não foi aberta)",
+      "url": "https://www.poder360.com.br/poder-economia/vendas-de-natal-em-shoppings-crescem-146-e-chegam-a-r-683-bi/",
+      "data": "2026-12-31",
+      "trecho": "Os shopping centers brasileiros movimentaram R$ 6,83 bilhões em vendas de 18 a 24 de dezembro de 2026. O valor representa uma alta de 14,6% em relação ao mesmo período de 2025 e estabelece um novo recorde para o Natal, segundo levantamento da Abrasce (Associação Brasileira de Shopping Centers)."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c608",
+     "tipo": "documento",
+     "dono": "Abiquim (Associação Brasileira da Indústria Química)",
+     "afirmacao": "Segundo a Abiquim, o faturamento da indústria química deve chegar a US$ 198,2 bi em 2026 (+17,7%), puxado por preços internacionais; a produção de químicos de uso industrial deve cair 7,7% e o uso da capacidade, 55%, contra 59% em 2025.",
+     "numeros": [
+      "US$ 198,2 bilhões",
+      "17,7%",
+      "7,7%",
+      "55%",
+      "59%"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor (Vitória Nascimento); a página da Abiquim não foi aberta",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/31/industria-quimica-brasileira-adia-investimentos-e-preve-margens-pressionadas-em-2027.ghtml",
+      "data": "2026-12-31",
+      "trecho": "O faturamento da indústria química deve alcançar US$ 198,2 bilhões em 2026, alta de 17,7%, segundo a Associação Brasileira da Indústria Química (Abiquim). O crescimento, porém, foi impulsionado pela valorização dos preços internacionais em meio ao conflito entre Irã e Estados Unidos, e não por uma expansão da atividade. No segmento de químicos de uso industrial, a produção deve recuar 7,7% e a utilização da capacidade instalada deve cair para 55%, ante 59% em 2025 e 87% em 2007."
+     },
+     "conferencia": {
+      "status": "numeros_na_pagina",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c609",
+     "tipo": "documento",
+     "dono": "Maxiquim (consultoria), João Luiz Zuñeda",
+     "afirmacao": "O analista João Luiz Zuñeda, da Maxiquim, afirma que a retomada e os investimentos ficam para mais adiante, e que uma recuperação que permita retomá-los pode ficar só para 2028. É previsão de um consultor.",
+     "numeros": [
+      "2028"
+     ],
+     "comando": "",
+     "saida": "",
+     "fonte": {
+      "quem": "Valor (Vitória Nascimento)",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/31/industria-quimica-brasileira-adia-investimentos-e-preve-margens-pressionadas-em-2027.ghtml",
+      "data": "2026-12-31",
+      "trecho": "As empresas terão de concentrar esforços na redução de custos e na busca de sinergias, antes de voltar a considerar novos projetos, afirma João Luiz Zuñeda, analista e sócio-fundador da consultoria Maxiquim. “Tudo aquilo que a gente imaginava de retomada, de crescimento, de investimento, vai de novo ficar mais para frente”, diz. Segundo ele, uma recuperação que permita retomar os investimentos pode ficar somente para 2028."
+     },
+     "conferencia": {
+      "status": "conferido",
+      "fonte_conhecida": true,
+      "classe": "jornal"
+     }
+    },
+    {
+     "id": "c610",
+     "tipo": "site",
+     "dono": "",
+     "afirmacao": "A prévia do PIB do Banco Central caiu 0,4% nos 3 meses até outubro, e os bancos (Focus) esperam alta de 0,6% do PIB em 2027.",
+     "numeros": [
+      "0,4%",
+      "0,6%"
+     ],
+     "comando": "",
+     "saida": "A prévia do PIB caiu 0,4% no trimestre até outubro, contra os 3 meses anteriores. Os bancos (Focus) esperam alta de 1,7% do PIB em 2026 e alta de 0,6% em 2027.",
+     "fonte": {
+      "quem": "",
+      "url": "",
+      "data": "",
+      "trecho": ""
+     },
+     "conferencia": {
+      "status": "site"
+     }
+    }
+   ],
+   "conferencia": {
+    "final": {
+     "impedimentos": [],
+     "diagnosticos": [
+      "o texto tem 260 palavras e 0 intertítulos (o tipo do dia pede de 200 a 300 palavras: a história do dia em até umas 150, cada outra em duas ou três frases)"
+     ]
+    }
+   },
+   "lentes": [
+    {
+     "historia": "guerra_petroleo",
+     "lente": "quem_decide"
+    },
+    {
+     "historia": "desconfianca_eleicao",
+     "lente": "tamanho"
+    },
+    {
+     "historia": "credito_inadimplencia",
+     "lente": "o_que_mudaria"
+    },
+    {
+     "historia": "ritmo_emprego",
+     "lente": "tamanho"
+    }
+   ],
+   "antes": [
+    {
+     "data": "2026-12-30",
+     "titulo": "Desemprego cai a 5% e atinge mínimo desde 2012"
+    },
+    {
+     "data": "2026-12-29",
+     "titulo": "Peso das dívidas na renda recua em outubro"
+    },
+    {
+     "data": "2026-12-19",
+     "titulo": "Arábia Saudita confirma ataque a estação elétrica"
+    }
+   ],
+   "titulo": "Brent sobe 7,13% e fecha o ano a US$ 90,33",
+   "texto": "O Brent subiu 7,1% ontem, acrescentando risco de combustíveis mais caros na entrada de 2027 [c8, c2]. O movimento veio após o Wall Street Journal relatar que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva [c7]. A Fazenda prorrogou o benefício tributário da gasolina até 31 de janeiro, com desconto cerca de 11% menor [c1, c4]. “O desconto passa a ser R$ 0,79 por litro”, informou [c101]. O petróleo entra no custo dos combustíveis, e o desconto tributário menor deixa menos proteção contra uma possível alta na bomba [c2, c3, c6, c101]. Com a volta parcial do PIS/Cofins, a Fazenda prevê deixar de arrecadar R$ 1,78 bilhão no mês, menos que antes [c3, c101]. Uma nova prorrogação dependerá da Fazenda [c1].\n\nO Valor relatou compras de títulos brasileiros por estrangeiros na última semana do ano, atraídos pelos juros, movimento que ajuda a conter o dólar [c16]. O relato não informa o volume da entrada, portanto não permite dimensionar esse alívio [c16]. A moeda americana terminou 2026 com alta de 3,2% em relação ao fechamento de 2025 [c15].\n\nO Conselho Monetário Nacional reduziu os juros de novos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social, para renda de R$ 5.000,01 a R$ 7.600 [c605]. O crédito fica mais barato nesse grupo, mas a notícia não informa quantos contratos serão alcançados [c605].\n\nA Abrasce registrou alta de 14,6% nas vendas dos shoppings de 18 a 24 de dezembro ante 2025, sem descontar a inflação [c607]. Uma semana desse segmento não demonstra recuperação do conjunto da economia [c607, c610]. Na química, João Luiz Zuñeda, da Maxiquim, prevê que a recuperação capaz de destravar investimentos pode ficar somente para 2028 [c609].",
+   "argumento": "O petróleo mais caro e a proteção tributária menor pressionam os combustíveis, enquanto os demais alívios permanecem restritos ou sem dimensão conhecida.",
+   "porque": "Segundo relato do Wall Street Journal, o petróleo subiu após a notícia de que Trump avalia novos ataques ao Irã, ainda sem decisão definitiva.",
+   "pressao": "inflacao",
+   "duracao_s": 487
+  },
+  "termina_em": "inflacao",
+  "pergunta": "inflacao-acima-da-meta"
+ }
+}
